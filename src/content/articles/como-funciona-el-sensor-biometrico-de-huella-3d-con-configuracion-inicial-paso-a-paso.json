@@ -4,141 +4,122 @@
   "path": "/formas-de-acceso-codigo-huella-y-llave/como-funciona-el-sensor-biometrico-de-huella-3d-con-configuracion-inicial-paso-a-paso/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como funciona el sensor biometrico de huella 3d con configuracion inicial paso a paso",
   "title": "Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso",
-  "seoTitle": "Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso: guía operativa sobre métodos de apertura: cómo leen la huella los sensores semiconductores 3d de teeho y eufy durante la configuración inicial paso a paso.",
-  "quickAnswer": "Para dominar Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso | puertasinllave.com",
+  "metaDescription": "Aprende cómo operan los sensores de huella 3D en TEEHO TE002 y eufy C220 y configúralos paso a paso para desbloquear en 0.3 segundos.",
+  "excerpt": "Descubre cómo funcionan los sensores biométricos 3D de TEEHO y eufy y sigue el paso a paso para registrar tus huellas desde el primer día con cero rechazos.",
+  "quickAnswer": "Los sensores semiconductores 3D de TEEHO TE002 y eufy C220 miden la capacitancia eléctrica y el relieve tridimensional de la piel viva para abrir en 0.3 segundos, bloqueando copias falsas. Durante la configuración inicial, limpia el panel y apoya el dedo en ocho ángulos distintos (centro, punta y bordes) para garantizar lecturas fiables todo el año.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1051, Eye-level realistic lifestyle entry shot with authentic natural framing: macro close-up of finger touching capacitive biometric sensor in scenario con configuracion inicial paso a paso, on a dark walnut wood door framed against exposed architectural brick, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso' (como funciona el sensor biometrico de huella 3d con configuracion inicial paso a paso) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, inside a bright contemporary apartment with minimalist decor, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía operativa sobre métodos de apertura: cómo leen la huella los sensores semiconductores 3d de teeho y eufy durante la configuración inicial paso a paso** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Apoyar el dedo sobre una cerradura inteligente y ver cómo el pasador se retrae en **0.3 segundos** parece magia, pero detrás hay un microprocesador capacitivo leyendo la topografía subcutánea de tu piel. A diferencia de los viejos lectores ópticos que tomaban una foto plana fácil de engañar, los sensores semiconductores **3D** presentes en **TEEHO TE002** y **eufy Security Smart Lock C220** analizan crestas, valles y conductividad eléctrica viva desde la primera configuración."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso"
+      "text": "Cómo interpreta el sensor capacitivo 3D las capas de tu huella dactilar"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía operativa sobre métodos de apertura: cómo leen la huella los sensores semiconductores 3d de teeho y eufy durante la configuración inicial paso a paso** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Un sensor semiconductor integra miles de microcondensadores bajo una superficie de vidrio templado o polímero endurecido. Al presionar el dedo, las crestas de la epidermis tocan el panel mientras los valles quedan separados por una microcapa de aire; esa variación de capacitancia genera un mapa tridimensional único. Además, mide temperatura y flujo eléctrico subcutáneo para bloquear copias en silicona o fotografías, un estándar clave dentro de las [tecnologías modernas de acceso sin llave](/formas-de-acceso-codigo-huella-y-llave/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Modelo",
+        "Velocidad de lectura",
+        "Tipo de sensor",
+        "Respaldo integrado"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "TEEHO TE002 / TE002H",
+          "0.3 segundos",
+          "Semiconductor capacitivo 3D",
+          "PIN anti-espía + 2 llaves mecánicas"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "eufy Smart Lock C220",
+          "0.3 segundos con aprendizaje IA",
+          "Capacitivo 3D de alta densidad",
+          "PIN táctil + Wi-Fi sin puente + llave"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "TEEHO Smart Bluetooth + G2",
+          "0.3 segundos",
+          "Capacitivo integrado en manija/cerrojo",
+          "App Bluetooth/Wi-Fi + PIN + llave"
         ]
-      ]
+      ],
+      "caption": "Especificaciones técnicas de lectura biométrica en cerraduras digitales compatibles"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso"
+      "text": "Configuración inicial paso a paso para lograr lecturas sin errores"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Limpia el sensor y el dedo antes de grabar",
+          "text": "Retira el film protector de fábrica del lector y limpia la superficie con un paño de microfibra seco. Lávate y seca bien las manos para evitar grasa o humedad excesiva en la primera captura."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía operativa sobre métodos de apertura: cómo leen la huella los sensores semiconductores 3d de teeho y eufy durante la configuración inicial paso a paso: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Registra el dedo maestro en ocho ángulos distintos",
+          "text": "Tanto en la app de **eufy C220** como mediante el código maestro en **TEEHO TE002**, apoya el dedo plano al centro primero y luego inclina ligeramente los bordes laterales, la punta y la base durante las pulsaciones consecutivas."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Guarda un segundo dedo de respaldo por usuario",
+          "text": "Registra el pulgar y el índice de la mano dominante; si te cortas o cargas bolsas en un brazo, tendrás acceso inmediato. Si notas rechazos con clima frío, consulta por qué [falla la huella en piel seca o húmeda](/formas-de-acceso-codigo-huella-y-llave/por-que-falla-la-huella-en-dedos-secos-humedos-o-mayores-en-teeho-te002-y-eufy-c220/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En modelos con aprendizaje automático como la eufy C220, cada desbloqueo exitoso actualiza la plantilla biométrica en memoria local, adaptándose poco a poco a pequeños cambios estacionales de la piel. La plantilla nunca sale cifrada hacia la nube sin tu permiso.",
+      "title": "La biometría se almacena localmente en el chip de la cerradura"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "h2",
+      "text": "Errores frecuentes en el alta inicial que degradan la tasa de acierto"
+    },
+    {
+      "type": "p",
+      "text": "El fallo número uno al estrenar una **TEEHO TE002** o **eufy C220** es presionar exactamente el mismo punto vertical del dedo ocho veces seguidas; al llegar de la calle con el brazo en ángulo distinto, el algoritmo no encuentra coincidencia suficiente. Otro descuido habitual es activar el bloqueo por tiempo sin probar primero el cierre; revisa la [diferencia entre Auto-Lock por temporizador y sensor](/formas-de-acceso-codigo-huella-y-llave/diferencia-entre-bloqueo-automatico-por-tiempo-y-sensor-en-teeho-te002-y-eufy-c220/) antes de cerrar la puerta principal."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Revisa los detalles actualizados y disponibilidad de TEEHO TE002 y eufy C220 en las tarjetas de Amazon de esta página, o consulta a nuestro Asesor IA para elegir el modelo exacto según tu puerta."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo leen la huella los sensores semiconductores 3D de TEEHO y eufy durante la configuración inicial paso a paso si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Conviene registrar el mismo dedo más de una vez en la cerradura?",
+      "a": "Sí, puedes grabar dos o tres perfiles distintos para un mismo dedo si trabajas con herramientas manuales o tus manos cambian mucho entre verano e invierno. Esto amplía el margen de tolerancia del algoritmo sin comprometer la seguridad frente a terceros."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Se puede engañar un lector 3D con una fotografía o molde de silicona?",
+      "a": "No, el sensor capacitivo 3D necesita variación de relieve y conductividad viva de la piel humana. Las impresiones en papel, silicona o látex carecen de capacitancia subcutánea y son rechazadas automáticamente por el microprocesador interno."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Cuántas huellas diferentes soportan TEEHO TE002 y eufy C220?",
+      "a": "La TEEHO TE002 admite hasta 20 huellas locales sin necesidad de teléfono, mientras que la eufy Smart Lock C220 gestiona hasta 50 huellas desde la aplicación móvil con nombres individuales por cada miembro de la casa."
     }
   ],
   "related": [
-    "/formas-de-acceso-codigo-huella-y-llave/",
-    "/formas-de-acceso-codigo-huella-y-llave/apple-homekey-nfc-como-abrir-con-reloj-o-celular-para-familias-con-ninos-y-mayores/",
-    "/formas-de-acceso-codigo-huella-y-llave/cuantas-huellas-y-tarjetas-nfc-permite-registrar-para-familias-con-ninos-y-mayores/",
-    "/formas-de-acceso-codigo-huella-y-llave/diferencia-entre-bloqueo-automatico-por-tiempo-y-sensor-para-familias-con-ninos-y-mayores/"
+    "/formas-de-acceso-codigo-huella-y-llave/por-que-falla-la-huella-en-dedos-secos-humedos-o-mayores-en-teeho-te002-y-eufy-c220/",
+    "/formas-de-acceso-codigo-huella-y-llave/como-funciona-el-desbloqueo-automatico-por-gps-en-teeho-te002-y-eufy-c220/",
+    "/formas-de-acceso-codigo-huella-y-llave/diferencia-entre-bloqueo-automatico-por-tiempo-y-sensor-en-teeho-te002-y-eufy-c220/",
+    "/formas-de-acceso-codigo-huella-y-llave/accesibilidad-sin-llaves-para-ninos-y-adultos-mayores-en-teeho-te002-y-eufy-c220/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-funciona-el-sensor-biometrico-de-huella-3d-con-configuracion-inicial-paso-a-paso.webp"
 }

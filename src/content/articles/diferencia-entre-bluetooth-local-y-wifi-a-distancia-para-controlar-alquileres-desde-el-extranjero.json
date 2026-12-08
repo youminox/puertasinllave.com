@@ -4,141 +4,124 @@
   "path": "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-bluetooth-local-y-wifi-a-distancia-para-controlar-alquileres-desde-el-extranjero/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "diferencia entre bluetooth local y wifi a distancia para controlar alquileres desde el extranjero",
   "title": "Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero",
-  "seoTitle": "Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero: guía técnica de conectividad remota y puentes: por qué bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero.",
-  "quickAnswer": "Para dominar Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero | puertasinllave.com",
+  "metaDescription": "Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para controlar alquileres desde el extranjero.",
+  "excerpt": "Entiende por qué el Bluetooth de una cerradura solo alcanza unos 8 metros y qué hardware exacto (Wi-Fi integrado o Gateway G2) necesitas para controlar alquileres desde otro país.",
+  "quickAnswer": "El **Bluetooth** de una cerradura solo opera de forma local a **5–8 metros** porque está pensado para comunicarse directo con tu teléfono y ahorrar batería. Para abrir la puerta, ver registros y borrar códigos desde el extranjero necesitas una cerradura con **Wi-Fi integrado** (**eufy C220** o **C210**) o una cerradura Bluetooth acompañada del puente **Gateway Wi-Fi G2** enchufado cerca de la entrada.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0857, Three-quarter architectural entryway photograph (50mm lens): smartphone Bluetooth icon range vs cloud Wi-Fi connection in scenario para controlar alquileres desde el extranjero, on a sleek matte white modern apartment hallway door, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero' (diferencia entre bluetooth local y wifi a distancia para controlar alquileres desde el extranjero) for puertasinllave.com, featuring equipment in arctic white with warm stone-gray details, in a bright family home interior with clean architectural lines, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía técnica de conectividad remota y puentes: por qué bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Si compras un departamento para alquiler temporal en Estados Unidos y lo administras desde otro país, elegir una cerradura solo Bluetooth creyendo que podrás abrirla o borrar códigos desde tu teléfono en el extranjero es uno de los errores más costosos. A más de **8 metros** de la puerta, el Bluetooth pierde enlace por completo y exige un puente hacia internet para operar a distancia."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero"
+      "text": "Por qué el Bluetooth local se corta a 8 metros y qué hace el Wi-Fi"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía técnica de conectividad remota y puentes: por qué bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "El protocolo **Bluetooth Low Energy (BLE)** integrado en cerraduras como la **TEEHO Smart Door Lock** está diseñado para ahorrar batería comunicándose directamente con el teléfono solo cuando te encuentras en el pasillo o dentro del mismo ambiente (entre **5 y 10 metros** en línea libre, y menos si hay muros). Estando en otro país, tu celular no tiene forma física de alcanzar esa radio BLE; únicamente podrás emitir códigos algorítmicos limitados, pero no ver el historial en tiempo real, ni borrar un PIN específico, ni abrir la puerta ante una emergencia del huésped. Para cruzar fronteras necesitas conexión IP permanente mediante una cerradura con **Wi-Fi integrado** como la **eufy Security Smart Lock C220** o **C210**, o bien instalar un puente **Gateway Wi-Fi G2** enchufado cerca de la entrada. Si quieres saber qué alternativas de nueva generación empiezan a reemplazar estos puentes, revisa [cómo funcionan Matter y Thread en cerraduras modernas](/control-desde-el-celular-wifi-y-puentes/como-funciona-matter-y-thread-en-cerraduras-modernas-con-iphone-apple-tv-y-android/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Función de gestión remota",
+        "Solo Bluetooth local (sin puente)",
+        "Bluetooth + Gateway Wi-Fi G2 (TEEHO Smart)",
+        "Wi-Fi Integrado (eufy C220 / C210)"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Abrir la puerta desde otro país",
+          "Imposible (alcance máximo ~8 m)",
+          "Sí, en 3 a 6 segundos vía nube",
+          "Sí, en 2 a 4 segundos directo al router"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Ver historial de entradas en vivo",
+          "Solo al acercarse con el teléfono",
+          "Sí, sincronización instantánea",
+          "Sí, con alertas push por usuario"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Borrar o editar un PIN específico",
+          "Solo estando frente a la puerta",
+          "Sí, desde cualquier país",
+          "Sí, desde cualquier país sin puentes extra"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Integración con Alexa / Google Home",
+          "No disponible sin puente",
+          "Sí, habilitada vía Gateway G2",
+          "Sí, nativa desde la cuenta eufy"
         ]
-      ]
+      ],
+      "caption": "Capacidades reales desde el extranjero según el tipo de conectividad de la cerradura"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero"
+      "text": "Qué necesita una propiedad administrada a distancia para no fallar"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía técnica de conectividad remota y puentes: por qué bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "p",
+      "text": "Para operar un alquiler temporal desde el extranjero sin depender de vecinos o personal de limpieza cada semana, asegúrate de cumplir cuatro condiciones técnicas indispensables en el departamento:"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Router 2.4 GHz estable en la propiedad**: tanto el **Gateway G2** como la **eufy C220/C210** requieren banda **2.4 GHz** activa las 24 horas; evita depender de redes compartidas de huéspedes que puedan desconectar.",
+        "**Ubicación limpia del puente o nodo**: si eliges **TEEHO Smart + Gateway G2**, revisa [dónde enchufar el puente Gateway G2 para señal estable](/control-desde-el-celular-wifi-y-puentes/donde-enchufar-el-puente-gateway-g2-para-senal-estable-con-iphone-apple-tv-y-android/). Si prefieres comparar su desempeño frente a un timbre puente, consulta [la diferencia entre el Chime Wi-Fi de eufy y el Gateway G2](/control-desde-el-celular-wifi-y-puentes/diferencia-entre-chime-wifi-eufy-y-gateway-g2-generico-en-casas-grandes-de-dos-o-tres-pisos/).",
+        "**Sincronización o creación automática de reservas**: la **eufy C220** es el estándar en propiedades de renta corta porque permite gestionar códigos únicos vinculados a cada estancia sin pagar suscripciones mensuales.",
+        "**Respaldo físico de emergencia**: deja siempre una de las llaves mecánicas en una caja de seguridad oculta o con tu encargado local por si se agotan las pilas."
       ]
     },
     {
+      "type": "h2",
+      "text": "Y si prefieres automatizar por voz o evitar problemas de batería a distancia"
+    },
+    {
+      "type": "p",
+      "text": "Desde el extranjero no solo puedes abrir la puerta, también puedes revisar si quedó bien cerrada y combinar la gestión con asistentes; consulta nuestra guía sobre [integración con Alexa y Google Home de forma segura](/control-desde-el-celular-wifi-y-puentes/integracion-con-alexa-google-home-y-rutinas-de-voz-con-iphone-apple-tv-y-android/). Ten en cuenta que modelos como la **TEEHO TE002** o **TE001** no tienen Bluetooth ni Wi-Fi: son excelentes para vivir en casa o para puertas secundarias, pero inadecuadas si buscas supervisión en línea desde otro país."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En **Airbnb** o alquileres a distancia, nunca dependas únicamente del Bluetooth del teléfono: si un huésped olvida cerrar la sesión o necesita cambiar la fecha de salida, necesitarás conexión Wi-Fi activa en el departamento para modificar sus códigos en segundos.",
+      "title": "Regla de oro para anfitriones remotos"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta las tarjetas de Amazon integradas para comparar disponibilidad actual de las cerraduras **eufy C220**, **C210** y **TEEHO con Gateway Wi-Fi G2**, o pregunta al Asesor IA cuál conviene más para tu alquiler."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad para gestionar propiedades desde el extranjero si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo cambiar el código de un huésped estando en otro país?",
+      "a": "Sí. Con una eufy C220 o C210 puedes crear, editar y borrar códigos temporales desde cualquier país con internet. En la TEEHO Smart con Bluetooth, puedes emitir códigos algorítmicos por fecha, pero borrar un código antes de tiempo o abrir la puerta exige el Gateway Wi-Fi G2 enchufado."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Un Apple TV sirve como puente Wi-Fi para abrir cerraduras TEEHO o eufy desde el extranjero?",
+      "a": "Un Apple TV o HomePod funciona como central doméstica únicamente para cerraduras compatibles con Apple HomeKit o Matter/Thread, pero no sirve como puente para cerraduras Bluetooth estándar de TTLock (TEEHO) ni para la app nativa de eufy C220."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Hay que pagar una suscripción mensual para abrir desde el extranjero?",
+      "a": "No. En eufy C220 y C210 el control remoto por Wi-Fi, el historial y las alertas push son gratuitos de por vida. Lo mismo ocurre con el Gateway Wi-Fi G2 de TTLock."
     }
   ],
   "related": [
-    "/control-desde-el-celular-wifi-y-puentes/",
-    "/control-desde-el-celular-wifi-y-puentes/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-para-controlar-alquileres-desde-el-extranjero/",
-    "/control-desde-el-celular-wifi-y-puentes/apertura-remota-de-emergencia-para-entregas-y-visitas-para-controlar-alquileres-desde-el-extranjero/",
-    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-bluetooth-local-y-wifi-a-distancia-en-casas-grandes-de-dos-o-tres-pisos/"
+    "/control-desde-el-celular-wifi-y-puentes/donde-enchufar-el-puente-gateway-g2-para-senal-estable-con-iphone-apple-tv-y-android/",
+    "/control-desde-el-celular-wifi-y-puentes/como-funciona-matter-y-thread-en-cerraduras-modernas-con-iphone-apple-tv-y-android/",
+    "/control-desde-el-celular-wifi-y-puentes/integracion-con-alexa-google-home-y-rutinas-de-voz-con-iphone-apple-tv-y-android/",
+    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-chime-wifi-eufy-y-gateway-g2-generico-con-iphone-apple-tv-y-android/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/diferencia-entre-bluetooth-local-y-wifi-a-distancia-para-controlar-alquileres-desde-el-extranjero.webp"
 }

@@ -4,141 +4,118 @@
   "path": "/solucion-de-problemas-y-compra-en-amazon/la-app-no-encuentra-la-cerradura-en-emparejamiento-paso-a-paso-sin-desarmar-el-pestillo/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "la app no encuentra la cerradura en emparejamiento paso a paso sin desarmar el pestillo",
   "title": "Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo",
-  "seoTitle": "Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo: diagnóstico técnico y soluciones prácticas: cómo solucionar fallos de emparejamiento bluetooth o wi-fi al vincular la app sin tener que desarmar todo el cerrojo.",
-  "quickAnswer": "Para dominar Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo | puertasinllave.com",
+  "metaDescription": "Soluciona fallos de emparejamiento Bluetooth y Wi-Fi 2.4 GHz en cerraduras digitales eufy y TEEHO sin desarmar el pestillo ni perder el calibrado.",
+  "excerpt": "Resuelve errores de vinculación Bluetooth BLE y Wi-Fi 2.4 GHz en cerraduras eufy y TEEHO sin desmontar el pestillo ni perder el calibrado mecánico de tu puerta.",
+  "quickAnswer": "Cuando la app no encuentra la cerradura, el problema suele estar en redes Wi-Fi de 5 GHz, permisos de ubicación bloqueados o pilas con bajo voltaje, no en el hardware del pestillo. Cambia tu móvil a 2.4 GHz, despierta el teclado táctil, reinicia la radio BLE retirando una pila AA por 30 segundos y acerca el Gateway G2 a menos de 3 metros.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1520, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): pairing smartphone next to door lock on 2.4 GHz network in scenario paso a paso sin desarmar el pestillo, on a modern apartment door featuring a frosted glass sidelight panel, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo' (la app no encuentra la cerradura en emparejamiento paso a paso sin desarmar el pestillo) for puertasinllave.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a well-organized domestic utility area with natural plants nearby, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **diagnóstico técnico y soluciones prácticas: cómo solucionar fallos de emparejamiento bluetooth o wi-fi al vincular la app sin tener que desarmar todo el cerrojo** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Estás frente a la puerta recién montada, con el teléfono a pocos centímetros del teclado, y la aplicación se queda girando indefinidamente sin detectar la **eufy Security Smart Lock C220**, la **eufy Security Smart Lock C210** o tu **TEEHO Smart Door Lock**. Antes de sacar el destornillador y desmontar el cuerpo interior, conviene saber que casi todos los bloqueos de vinculación ocurren por red **Wi-Fi de 5 GHz**, permisos de ubicación inactivos o caché **Bluetooth BLE** saturada, y se resuelven sin tocar el pestillo."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo"
+      "text": "Por qué falla el descubrimiento Bluetooth y Wi-Fi tras el montaje"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **diagnóstico técnico y soluciones prácticas: cómo solucionar fallos de emparejamiento bluetooth o wi-fi al vincular la app sin tener que desarmar todo el cerrojo** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Las cerraduras digitales domésticas integran radios **Bluetooth Low Energy (BLE)** de corto alcance y módulos **Wi-Fi 802.11 b/g/n** que operan exclusivamente en la banda de **2.4 GHz**. Si tu router combina 2.4 GHz y 5 GHz bajo un mismo nombre SSID, el celular suele permanecer anclado en 5 GHz durante el intercambio de credenciales y la cerradura rechaza el paquete. Lo mismo ocurre al vincular el **Gateway Wi-Fi G2** con modelos TEEHO Bluetooth cuando la distancia supera los **5 metros** o hay muros de hormigón armado de por medio. Si tras emparejar notas que el motor gira invertido, revisa nuestra guía sobre [por qué la cerradura se cierra al revés](/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-en-cerraduras-schlage-aqara-y-switchbot/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Síntoma en la app",
+        "Causa técnica probable",
+        "Acción sin desmontar"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "No aparece en escaneo BLE",
+          "Permisos de Ubicación o Dispositivos Cercanos bloqueados",
+          "Activar GPS y Bluetooth en ajustes del teléfono y despertar teclado"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Se detiene al 80 % en Wi-Fi",
+          "Red de 5 GHz activa o cifrado WPA3 estricto",
+          "Conectar el móvil a SSID exclusivo 2.4 GHz con WPA2-PSK"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Gateway G2 parpadea rojo/azul",
+          "Enchufe demasiado lejos del cerrojo o sin salida a internet",
+          "Ubicar el puente a menos de 3 metros y reiniciar router"
         ]
-      ]
+      ],
+      "caption": "Diagnóstico rápido de fallos de emparejamiento según síntoma en pantalla"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo"
+      "text": "Secuencia de rescate para emparejar sin desarmar el cerrojo"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Despierta el módulo inalámbrico desde el teclado",
+          "text": "Toca el panel frontal o introduce la secuencia de programación para sacar la placa del modo ahorro profundo; las cerraduras solo anuncian su señal BLE durante 60 segundos activos."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta diagnóstico técnico y soluciones prácticas: cómo solucionar fallos de emparejamiento bluetooth o wi-fi al vincular la app sin tener que desarmar todo el cerrojo: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Fuerza el teléfono a la red de 2.4 GHz",
+          "text": "Desactiva temporalmente los datos móviles y conéctate a la red Wi-Fi de 2.4 GHz. En routers de doble banda, pausa el band steering por diez minutos."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Reinicia la caché Bluetooth del smartphone",
+          "text": "Apaga el Bluetooth del teléfono durante 15 segundos, cierra por completo la app eufy Security o TTLock y vuelve a abrirla con permisos de ubicación en 'Siempre'."
+        },
+        {
+          "name": "Ejecuta un reinicio suave de energía sin soltar tornillos",
+          "text": "Desliza la tapa trasera interior, retira una de las 4 pilas AA alcalinas por 30 segundos y colócala de nuevo para limpiar la tabla de sesiones BLE sin borrar el calibrado mecánico."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Si el código maestro de fábrica ya fue cambiado por el propietario anterior o por una prueba previa, la app bloqueará cualquier nuevo emparejamiento por seguridad; consulta cómo [recuperar control administrativo tras olvidar el código maestro](/solucion-de-problemas-y-compra-en-amazon/como-recuperar-el-acceso-si-olvidaste-el-codigo-maestro-en-cerraduras-schlage-aqara-y-switchbot/) o visita el [hub de solución de problemas y compra en Amazon](/solucion-de-problemas-y-compra-en-amazon/) para verificar compatibilidad antes de adquirir accesorios."
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "En modelos con puente externo como el **Gateway Wi-Fi G2**, vincula primero la cerradura directamente al celular por Bluetooth a menos de un metro y recién después añade el puente en el mismo hogar virtual. Usar pilas recargables de 1.2 V en lugar de **1.5 V alcalinas** también reduce la potencia de transmisión de la antena interna.",
+      "title": "Voltaje y orden de vinculación en puentes G2"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Tu cerradura sigue sin aparecer en la app o dudas si necesitas un Gateway Wi-Fi G2? Consulta al Asesor IA de puertasinllave.com o revisa las especificaciones y disponibilidad actual de los modelos eufy y TEEHO en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app sin tener que desarmar todo el cerrojo si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Debo desmontar el cuerpo interior si la app no detecta la cerradura?",
+      "a": "No hace falta desarmar la puerta. Basta con retirar la tapa de baterías interior, extraer una pila AA alcalina durante 30 segundos para reiniciar la radio BLE y mantener el pestillo intacto mientras repites la detección desde la aplicación móvil."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Por qué mi cerradura inteligente rechaza la red Wi-Fi de 5 GHz?",
+      "a": "Las cerraduras Wi-Fi como la eufy C220 y C210 utilizan chips de bajo consumo que solo soportan la banda de 2.4 GHz. La frecuencia de 5 GHz tiene menor penetración en muros y puertas metálicas, por lo que no es compatible con estos módulos."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Cómo vinculo el Gateway Wi-Fi G2 si la señal no llega a la cerradura?",
+      "a": "Conecta el Gateway Wi-Fi G2 en un tomacorriente a menos de 3 metros de la puerta y sin obstáculos metálicos. Primero empareja la cerradura por Bluetooth directo al teléfono y luego agrega el puente G2 dentro de la misma cuenta."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-compra-en-amazon/",
-    "/solucion-de-problemas-y-compra-en-amazon/envios-amazonglobal-y-limites-aduaneros-a-latinoamerica-cuando-compras-desde-peru-mexico-o-colombia/",
-    "/solucion-de-problemas-y-compra-en-amazon/por-que-la-huella-tarda-en-responder-o-solo-abre-al-segundo-intento-cuando-compras-desde-peru-mexico-o-colombia/",
-    "/solucion-de-problemas-y-compra-en-amazon/como-recuperar-el-acceso-si-olvidaste-el-codigo-maestro-cuando-compras-desde-peru-mexico-o-colombia/"
+    "/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-en-cerraduras-schlage-aqara-y-switchbot/",
+    "/solucion-de-problemas-y-compra-en-amazon/como-comprar-cerraduras-digitales-en-amazon-estados-unidos-sin-errores-en-cerraduras-schlage-aqara-y-switchbot/",
+    "/solucion-de-problemas-y-compra-en-amazon/como-recuperar-el-acceso-si-olvidaste-el-codigo-maestro-en-cerraduras-schlage-aqara-y-switchbot/",
+    "/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-despues-de-una-instalacion-reciente/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/la-app-no-encuentra-la-cerradura-en-emparejamiento-paso-a-paso-sin-desarmar-el-pestillo.webp"
 }

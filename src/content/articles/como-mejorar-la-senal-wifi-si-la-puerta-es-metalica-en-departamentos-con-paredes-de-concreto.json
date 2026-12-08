@@ -3,142 +3,127 @@
   "pillar": "control-desde-el-celular-wifi-y-puentes",
   "path": "/control-desde-el-celular-wifi-y-puentes/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-en-departamentos-con-paredes-de-concreto/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como mejorar la senal wifi si la puerta es metalica en departamentos con paredes de concreto",
   "title": "Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos",
-  "seoTitle": "Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos: guía técnica de conectividad remota y puentes: cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el wi-fi en departamentos con muros gruesos.",
-  "quickAnswer": "Para dominar Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos | puertasinllave.com",
+  "metaDescription": "Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con paredes gruesas.",
+  "excerpt": "Soluciona desconexiones Wi-Fi en cerraduras instaladas sobre puertas metálicas y muros de concreto: separación de banda 2.4 GHz, ubicación de nodos Mesh y uso del Gateway G2.",
+  "quickAnswer": "Para eliminar caídas de conexión en puertas metálicas y muros de concreto, separa tu red **2.4 GHz** en un SSID propio con canal fijo (**1, 6 u 11** en **20 MHz**), ubica un nodo Mesh o el **Gateway Wi-Fi G2** a menos de **4 metros** con línea visual hacia la cara interior de la cerradura y garantiza una señal superior a **-68 dBm**.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0855, Split comparative studio tabletop shot with crisp metallic hardware textures: mesh Wi-Fi node positioned near thick concrete hallway doorway in scenario en departamentos con paredes de concreto, on a timber studio doorframe with crisp recessed strike plate, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos' (como mejorar la senal wifi si la puerta es metalica en departamentos con paredes de concreto) for puertasinllave.com, featuring equipment in olive sage green with anodized silver accents, on a warm walnut table beside a sunlit window, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía técnica de conectividad remota y puentes: cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el wi-fi en departamentos con muros gruesos** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Una puerta blindada con núcleo de acero o marco metálico rodeada por muros de hormigón armado actúa como una jaula parcial de Faraday frente a las ondas inalámbricas. Aunque tu teléfono marque buena cobertura en la sala, la cerradura instalada en el borde del marco puede desconectarse cada pocas horas, agotando sus pilas al intentar reconectarse constantemente."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos"
+      "text": "Por qué el acero y el concreto bloquean la antena de la cerradura"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía técnica de conectividad remota y puentes: cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el wi-fi en departamentos con muros gruesos** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Las antenas internas de modelos como la **eufy Security Smart Lock C220**, **C210** o **E330** se alojan en la cara interior de la puerta, justo pegadas al perfil metálico y a pocos centímetros de una jamba de acero. Cuando el router principal queda en otro ambiente separado por tabiques de concreto, la atenuación supera fácilmente los **20 dB**, provocando caídas intermitentes. Antes de reemplazar el equipo, conviene confirmar [por qué las cerraduras Wi-Fi exigen red 2.4 GHz](/control-desde-el-celular-wifi-y-puentes/por-que-las-cerraduras-wifi-exigen-red-2-4-ghz-con-iphone-apple-tv-y-android/) y evitar canales congestionados de edificios vecinos (fija el canal **1**, **6** u **11** en ancho de **20 MHz**). Si tu objetivo es poder [destrabar la puerta a distancia en menos de 5 segundos](/control-desde-el-celular-wifi-y-puentes/apertura-remota-de-emergencia-para-entregas-y-visitas-en-casas-grandes-de-dos-o-tres-pisos/), la intensidad de señal en el recibidor debe mantenerse por encima de **-68 dBm**."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Escenario de interferencia",
+        "Solución de red efectiva",
+        "Modelo del catálogo favorecido",
+        "Qué evitar"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Router en habitación lejana tras 2 muros de concreto",
+          "Nodo Mesh Wi-Fi cableado o repetidor en el pasillo cercano",
+          "eufy C220 / C210 / E330",
+          "Conectar la cerradura a una red combinada 2.4/5 GHz sin SSID separado"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Puerta blindada con marco de acero grueso",
+          "Gateway Wi-Fi G2 enchufado a 2–3 metros en línea directa interior",
+          "TEEHO Smart + Gateway Wi-Fi G2",
+          "Esconder el Gateway detrás del televisor o dentro de un gabinete metálico"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Edificio saturado con decenas de redes vecinas",
+          "Fijar canal 1, 6 u 11 en 20 MHz y comprobar consumo de subida",
+          "Todos los modelos Wi-Fi",
+          "Dejar selección automática de canales en 40 MHz"
         ]
-      ]
+      ],
+      "caption": "Soluciones recomendadas según la causa de caída de señal en puertas metálicas y concreto"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos"
+      "text": "Cómo mejorar la cobertura paso a paso sin cambiar de cerradura"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Mide la señal real junto a la cara interior de la puerta",
+          "text": "Coloca tu celular pegado a la placa interior de la cerradura y verifica la intensidad de la red **2.4 GHz**; si cae por debajo de **-72 dBm**, la conexión será inestable."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía técnica de conectividad remota y puentes: cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el wi-fi en departamentos con muros gruesos: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Separa los nombres de red (SSID) 2.4 GHz y 5 GHz",
+          "text": "Muchos routers modernos fuerzan el cambio de banda mediante *band steering*, desconectando cerraduras que solo operan en **2.4 GHz**; crea un SSID exclusivo para domótica."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Acerca un nodo Mesh o el Gateway G2 al recibidor",
+          "text": "Instala un satélite Mesh a menos de **4 metros** con línea visual hacia la puerta, o utiliza una cerradura Bluetooth con **Gateway G2** enchufado justo en el tomacorriente de la entrada."
+        },
+        {
+          "name": "Verifica el funcionamiento tras un corte eléctrico",
+          "text": "Comprueba que el nodo repetidor o puente reconecte automáticamente tras reinicios consultando [qué pasa si se corta el internet o la luz en casa](/control-desde-el-celular-wifi-y-puentes/que-pasa-si-se-corta-el-internet-o-la-luz-en-casa-con-iphone-apple-tv-y-android/)."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Cuándo conviene optar por Bluetooth + Gateway frente a Wi-Fi integrado"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "p",
+      "text": "Si tu puerta metálica está rodeada de vigas de hormigón y no puedes mover el router del cuarto de estudio, una **TEEHO Smart Door Lock** combinada con el **Gateway Wi-Fi G2** ofrece una ventaja táctica: el puente puede enchufarse a solo **2 metros** de la puerta recibiendo señal Wi-Fi limpia desde un pasillo intermedio, salvando el punto ciego sin castigar la batería del cerrojo. Además, el tráfico requerido es mínimo, como explicamos en el análisis sobre [consumo de internet de una cerradura Wi-Fi](/control-desde-el-celular-wifi-y-puentes/cuanto-ancho-de-banda-y-datos-consume-una-cerradura-wifi-con-iphone-apple-tv-y-android/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Jamás coloques un repetidor Wi-Fi dentro del mismo armario metálico de conexiones eléctricas del departamento: el gabinete blinda las antenas y reduce el alcance útil a menos de la mitad.",
+      "title": "Error frecuente con tableros eléctricos empotrados"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Revisa las tarjetas de Amazon integradas en esta página para consultar disponibilidad actual de los modelos **eufy C220**, **C210** y **TEEHO con Gateway G2**, o consulta al Asesor IA si tienes dudas con tu puerta metálica."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi en departamentos con muros gruesos si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Se puede instalar una cerradura digital Wi-Fi en una puerta metálica blindada?",
+      "a": "Sí, la mayoría de cerraduras compatibles con puertas estándar de 35 a 55 mm funcionan en puertas metálicas huecas o blindadas si se perfora correctamente el cerrojo. El metal solo atenúa la señal Wi-Fi hacia atrás si el router está muy lejos."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿A qué distancia máxima de la puerta metálica debo poner un repetidor o Gateway G2?",
+      "a": "Lo ideal es entre 2 y 4 metros del borde interior de la puerta, con visión directa hacia la cerradura y sin muros de hormigón ni electrodomésticos grandes en medio."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿El metal de la puerta afecta al lector de huellas o al teclado táctil?",
+      "a": "El aluminio o metal de la puerta no bloquea el lector capacitivo ni el teclado frontal porque ambos quedan por fuera del marco; únicamente exige calibrar bien la alineación del pestillo para evitar roces por dilatación térmica."
     }
   ],
   "related": [
-    "/control-desde-el-celular-wifi-y-puentes/",
-    "/control-desde-el-celular-wifi-y-puentes/como-compartir-acceso-de-administrador-con-coanfitriones-para-controlar-alquileres-desde-el-extranjero/",
-    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-chime-wifi-eufy-y-gateway-g2-generico-para-controlar-alquileres-desde-el-extranjero/",
-    "/control-desde-el-celular-wifi-y-puentes/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-para-controlar-alquileres-desde-el-extranjero/"
+    "/control-desde-el-celular-wifi-y-puentes/apertura-remota-de-emergencia-para-entregas-y-visitas-en-casas-grandes-de-dos-o-tres-pisos/",
+    "/control-desde-el-celular-wifi-y-puentes/por-que-las-cerraduras-wifi-exigen-red-2-4-ghz-con-iphone-apple-tv-y-android/",
+    "/control-desde-el-celular-wifi-y-puentes/que-pasa-si-se-corta-el-internet-o-la-luz-en-casa-con-iphone-apple-tv-y-android/",
+    "/control-desde-el-celular-wifi-y-puentes/cuanto-ancho-de-banda-y-datos-consume-una-cerradura-wifi-con-iphone-apple-tv-y-android/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-en-departamentos-con-paredes-de-concreto.webp"
 }

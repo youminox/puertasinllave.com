@@ -4,157 +4,120 @@
   "path": "/puentes-wifi-baterias-y-accesorios/accesorio-switchbot-hub-mini-y-keypad-touch-para-cerraduras-teeho-y-eufy/",
   "isPillar": false,
   "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "switchbot hub mini y keypad touch para cerraduras teeho y eufy",
   "title": "SwitchBot Hub Mini Matter y Keypad Touch exterior compatible con cerraduras TEEHO y eufy",
-  "seoTitle": "SwitchBot Hub Mini Matter y Keypad Touch exterior compatible con cerraduras TEEHO y eufy | PuertaSinLlave.com",
-  "metaDescription": "Guía y comparativa de SwitchBot Hub Mini Matter y Keypad Touch exterior compatible con cerraduras TEEHO y eufy en Amazon EE. UU. Precio (US$39–$79), medidas compatibles, acceso, códigos de huéspedes y Wi-Fi.",
-  "excerpt": "Análisis completo de SwitchBot Hub Mini Matter y Keypad Touch exterior compatible con cerraduras TEEHO y eufy: precio en Amazon, medidas de puerta, acceso, huéspedes y accesorios remotos.",
-  "quickAnswer": "En nuestro análisis de SwitchBot Hub Mini Matter y Keypad Touch exterior compatible con cerraduras TEEHO y eufy, el precio en Amazon EE. UU. ronda US$39–$79 y exige medidas de puerta Hub en enchufe + Keypad adhesivo/atornillado. Ofrece acceso mediante agrega huella y pin al lock pro; sobre huéspedes: permite códigos temporales airbnb, y para control remoto: puente imprescindible para uso remoto.",
-  "readingMinutes": 7,
+  "seoTitle": "SwitchBot Hub Mini Matter y Keypad Touch exterior compatible con cerraduras TEEHO y eufy | puertasinllave.com",
+  "metaDescription": "Análisis del SwitchBot Hub Mini Matter y Keypad Touch IP65: compatibilidad con Matter, montaje sin cambiar bombín y convivencia con cerraduras TEEHO y eufy.",
+  "excerpt": "Cómo funcionan el SwitchBot Hub Mini Matter y el Keypad Touch IP65 en puertas con restricciones de fachada y cómo conviven con cerraduras TEEHO y eufy.",
+  "quickAnswer": "El SwitchBot Hub Mini Matter conecta por Wi-Fi de 2.4 GHz al sistema SwitchBot Lock y permite añadir acceso exterior IP65 mediante el Keypad Touch con huella, PIN y NFC. No controla directamente cerraduras TEEHO ni eufy, pero resulta la alternativa técnica ideal para puertas interiores o edificios donde no se puede sustituir el bombín exterior.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0472, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): smart lock accessory switchbot hub mini y keypad touch displayed neatly next to a modern digital lock on an oak table, on a contemporary Scandinavian home office interior wood door, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'SwitchBot Hub Mini Matter y Keypad Touch exterior compatible con cerraduras TEEHO y eufy' (switchbot hub mini y keypad touch para cerraduras teeho y eufy) for puertasinllave.com, featuring equipment in matte charcoal black with brushed aluminum accents, inside a bright contemporary apartment with minimalist decor, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "SwitchBot Hub Mini Matter y Keypad Touch exterior compatible con cerraduras TEEHO y eufy"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Revisar en detalle **SwitchBot Hub Mini Matter y Keypad Touch exterior compatible con cerraduras TEEHO y eufy** es fundamental antes de comprar en **Amazon Estados Unidos (`amazon.com`)** para tu casa, departamento o alquiler temporal. En esta ficha verificamos el **precio orientativo (US$39–$79)**, la **compatibilidad exacta con las medidas de tu puerta (Hub en enchufe + Keypad adhesivo/atornillado)**, las **formas de acceso (Agrega huella y PIN al Lock Pro)**, si permite **códigos temporales para huéspedes (Permite códigos temporales Airbnb)** y **qué accesorios exige para control remoto (Puente imprescindible para uso remoto)**."
+      "text": "En edificios con reglamentos estrictos de consorcio donde está prohibido taladrar la puerta o cambiar el bombín exterior, instalar un cerrojo completo como el **TEEHO TE002** o la **eufy C220** resulta inviable. Para esos casos o para puertas interiores de servicio, el **SwitchBot Hub Mini Matter** junto al **SwitchBot Keypad Touch** permite automatizar el giro interior sin alterar la fachada. En el [hub de puentes Wi-Fi, baterías y accesorios](/puentes-wifi-baterias-y-accesorios/) repasamos todas las alternativas según el tipo de puerta."
     },
     {
       "type": "h2",
-      "text": "Precio, formas de acceso y análisis para casa, departamento o Airbnb"
+      "text": "Cómo opera el ecosistema SwitchBot frente a cerrojos TEEHO y eufy"
     },
     {
       "type": "p",
-      "text": "Dentro del rango de **US$39–$79**, las alternativas centradas en **SwitchBot Hub Mini Matter y Keypad Touch exterior** destacan por equilibrar rapidez de apertura y fiabilidad mecánica. Combinar **Agrega huella y PIN al Lock Pro** te permite adaptar el acceso diario para niños, adultos mayores, inquilinos o visitantes ocasionales sin depender de copias físicas de llaves."
+      "text": "El **SwitchBot Keypad Touch** es un teclado exterior con protección **IP65**, lector de huella biométrica, PIN y tarjetas **NFC**, que se comunica por Bluetooth cifrado con el motor interior **SwitchBot Lock** o **Lock Pro**. Al añadir el **SwitchBot Hub Mini Matter**, ese conjunto gana acceso Wi-Fi remoto en **2.4 GHz** e integración con **Matter** para Apple Home, Alexa y Google Home. Es fundamental aclarar que el Keypad Touch no desbloquea cerraduras **TEEHO** ni **eufy**, ya que cada fabricante cifra su propio teclado. Si tu puerta principal usa TEEHO Bluetooth, el puente correcto es el [Gateway Wi-Fi G2 para cerraduras Bluetooth](/puentes-wifi-baterias-y-accesorios/accesorio-gateway-wifi-g2-ttlock-tuya-en-amazon-estados-unidos-precio/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Componente",
+        "Función principal",
+        "Protección / Red",
+        "Uso ideal en vivienda o Airbnb"
+      ],
+      "rows": [
+        [
+          "SwitchBot Hub Mini Matter",
+          "Puente Wi-Fi a Bluetooth + IR + Matter",
+          "Wi-Fi 2.4 GHz + BLE 5.0",
+          "Control remoto de SwitchBot Lock y climatización"
+        ],
+        [
+          "SwitchBot Keypad Touch",
+          "Teclado PIN + huella + NFC exterior",
+          "IP65 exterior / pilas CR123A",
+          "Añadir biometría a puertas sin cambiar cilindro"
+        ],
+        [
+          "TEEHO Smart Lock + G2",
+          "Cerrojo completo motorizado + puente",
+          "Bluetooth TTLock + Wi-Fi 2.4 GHz",
+          "Reemplazo estándar americano de 54 mm"
+        ],
+        [
+          "eufy Smart Lock C220",
+          "Cerrojo biométrico todo en uno",
+          "Wi-Fi integrado + IP53",
+          "Airbnb sin hubs adicionales ni suscripción"
+        ]
+      ],
+      "caption": "SwitchBot Hub Mini Matter y Keypad Touch frente a soluciones TEEHO y eufy"
+    },
+    {
+      "type": "h2",
+      "text": "Recomendaciones de montaje y alineación para evitar atascos"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Fijación del Keypad Touch:** instala el teclado a una altura de **130 a 145 cm** sobre una superficie limpia con su adhesivo **3M VHB** o con los dos tornillos incluidos si el marco es de madera.",
+        "**Calibración de giro:** si la puerta roza con el marco, el motor interior puede abortar el cierre automático; conviene añadir un [cierrapuertas hidráulico y sensor para Auto-Lock](/puentes-wifi-baterias-y-accesorios/accesorio-sensor-puerta-y-cierrapuertas-automatico-para-airbnb-y-alquiler-temporal/) en puertas pesadas.",
+        "**Emisor infrarrojo integrado:** aprovecha el IR del Hub Mini para apagar el aire acondicionado cuando el huésped salga y bloquee la puerta.",
+        "**Puertas nuevas sin perforar:** si decides migrar a un cerrojo tradicional TEEHO o eufy en otra entrada, utiliza el [kit de instalación DEWALT D180004 de 54 mm y 25 mm](/puentes-wifi-baterias-y-accesorios/accesorio-kit-brocas-sierras-copa-dewalt-d180004-para-airbnb-y-alquiler-temporal/)."
+      ]
     },
     {
       "type": "callout",
       "variant": "etiqueta",
-      "title": "Cómo comprobar las medidas de tu puerta antes de comprar (SwitchBot Hub Mini Matter y Keypad Touch exterior)",
-      "text": "• Compatibilidad física verificada: Hub en enchufe + Keypad adhesivo/atornillado.\n• Paso 1: Mide del borde de la puerta al centro del orificio (debe dar 60 mm / 2-3/8\" o 70 mm / 2-3/4\").\n• Paso 2: Confirma que el grosor esté dentro del rango tolerado y que el cerrojo sea tipo tubular (deadbolt) independiente; si es caja embutida (mortise) o edificio con restricción, opta por sistema retrofit interior."
+      "text": "El SwitchBot Keypad Touch utiliza dos pilas de litio CR123A de 3 V (no pilas AA), ofreciendo una autonomía aproximada de hasta dos años en uso doméstico moderado antes de requerir reemplazo.",
+      "title": "Tipo de batería del teclado exterior"
     },
     {
       "type": "h2",
-      "text": "Tabla comparativa en Amazon EE. UU.: SwitchBot Hub Mini Matter y Keypad Touch exterior compatible con cerraduras TEEHO y eufy"
+      "text": "Integración con Matter y escenarios de alquiler temporal"
     },
     {
       "type": "p",
-      "text": "Compara nuestra selección principal frente a los modelos líderes de **TEEHO** y **eufy Security** evaluando precio, medidas, códigos temporales y requisito de puente Wi-Fi:"
-    },
-    {
-      "type": "table",
-      "caption": "Comparativa técnica de compatibilidad y control remoto para SwitchBot Hub Mini Matter y Keypad Touch exterior compatible con cerraduras TEEHO y eufy",
-      "headers": [
-        "Modelo en Amazon EE. UU.",
-        "Precio y Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Control a Distancia / Accesorios"
-      ],
-      "rows": [
-        [
-          "**Selección de esta Guía: SwitchBot Hub Mini Matter y Keypad Touch exterior**",
-          "US$39–$79 · Hub en enchufe + Keypad adhesivo/atornillado",
-          "Agrega huella y PIN al Lock Pro · Permite códigos temporales Airbnb",
-          "Puente imprescindible para uso remoto"
-        ],
-        [
-          "**TEEHO TE002 ([Ver reseña](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/))**",
-          "US$45–$59 · Backset 60/70 mm · Grosor 35–50 mm",
-          "Huella 0.3s + Código PIN + Llave · 1 uso offline",
-          "100 % local (no tiene app ni puente Wi-Fi)"
-        ],
-        [
-          "**eufy Smart Lock C220 ([Ver reseña](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/))**",
-          "US$119–$149 · Backset 60/70 mm · Grosor 35–55 mm",
-          "Huella + PIN + App + Llave · Códigos por fechas",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
-        ],
-        [
-          "**eufy C210 ([Ver reseña](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)) / SwitchBot Lock Pro**",
-          "US$89–$109 (C210) o Retrofit universal sin taladrar",
-          "Teclado PIN Wi-Fi (C210) o sobre cilindro actual",
-          "Wi-Fi integrado (C210) o Hub Mini (SwitchBot)"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Códigos temporales para huéspedes y accesorios para funcionar a distancia"
-    },
-    {
-      "type": "callout",
-      "variant": "fabricante",
-      "title": "Alcance real de huéspedes y conectividad remota",
-      "text": "• Gestión de códigos temporales: Permite códigos temporales Airbnb.\n• Requisito de control desde el celular a distancia: Puente imprescindible para uso remoto.\n• Tip extra: si usas el equipo en puerta exterior o red Wi-Fi activa, instala pilas AA de litio de 1.5V (Energizer Ultimate Lithium) en lugar de recargables 1.2V para evitar falsos avisos de batería agotada."
-    },
-    {
-      "type": "h2",
-      "text": "3 pasos para comprobar compatibilidad y pedir en Amazon EE. UU."
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con regla o nuestro Verificador Interactivo",
-          "text": "Comprueba en persona el criterio físico (Hub en enchufe + Keypad adhesivo/atornillado) o usa nuestro [Verificador de Medidas](/verificador-de-medidas/) para confirmar en segundos si entra directo o pide adaptador."
-        },
-        {
-          "name": "Confirma si necesitas crear códigos estando fuera de casa",
-          "text": "Si gestionas un Airbnb desde otra ciudad, asegúrate de elegir modelos con Wi-Fi directo (eufy C210/C220) o añade el Puente Gateway G2 si eliges un equipo Bluetooth."
-        },
-        {
-          "name": "Revisa acabado, stock y envío en Amazon Estados Unidos",
-          "text": "Haz clic en nuestras tarjetas para verificar disponibilidad en Matte Black o Satin Nickel en Amazon.com (o conmuta a Amazon.es si estás en España)."
-        }
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Aviso sobre redes Wi-Fi 5 GHz y respaldo físico",
-      "text": "Todas las cerraduras inteligentes con Wi-Fi o puentes Gateway operan exclusivamente en redes Wi-Fi de 2.4 GHz (no conectan a bandas exclusivas 5 GHz) y guardan una llave mecánica o puerto USB-C exterior para abrir si las pilas llegan al 0 %."
+      "text": "Para anfitriones que combinan una entrada principal con cerrojo **eufy C220** y una puerta interior hacia el garaje o un departamento con cerradura europea multipunto, el **SwitchBot Hub Mini Matter** permite crear códigos temporales desde cualquier país y centralizar estados en **Apple Home**. Consulta las variantes con y sin teclado en la guía de [SwitchBot Hub Mini Matter y Keypad Touch en Amazon Estados Unidos](/puentes-wifi-baterias-y-accesorios/accesorio-switchbot-hub-mini-y-keypad-touch-en-amazon-estados-unidos-precio/)."
     },
     {
       "type": "cta",
-      "text": "¿Tienes dudas sobre si este modelo entra en el espesor de tu puerta o qué puente Wi-Fi necesita? Pregunta al instante a nuestro Asesor IA."
+      "text": "Verifica las opciones de paquete y disponibilidad actual en las tarjetas de Amazon integradas, o pide al Asesor IA que valide si tu puerta admite montaje interior o cerrojo estándar."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué medidas necesita mi puerta para instalar SwitchBot Hub Mini Matter y Keypad Touch exterior?",
-      "a": "La compatibilidad oficial exige: Hub en enchufe + Keypad adhesivo/atornillado. Compruébalo con una cinta métrica antes de realizar el pedido."
+      "q": "¿Puedo usar el SwitchBot Keypad Touch para abrir una cerradura TEEHO o eufy?",
+      "a": "No. El SwitchBot Keypad Touch se vincula únicamente con los motores SwitchBot Lock y Lock Pro mediante protocolo Bluetooth cifrado propietario. No es compatible con cerrojos TEEHO ni con cerraduras eufy, que ya integran su propio teclado o lector biométrico."
     },
     {
-      "q": "¿Permite crear códigos temporales para huéspedes de Airbnb o visitas?",
-      "a": "Permite códigos temporales Airbnb"
+      "q": "¿El SwitchBot Hub Mini Matter funciona con Apple Home y Alexa?",
+      "a": "Sí. El Hub Mini Matter convierte las señales Bluetooth de SwitchBot a Wi-Fi de 2.4 GHz y las expone como dispositivos Matter compatibles con Apple Home, Amazon Alexa y Google Home sin cuotas mensuales."
     },
     {
-      "q": "¿Qué accesorios requiere para abrir o programar códigos desde el celular a distancia?",
-      "a": "Puente imprescindible para uso remoto"
-    },
-    {
-      "q": "¿Qué formas de acceso incluye además del teléfono o código?",
-      "a": "Cuenta con: Agrega huella y PIN al Lock Pro, permitiendo entrar aunque no tengas batería en el celular."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Smart Door Locks & Home Security Catalog",
-      "url": "https://www.amazon.com/Best-Sellers-Tools-Home-Improvement-Door-Deadbolts/zgbs/hi/511330"
-    },
-    {
-      "label": "ANSI/BHMA A156 Builders Hardware Compatibility Standards",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué nivel de resistencia climática ofrece el Keypad Touch en exteriores?",
+      "a": "Tiene certificación IP65 frente a lluvia y polvo y opera entre -20 °C y 66 °C, por lo que resiste intemperie directa mejor que muchos teclados básicos de interior."
     }
   ],
   "related": [
-    "/puentes-wifi-baterias-y-accesorios/",
-    "/puentes-wifi-baterias-y-accesorios/accesorio-pilas-energizer-ultimate-lithium-aa-para-cerraduras-teeho-y-eufy/",
-    "/puentes-wifi-baterias-y-accesorios/accesorio-bateria-recargable-eufy-10000mah-para-cerraduras-teeho-y-eufy/",
-    "/puentes-wifi-baterias-y-accesorios/accesorio-caja-guardallaves-pared-lockbox-para-cerraduras-teeho-y-eufy/"
+    "/puentes-wifi-baterias-y-accesorios/accesorio-kit-brocas-sierras-copa-dewalt-d180004-para-airbnb-y-alquiler-temporal/",
+    "/puentes-wifi-baterias-y-accesorios/accesorio-sensor-puerta-y-cierrapuertas-automatico-para-airbnb-y-alquiler-temporal/",
+    "/puentes-wifi-baterias-y-accesorios/accesorio-gateway-wifi-g2-ttlock-tuya-en-amazon-estados-unidos-precio/",
+    "/puentes-wifi-baterias-y-accesorios/accesorio-switchbot-hub-mini-y-keypad-touch-en-amazon-estados-unidos-precio/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/accesorio-switchbot-hub-mini-y-keypad-touch-para-cerraduras-teeho-y-eufy.webp"
 }

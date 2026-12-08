@@ -4,141 +4,118 @@
   "path": "/baterias-autonomia-y-emergencias-sin-energia/comportamiento-de-las-pilas-en-temperaturas-bajo-cero-en-cerraduras-teeho-te001-y-te002/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "comportamiento de las pilas en temperaturas bajo cero en cerraduras teeho te001 y te002",
   "title": "Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002",
-  "seoTitle": "Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002 | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002: guía energética de baterías y emergencias: por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °c en cerraduras teeho te001 y te002.",
-  "quickAnswer": "Para dominar Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002 | puertasinllave.com",
+  "metaDescription": "Por qué las pilas alcalinas caen bajo cero y el litio 1.5 V resiste hasta -40 °C en cerraduras TEEHO TE001 y TE002. Guía técnica para evitar bloqueos en…",
+  "excerpt": "Descubre por qué las pilas alcalinas fallan por debajo de 0 °C en cerraduras TEEHO TE001 y TE002 y por qué las AA de litio 1.5 V garantizan apertura estable hasta -40 °C.",
+  "quickAnswer": "Las pilas alcalinas pierden más del 50 % de su capacidad bajo cero porque su electrolito acuoso se vuelve viscoso y no entrega corriente al motor de la TEEHO TE001 o TE002. Las pilas AA de litio de 1.5 V (Li-FeS2) operan sin pérdidas hasta -40 °C.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1193, Three-quarter architectural entryway photograph (50mm lens): frost resistant lithium AA battery in cold weather door lock in scenario en cerraduras teeho te001 y te002, on a sleek matte white modern apartment hallway door, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002' (comportamiento de las pilas en temperaturas bajo cero en cerraduras teeho te001 y te002) for puertasinllave.com, featuring equipment in deep navy blue with satin metallic trim, beside a neat storage shelf in a sunlit modern room, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía energética de baterías y emergencias: por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °c en cerraduras teeho te001 y te002** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Una mañana de enero a **-12 °C** puedes marcar tu PIN en la **TEEHO TE001**, escuchar el pitido de confirmación en el teclado y ver cómo el pasador apenas avanza un par de milímetros antes de detenerse. Ese fallo típico del invierno no significa que las pilas alcalinas recién instaladas estén vacías: la química interna de dióxido de manganeso se vuelve tan lenta con el frío que no logra entregar el pico de amperaje que exige el motor."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002"
+      "text": "Por qué las alcalinas se desploman bajo cero y el litio resiste hasta -40 °C"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía energética de baterías y emergencias: por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °c en cerraduras teeho te001 y te002** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Las pilas alcalinas convencionales utilizan un electrolito acuoso de hidróxido de potasio. Cuando la temperatura ambiental desciende por debajo de **0 °C**, la viscosidad de ese líquido aumenta y frena la movilidad de los iones; a **-18 °C**, una alcalina pierde más del **50 %** de su capacidad efectiva bajo carga de motor. En cambio, las pilas **AA de litio-disulfuro de hierro (Li-FeS2)** de **1.5 V** emplean un electrolito orgánico no acuoso que mantiene el voltaje estable incluso a **-40 °C**, convirtiéndose en el estándar obligatorio para puertas exteriores en zonas nevadas con **TEEHO TE001** o **TEEHO TE002**."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Rango térmico",
+        "Alcalina estándar 1.5 V",
+        "Litio AA (Li-FeS2) 1.5 V",
+        "Recargable NiMH 1.2 V"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "20 °C a 25 °C (interior)",
+          "100 % de capacidad nominal",
+          "100 % y curva plana de voltaje",
+          "Voltaje base bajo (4.8 V en serie)"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "0 °C a -5 °C",
+          "Cae al 65 %–75 % bajo carga",
+          "Mantiene más del 95 % de entrega",
+          "Fuerte autodescarga y caída rápida"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "-15 °C a -40 °C",
+          "Colapso del motor y falso 0 %",
+          "Operación estable sin bloqueos",
+          "Inoperativa en cerraduras digitales"
         ]
-      ]
+      ],
+      "caption": "Rendimiento comparativo de pilas AA según temperatura exterior"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002"
+      "text": "Efectos secundarios del frío en la TEEHO TE002 con huella biométrica"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía energética de baterías y emergencias: por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °c en cerraduras teeho te001 y te002: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
+      "type": "p",
+      "text": "En la **TEEHO TE002**, el frío extremo no solo castiga la batería: la piel reseca o entumecida reduce la conductividad y definición de las crestas dactilares sobre el sensor capacitivo de **0.3 s**, provocando varios reintentos consecutivos que consumen más energía. Además, la condensación matutina al abrir una puerta que separa un interior calefaccionado de un exterior helado puede humedecer el portapilas si no se usan celdas selladas de litio. Si ya escuchas el motor perezoso en invierno, revisa qué hacer cuando [el motor suena lento pero aún responde el teclado](/baterias-autonomia-y-emergencias-sin-energia/que-hacer-si-el-motor-suena-lento-pero-aun-responde-el-teclado-siguiendo-medidas-seguras-para-la-placa/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "El bloque de litio es más liviano y no sulfata",
+      "title": "Ventaja oculta del litio 1.5 V en exteriores"
+    },
+    {
+      "type": "p",
+      "text": "Además de soportar **-40 °C**, las pilas AA de litio pesan casi un tercio menos que las alcalinas y tienen una vida útil de almacenamiento de hasta 20 años prácticamente libres de fugas ácidas."
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Medidas preventivas antes de la primera helada del año"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Instala 4 pilas AA de litio 1.5 V** antes de noviembre si tu puerta da directamente a la calle en zonas de heladas.",
+        "**Lubrica el pasador con grafito seco o PTFE**; nunca uses aceites espesos que se congelan y frenan el cerrojo.",
+        "**Ten a mano la apertura auxiliar:** aprende [cómo abrir con powerbank USB-C en emergencia](/baterias-autonomia-y-emergencias-sin-energia/como-usar-el-puerto-usb-c-de-emergencia-con-powerbank-en-cerraduras-teeho-te001-y-te002/) o lleva una llave física fuera de casa.",
+        "**Evita mezclar químicos:** recuerda [por qué nunca mezclar pilas nuevas con usadas](/baterias-autonomia-y-emergencias-sin-energia/por-que-nunca-mezclar-pilas-nuevas-con-usadas-siguiendo-medidas-seguras-para-la-placa/) ni combinar litio con alcalinas."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Verifica las especificaciones climáticas de las cerraduras **TEEHO TE001** y **TE002** en las tarjetas de Amazon de esta página o consulta al **Asesor IA** para elegir el modelo ideal según tu clima local."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Por qué las pilas alcalinas caen en invierno y el litio aguanta hasta -40 °C en cerraduras TEEHO TE001 y TE002 si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Importa el frío exterior si las pilas van por el lado interior de la puerta?",
+      "a": "El módulo interior de la TEEHO suele estar en el lado calefaccionado de la casa, lo cual ayuda, pero el frío se transmite por el metal de la puerta y el cilindro, enfriando el portapilas por debajo de 5 °C en noches heladas."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Puedo usar pilas AA de litio de 1.5 V todo el año o solo en invierno?",
+      "a": "Sí. Las pilas AA de litio-disulfuro de hierro (Li-FeS2) tienen un voltaje nominal de 1.5 V, totalmente compatible con TEEHO TE001 y TE002. Las que debes evitar son las celdas cilíndricas de ion-litio 14500 de 3.7 V, que quemarían la placa."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Si el teclado enciende pero el pasador no gira en invierno se dañó el motor?",
+      "a": "En el 90 % de los casos se trata de caída temporal de tensión por frío extremo o un roce en el marco contraído por la temperatura, no de una falla permanente del motor."
     }
   ],
   "related": [
-    "/baterias-autonomia-y-emergencias-sin-energia/",
-    "/baterias-autonomia-y-emergencias-sin-energia/pilas-alcalinas-vs-litio-1-5v-vs-recargables-nimh-1-2v-en-puertas-con-alta-exposicion-solar-o-frio/",
-    "/baterias-autonomia-y-emergencias-sin-energia/como-usar-el-puerto-usb-c-de-emergencia-con-powerbank-en-puertas-con-alta-exposicion-solar-o-frio/",
-    "/baterias-autonomia-y-emergencias-sin-energia/el-puerto-usb-c-carga-las-pilas-o-solo-da-energia-temporal-en-puertas-con-alta-exposicion-solar-o-frio/"
+    "/baterias-autonomia-y-emergencias-sin-energia/por-que-nunca-mezclar-pilas-nuevas-con-usadas-siguiendo-medidas-seguras-para-la-placa/",
+    "/baterias-autonomia-y-emergencias-sin-energia/que-hacer-si-el-motor-suena-lento-pero-aun-responde-el-teclado-siguiendo-medidas-seguras-para-la-placa/",
+    "/baterias-autonomia-y-emergencias-sin-energia/como-usar-el-puerto-usb-c-de-emergencia-con-powerbank-en-cerraduras-teeho-te001-y-te002/",
+    "/baterias-autonomia-y-emergencias-sin-energia/cuantos-meses-duran-4-pilas-aa-vs-8-pilas-aa-en-cerraduras-teeho-te001-y-te002/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/comportamiento-de-las-pilas-en-temperaturas-bajo-cero-en-cerraduras-teeho-te001-y-te002.webp"
 }

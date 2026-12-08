@@ -3,142 +3,112 @@
   "pillar": "seguridad-fisica-certificaciones-y-clima",
   "path": "/seguridad-fisica-certificaciones-y-clima/donde-se-guardan-tus-huellas-almacenamiento-local-vs-nube-para-proteger-la-privacidad-familiar/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "donde se guardan tus huellas almacenamiento local vs nube para proteger la privacidad familiar",
   "title": "Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar",
-  "seoTitle": "Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar: análisis técnico de seguridad y resistencia: privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar.",
-  "quickAnswer": "Para dominar Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar | puertasinllave.com",
+  "metaDescription": "Privacidad biométrica en cerraduras digitales: por qué tus huellas se cifran en el chip local y no suben a la nube. Guía para proteger a tu familia.",
+  "excerpt": "Descubre por qué las cerraduras TEEHO y eufy cifran tus huellas en un chip local irreversible sin subir datos biométricos a la nube, protegiendo la privacidad de tu familia.",
+  "quickAnswer": "Las cerraduras digitales confiables como TEEHO TE002 y eufy C220 no guardan fotos de tus huellas ni las envían a la nube. El sensor convierte el relieve del dedo en una plantilla matemática cifrada almacenada exclusivamente en un chip local dentro del módulo interior, garantizando privacidad familiar y apertura en 0.3 segundos incluso sin internet.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1378, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): encrypted local microchip inside smart lock protecting fingerprint template in scenario para proteger la privacidad familiar, on a warm natural oak house front door with dark stone trim, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar' (donde se guardan tus huellas almacenamiento local vs nube para proteger la privacidad familiar) for puertasinllave.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a clean modern garage or studio corner with slate flooring, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **análisis técnico de seguridad y resistencia: privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Al registrar la huella dactilar de tus hijos o pareja en la puerta principal, surge una duda legítima: ¿esa imagen biométrica viaja a servidores externos donde podría filtrarse? En cerraduras serias orientadas a la privacidad familiar como **eufy Security Smart Lock C220** o **TEEHO TE002**, la respuesta es tajante: el **almacenamiento local** cifra el patrón en un chip interno aislado y jamás sube la huella a la nube."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar"
-    },
-    {
-      "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **análisis técnico de seguridad y resistencia: privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Diferencias reales entre almacenamiento local en chip seguro y servidores en la nube"
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Aspecto técnico",
+        "Almacenamiento local (TEEHO / eufy)",
+        "Almacenamiento en la nube (genéricos)"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "**Qué se guarda exactamente**",
+          "Plantilla matemática cifrada (hash irreversible), no una foto de la huella",
+          "Vectores biométricos sincronizados en servidores de terceros"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "**Ubicación física del dato**",
+          "Microcontrolador interno (Secure Element) en el módulo interior de la puerta",
+          "Base de datos remota accesible por internet"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "**Velocidad y operación sin internet**",
+          "Desbloqueo en **0.3 segundos** aunque se corte el Wi-Fi de casa",
+          "Puede sufrir latencia o depender de validación remota"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "**Riesgo ante brecha externa**",
+          "Nulo respecto a datos biométricos: la plantilla nunca sale de la cerradura",
+          "Exposición potencial si el servidor del fabricante sufre un ataque"
         ]
-      ]
+      ],
+      "caption": "Comparativa de arquitectura biométrica para protección de datos familiares"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta análisis técnico de seguridad y resistencia: privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Cómo proteger la privacidad biométrica de tu familia paso a paso"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Verifica la política \"Local Storage\":** elige modelos que declaren explícitamente almacenamiento en chip local y cero suscripciones obligatorias, como la línea **eufy C220** o cerraduras autónomas sin nube como **TEEHO TE002**.",
+        "**Elige algoritmos de autoaprendizaje local:** sensores capacitivos modernos actualizan ligeramente la plantilla en el chip interno conforme crecen los dedos de los niños, sin enviar datos afuera.",
+        "**Borra usuarios individualmente desde el panel o la app:** si un familiar o empleado doméstico deja de necesitar acceso, elimina solo su ranura de memoria en segundos.",
+        "**Exige placa electrónica interior:** recuerda que el chip con las plantillas reside dentro de tu casa, nunca en el lector expuesto a la calle."
       ]
     },
     {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Incluso si alguien desmontara la cerradura por completo, el archivo matemático guardado en el chip no puede reconstruirse para obtener una imagen visual de tu huella dactilar.",
+      "title": "Matemática irreversible, no fotografías"
+    },
+    {
+      "type": "h2",
+      "text": "Refuerza también el entorno físico de tu cerradura biométrica"
+    },
+    {
+      "type": "p",
+      "text": "La privacidad digital va de la mano con la fortaleza física de la puerta. Comprueba [por qué arrancar el panel exterior no compromete la placa interior](/seguridad-fisica-certificaciones-y-clima/seguridad-de-la-placa-electronica-si-arrancan-el-teclado-en-puertas-principales-de-casa/), conoce [cómo funciona la alarma de manipulación integrada](/seguridad-fisica-certificaciones-y-clima/que-es-la-alarma-de-manipulacion-integrada-tamper-alert-en-puertas-principales-de-casa/) y revisa [los grados ANSI/BHMA 1, 2 y 3](/seguridad-fisica-certificaciones-y-clima/que-significa-certificacion-ansi-bhma-grado-1-2-y-3-en-puertas-principales-de-casa/) para asegurar una puerta principal invulnerable."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta precios y disponibilidad en tiempo real de los modelos con almacenamiento local en las tarjetas de Amazon de esta página, o pregúntale al Asesor IA qué cerradura biométrica conviene para tu hogar."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Privacidad biométrica: por qué tu huella se cifra en el chip local y no sube a la nube para proteger datos y privacidad familiar si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Se puede recuperar la imagen de mi huella desde el chip de la cerradura?",
+      "a": "No. Cuando la cerradura convierte tu huella en un código matemático cifrado dentro del chip local, ese proceso es unidireccional. Nadie puede descargar una imagen de tu dedo ni usarla en otro sistema."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué ve la aplicación de eufy en la nube si mis huellas son locales?",
+      "a": "Al iniciar la app, la aplicación solo muestra el nombre o número de usuario que asignaste (por ejemplo, \"Huella 1 - Mamá\") para que puedas borrarla si quieres, pero el patrón biométrico permanece exclusivamente en la memoria interna de la cerradura."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Sigue funcionando la huella si se cae el internet de la casa?",
+      "a": "Sí. Precisamente porque la verificación ocurre dentro del procesador de la puerta, tu familia puede seguir entrando con su huella en 0.3 segundos aunque se corte el servicio de internet o el router esté apagado."
     }
   ],
   "related": [
-    "/seguridad-fisica-certificaciones-y-clima/",
-    "/seguridad-fisica-certificaciones-y-clima/como-evitar-que-la-condensacion-falle-en-el-teclado-en-puertas-al-aire-libre-sin-alero/",
-    "/seguridad-fisica-certificaciones-y-clima/modo-privacidad-interior-deadlock-como-funciona-en-puertas-al-aire-libre-sin-alero/",
-    "/seguridad-fisica-certificaciones-y-clima/seguridad-de-la-placa-electronica-si-arrancan-el-teclado-en-puertas-al-aire-libre-sin-alero/"
+    "/seguridad-fisica-certificaciones-y-clima/que-significa-certificacion-ansi-bhma-grado-1-2-y-3-en-puertas-principales-de-casa/",
+    "/seguridad-fisica-certificaciones-y-clima/diferencia-entre-ip54-ip65-y-ip66-contra-lluvia-y-polvo-en-puertas-principales-de-casa/",
+    "/seguridad-fisica-certificaciones-y-clima/seguridad-de-la-placa-electronica-si-arrancan-el-teclado-en-puertas-principales-de-casa/",
+    "/seguridad-fisica-certificaciones-y-clima/que-es-la-alarma-de-manipulacion-integrada-tamper-alert-en-puertas-principales-de-casa/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/donde-se-guardan-tus-huellas-almacenamiento-local-vs-nube-para-proteger-la-privacidad-familiar.webp"
 }

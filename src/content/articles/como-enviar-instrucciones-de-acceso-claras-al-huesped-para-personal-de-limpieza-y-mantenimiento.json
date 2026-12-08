@@ -4,141 +4,114 @@
   "path": "/codigos-temporales-y-gestion-de-huespedes/como-enviar-instrucciones-de-acceso-claras-al-huesped-para-personal-de-limpieza-y-mantenimiento/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como enviar instrucciones de acceso claras al huesped para personal de limpieza y mantenimiento",
   "title": "Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos",
-  "seoTitle": "Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos: manual operativo de códigos temporales: qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos.",
-  "quickAnswer": "Para dominar Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos | puertasinllave.com",
+  "metaDescription": "Qué mensaje e instrucciones enviar al huésped o personal de mantenimiento para que abra la cerradura digital al primer intento sin errores.",
+  "excerpt": "Redacta instrucciones claras de acceso para que huéspedes, limpieza y técnicos abran cerraduras TEEHO y eufy al primer intento sin llamadas de soporte.",
+  "quickAnswer": "Para que huéspedes y técnicos abran al primer intento, indica cómo despertar el teclado, el PIN exacto seguido de la tecla de confirmación (# o candado), la hora local de activación y esperar 2 segundos a que el motor retraiga el pestillo antes de empujar la puerta.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0734, Low-angle architectural shot showcasing door handle and digital lock alignment: welcome guest message with lock code and door photo on phone in scenario para personal de limpieza y mantenimiento, on a coastal beach house painted wood door under a shaded veranda, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos' (como enviar instrucciones de acceso claras al huesped para personal de limpieza y mantenimiento) for puertasinllave.com, featuring equipment in terracotta copper accent with matte slate body, inside a bright contemporary apartment with minimalist decor, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual operativo de códigos temporales: qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Un huésped cansado tras un vuelo nocturno o un técnico con herramientas en ambas manos no necesita explicaciones largas: necesita saber exactamente qué botón presionar para despertar el teclado y qué tecla confirma el PIN. En nuestra guía de [códigos temporales y gestión de huéspedes](/codigos-temporales-y-gestion-de-huespedes/), redactar instrucciones sin ambigüedades reduce a cero las llamadas de soporte en la puerta."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos"
+      "text": "Diferencias de teclado que confunden al abrir al primer intento"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual operativo de códigos temporales: qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "La mayoría de los bloqueos por intentos fallidos ocurren porque el visitante teclea sin activar la pantalla o olvida la tecla de confirmación. En modelos con teclado físico retroiluminado como la **TEEHO TE001**, **TEEHO TE002** y **TEEHO TE002H**, se presiona cualquier tecla para iluminar si está en reposo, se introduce el PIN y se pulsa el **botón de candado/confirmación** (o la tecla **#** según la serie). En cambio, en pantallas táctiles capacitivas como la **eufy Security Smart Lock C220** y **eufy Security Smart Lock C210**, basta con tocar el panel con el dorso de la mano para activarlo, digitar el código y presionar el ícono de **candado** o **checkmark** inferior. Si el técnico llega de noche o con el vuelo del huésped demorado, conviene tener claro [cómo extender el horario de un código temporal](/codigos-temporales-y-gestion-de-huespedes/que-hacer-si-un-huesped-llega-antes-o-se-retrasa-el-vuelo-desde-otro-pais-o-ciudad-via-app/) antes de reenviar el mensaje."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Modelo instalado",
+        "Cómo despertar el teclado",
+        "Tecla final para abrir",
+        "Señal de apertura exitosa"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "TEEHO TE001 / TE002 / TE002H",
+          "Presionar cualquier botón físico para iluminar",
+          "Botón de candado o confirmación según versión",
+          "Pitido corto y luz verde mientras gira el motor"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "TEEHO Smart Door Lock + G2",
+          "Tocar el panel táctil frontal",
+          "Tecla # (numeral) al finalizar el PIN",
+          "Destello azul/verde y retracción del pestillo"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "eufy Security C220 / C210",
+          "Tocar la pantalla negra con la palma o dedos",
+          "Ícono de verificación / candado en la base",
+          "Tono de confirmación y desbloqueo motorizado"
         ]
+      ],
+      "caption": "Secuencia exacta de tecleo para incluir en el mensaje según el modelo instalado"
+    },
+    {
+      "type": "h2",
+      "text": "Elementos obligatorios en la plantilla de acceso para huéspedes y técnicos"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Indica el código numérico exacto junto con la tecla de cierre o confirmación en negrita (ejemplo: 482915 + botón candado).",
+        "Especifica la franja horaria exacta en hora local en que el PIN estará activo para evitar llegadas anticipadas frente a puerta cerrada.",
+        "Advierte esperar de 2 a 3 segundos hasta que el motor termine de retraer el cerrojo antes de empujar la puerta o girar la manija.",
+        "Incluye una nota breve sobre el uso de dígitos aleatorios del [código virtual anti-espía](/codigos-temporales-y-gestion-de-huespedes/como-funciona-el-codigo-virtual-anti-espia-protegiendo-la-privacidad-y-seguridad/) por si el visitante ingresa acompañado en zonas comunes."
       ]
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos"
+      "text": "Cómo verificar si el mensaje funcionó o hubo errores de tecleo"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual operativo de códigos temporales: qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
+      "type": "p",
+      "text": "Cuando envías instrucciones claras por mensajería automática, el primer intento suele completarse en menos de cinco segundos. Si gestionas una **eufy C220**, **C210** o una **TEEHO con Gateway Wi-Fi G2**, recibirás una notificación en el celular confirmando que el huésped o el personal de mantenimiento desbloqueó la entrada sin contratiempos, evitando llamadas innecesarias para preguntar si ya ingresaron."
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca incluyas en el mensaje de bienvenida la ubicación de la llave física de emergencia ni el Código Maestro de administración; reserva esos datos únicamente para contingencias verificadas por teléfono.",
+      "title": "Seguridad en las instrucciones escritas"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta los modelos con teclados retroiluminados más intuitivos y revisa su disponibilidad actual en las tarjetas de Amazon de esta página o con el Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Qué mensaje enviar al huésped para que abra la puerta al primer intento para personal de limpieza y técnicos si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Por qué el huésped dice que el código no funciona aunque esté bien escrito?",
+      "a": "En la mayoría de las cerraduras digitales el teclado entra en reposo para ahorrar batería; si no se toca antes o si se olvida presionar la tecla de confirmación (# o candado) tras el último dígito, el motor no se activa."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Debo mencionar el bloqueo automático (Auto-Lock) en el mensaje?",
+      "a": "Sí, es muy útil indicar que la cerradura se bloquea sola tras unos segundos (Auto-Lock) para que el personal de limpieza o el huésped no olviden llevar su código al salir brevemente al pasillo."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Sirve enviar una foto del teclado junto al mensaje de bienvenida?",
+      "a": "Una foto en primer plano señalando con una flecha la tecla de confirmación (# o candado) elimina casi el 100 % de las dudas nocturnas en puertas con poca iluminación."
     }
   ],
   "related": [
-    "/codigos-temporales-y-gestion-de-huespedes/",
-    "/codigos-temporales-y-gestion-de-huespedes/codigos-ciclicos-semanales-para-personal-de-limpieza-sin-necesidad-de-descargar-aplicaciones/",
-    "/codigos-temporales-y-gestion-de-huespedes/que-longitud-de-digitos-conviene-usar-en-el-pin-sin-necesidad-de-descargar-aplicaciones/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-enviar-instrucciones-de-acceso-claras-al-huesped-sin-necesidad-de-descargar-aplicaciones/"
+    "/codigos-temporales-y-gestion-de-huespedes/que-hacer-si-un-huesped-llega-antes-o-se-retrasa-el-vuelo-desde-otro-pais-o-ciudad-via-app/",
+    "/codigos-temporales-y-gestion-de-huespedes/auditoria-de-entradas-quien-entro-y-a-que-hora-desde-otro-pais-o-ciudad-via-app/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-funciona-el-codigo-virtual-anti-espia-protegiendo-la-privacidad-y-seguridad/",
+    "/codigos-temporales-y-gestion-de-huespedes/cuantos-codigos-de-usuario-almacena-cada-cerradura-protegiendo-la-privacidad-y-seguridad/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-enviar-instrucciones-de-acceso-claras-al-huesped-para-personal-de-limpieza-y-mantenimiento.webp"
 }

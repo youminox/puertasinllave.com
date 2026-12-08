@@ -4,141 +4,117 @@
   "path": "/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-en-sistemas-retrofit-sin-perforar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "calibracion automatica de orientacion door handing en sistemas retrofit sin perforar",
   "title": "Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro",
-  "seoTitle": "Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro: manual técnico de montaje e instalación: cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro.",
-  "quickAnswer": "Para dominar Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro | puertasinllave.com",
+  "metaDescription": "Cómo ejecutar la calibración automática de orientación (door handing) izquierda/derecha tras instalar un sistema retrofit interior sin perforar.",
+  "excerpt": "Aprende a ejecutar la detección automática de puerta izquierda o derecha (door handing) en sistemas retrofit sin taladro para evitar giros invertidos y atascos.",
+  "quickAnswer": "La calibración automática (**door handing**) enseña al motor si tus bisagras están a la izquierda o derecha midiendo los topes de corriente al abrir y cerrar. Ejecútala primero con la **puerta abierta** y el cerrojo retraído, y luego verifica que entre libre en el marco sin chocar.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1114, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): smart lock bolt cycling automatically during door handing calibration in scenario en sistemas retrofit sin perforar, on a warm natural oak house front door with dark stone trim, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro' (calibracion automatica de orientacion door handing en sistemas retrofit sin perforar) for puertasinllave.com, featuring equipment in olive sage green with anodized silver accents, in a well-organized domestic utility area with natural plants nearby, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual técnico de montaje e instalación: cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Instalas el módulo interior sin hacer un solo agujero, abres la aplicación y al pulsar «Bloquear» el cerrojo se retrae en lugar de salir. Este desfase ocurre cuando se omite o falla la **calibracion automatica de orientacion door handing en sistemas retrofit sin perforar**, un paso breve pero decisivo para que el motor reconozca si las bisagras están a la izquierda o a la derecha."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro"
+      "text": "Qué detecta exactamente el sensor durante el door handing"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual técnico de montaje e instalación: cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Los sistemas retrofit interiores que giran la mariposa existente no «saben» de fábrica hacia qué lado abre tu puerta ni cuántos grados debe rotar la varilla para extender el pasador por completo. Al ejecutar la calibración automática desde la aplicación o mediante el botón físico de servicio, el motor realiza un barrido lento de prueba: mide el consumo de corriente al llegar al tope mecánico de **cerrado** y al tope de **abierto**, grabando el sentido de giro (horario o antihorario) y los límites angulares. Puedes revisar otras guías de puesta en marcha en nuestro [hub de instalación paso a paso](/instalacion-paso-a-paso-y-ajustes-de-puerta/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Posición de bisagras (desde dentro)",
+        "Giro para bloquear el cerrojo",
+        "Error típico si falla la calibración"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Bisagras a la izquierda",
+          "Sentido horario o antihorario hacia el marco izquierdo",
+          "La app marca «Cerrado» cuando el pasador está retraído"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
-        ],
-        [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Bisagras a la derecha",
+          "Sentido inverso hacia el marco derecho",
+          "El motor intenta seguir girando contra el tope y pita error"
         ]
-      ]
+      ],
+      "caption": "Comportamiento del motor según la ubicación de las bisagras vistas desde el interior"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro"
+      "text": "Pasos para ejecutar una calibración limpia sin falsos topes"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Abre la puerta antes de iniciar el proceso",
+          "text": "Deja la hoja abierta unos centímetros para que el primer barrido de prueba no choque contra un recibidor mal alineado."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual técnico de montaje e instalación: cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Coloca el pasador en posición retraída (abierto)",
+          "text": "Gira manualmente la carcasa del módulo retrofit hasta que el cerrojo quede totalmente guardado dentro del canto."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Lanza la calibración desde la app o botón interior",
+          "text": "Sigue las indicaciones en pantalla; en la mayoría de modelos el motor avanzará hasta el tope, retrocederá y emitirá un pitido de confirmación."
+        },
+        {
+          "name": "Repite la prueba con la puerta cerrada",
+          "text": "Cierra la hoja suavemente y verifica que el cerrojo alcance exactamente la misma profundidad dentro del marco sin forzar el motor."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Si al probar con la puerta cerrada el pasador golpea el fondo de madera antes de completar su recorrido de 25,4 mm, el motor interpreta ese golpe como el final de carrera y graba un giro incompleto. En ese caso, recuerda profundizar la caja guardapolvo a 25 mm antes de recalibrar.",
+      "title": "Por qué un marco poco profundo arruina la calibración"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "h2",
+      "text": "Cómo resolver fallos repetidos tras calibrar el sentido de puerta"
+    },
+    {
+      "type": "p",
+      "text": "Si después de completar la rutina el motor sigue deteniéndose a mitad de camino o invierte los estados en tu celular, lo primero es verificar que no hayas deformado la placa de montaje al apretarla: recuerda [instalar solo con destornillador manual](/instalacion-paso-a-paso-y-ajustes-de-puerta/por-que-instalar-solo-con-destornillador-manual-antes-de-poner-la-tapa-de-baterias/) para que el eje no tenga fricción lateral. También conviene repasar la secuencia de [calibración automática de orientación antes de cerrar la tapa](/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-antes-de-poner-la-tapa-de-baterias/) y confirmar que la [caja guardapolvo detrás del recibidor tenga 25 mm](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-la-caja-guardapolvo-detras-del-recibidor-antes-de-poner-la-tapa-de-baterias/) libres."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Quieres ver qué cerraduras inteligentes y módulos retrofit incluyen calibración guiada desde la app? Revisa disponibilidad actual en las tarjetas de Amazon o consulta a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en sistemas retrofit interiores sin taladro si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Debo recalibrar el door handing cada vez que cambio las pilas?",
+      "a": "Es obligatorio volver a calibrar si retiras las baterías principales durante mucho tiempo en ciertos modelos, si cambias el adaptador de la varilla o si desmontas el módulo para limpiar o reajustar la placa trasera."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿La calibración automática también configura el sensor de puerta abierta/cerrada?",
+      "a": "Sí, algunos sistemas retrofit con sensor magnético de puerta incluida (DoorSense o similar) piden realizar dos pasos: primero calibrar el giro del pasador y luego registrar la posición cerrada y abierta frente al imán del marco."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Por qué mi cerradura pasa la calibración con la puerta abierta pero falla al cerrarla?",
+      "a": "Porque una puerta que se deforma con la humedad o un pestillo que roza en el recibidor crea un pico de resistencia eléctrica que confunde al microcontrolador. Alinea el marco primero y vuelve a calibrar."
     }
   ],
   "related": [
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-evitando-que-el-motor-se-trabe/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-alinear-el-recibidor-strike-plate-si-el-pasador-roza-evitando-que-el-motor-se-trabe/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-evitando-que-el-motor-se-trabe/"
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/por-que-instalar-solo-con-destornillador-manual-antes-de-poner-la-tapa-de-baterias/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-antes-de-poner-la-tapa-de-baterias/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-la-caja-guardapolvo-detras-del-recibidor-antes-de-poner-la-tapa-de-baterias/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/por-que-instalar-solo-con-destornillador-manual-en-puertas-estandar-de-madera/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/calibracion-automatica-de-orientacion-door-handing-en-sistemas-retrofit-sin-perforar.webp"
 }

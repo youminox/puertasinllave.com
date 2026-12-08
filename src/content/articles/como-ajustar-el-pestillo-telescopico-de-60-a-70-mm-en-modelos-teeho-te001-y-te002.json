@@ -4,141 +4,120 @@
   "path": "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-en-modelos-teeho-te001-y-te002/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como ajustar el pestillo telescopico de 60 a 70 mm en modelos teeho te001 y te002",
   "title": "Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002",
-  "seoTitle": "Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002 | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002: manual técnico de montaje e instalación: cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras teeho te001 y te002.",
-  "quickAnswer": "Para dominar Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002 | puertasinllave.com",
+  "metaDescription": "Cómo ajustar el pestillo telescópico de 60 mm (2-3/8\") a 70 mm (2-3/4\") en cerraduras TEEHO TE001 y TE002 sin romper la leva interna.",
+  "excerpt": "Aprende a girar y extender correctamente el pestillo telescópico de 60 mm a 70 mm en TEEHO TE001 y TE002 sin romper la leva interna.",
+  "quickAnswer": "Para pasar el pestillo de TEEHO TE001 y TE002 de 60 mm a 70 mm sin romperlo, retrae el pasador, gira la parte trasera del cuerpo unos grados para liberar el tope, deslízala hasta la marca de 70 mm (2-3/4\") y gírala de vuelta hasta oír el clic de bloqueo, dejando la marca UP hacia arriba.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1086, Low-angle architectural shot showcasing door handle and digital lock alignment: twisting adjustable deadbolt latch cam from 60mm to 70mm in scenario en modelos teeho te001 y te002, on a freshly painted slate blue residential front door with brass house hardware, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002' (como ajustar el pestillo telescopico de 60 a 70 mm en modelos teeho te001 y te002) for puertasinllave.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a clean stone countertop with neatly arranged accessories, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual técnico de montaje e instalación: cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras teeho te001 y te002** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Al sacar de la caja una **TEEHO TE001** o **TEEHO TE002**, el pestillo telescópico viene ajustado de fábrica en **60 mm (2-3/8\")**. Si tu puerta tiene el centro del orificio principal a **70 mm (2-3/4\")** desde el canto y colocas el pestillo sin extenderlo, el cilindro quedará corto y el teclado exterior quedará descentrado o sin apoyo. El problema es que muchos usuarios intentan estirar el pestillo tirando con fuerza bruta, rompiendo las pestañas plásticas o metálicas de su leva interna."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002"
+      "text": "Cómo funciona la leva giratoria de 60 mm a 70 mm en TEEHO"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual técnico de montaje e instalación: cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras teeho te001 y te002** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "El pestillo de los modelos **TEEHO TE001** y **TEEHO TE002** cuenta con una carcasa deslizante y una leva giratoria que bloquea dos posiciones exactas: **60 mm** y **70 mm** (medidos desde el borde del canto de la puerta hasta el centro exacto de la cruz del mecanismo). En el cuerpo del pestillo verás las marcas grabadas o flechas indicadoras. Para cambiar de medida, no debes tirar del extremo frontal del pasador: debes sujetar la cara plana del pestillo con una mano y girar la mitad trasera —o rotar la leva siguiendo la flecha— hasta que el mecanismo libere el tope y se deslice con un clic nítido hasta la marca de **70 mm**. Consulta también cómo [girar la leva del pestillo sin romperlo](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-manteniendo-el-teclado-recto-a-nivel/) para ver su impacto en la nivelación."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Medida de backset",
+        "Equivalencia en pulgadas",
+        "Posición de la ranura central (tailpiece)",
+        "Uso habitual en puertas"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "60 mm",
+          "2-3/8\"",
+          "Centrada en el eje del orificio de 54 mm (en horizontal)",
+          "Puertas interiores, departamentos y acceso estándar"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
-        ],
-        [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "70 mm",
+          "2-3/4\"",
+          "Centrada en el eje del orificio de 54 mm (en horizontal)",
+          "Puertas principales residenciales y marcos anchos"
         ]
-      ]
+      ],
+      "caption": "Referencia de medidas de backset y posición de la leva en TEEHO TE001 y TE002"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002"
+      "text": "Paso a paso para extender el pestillo sin forzar los topes"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Mide el backset real de tu puerta",
+          "text": "Mide con cinta métrica desde el borde exterior del canto de la puerta hasta el centro del agujero de 54 mm; confirma si es 60 mm (2-3/8\") o 70 mm (2-3/4\")."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual técnico de montaje e instalación: cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras teeho te001 y te002: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Retrae el pasador antes de girar",
+          "text": "Asegúrate de que el cerrojo esté completamente guardado dentro de la carcasa para que la leva interna no esté bajo tensión."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Gira y desliza hasta el clic de 70 mm",
+          "text": "Sujeta el cuerpo frontal y gira la sección trasera unos 15–20 grados en el sentido indicado, estira hasta la posición de 70 mm y vuelve a girar en sentido contrario hasta oír el bloqueo."
+        },
+        {
+          "name": "Verifica la palabra UP y la orientación horizontal",
+          "text": "Al introducir el pestillo en la puerta, la marca «UP» o flecha superior debe apuntar hacia arriba y el orificio central debe quedar en horizontal."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Al mirar a través del agujero de 54 mm con el pestillo ya puesto, la cruz receptora de la varilla debe quedar exactamente en el centro geométrico del círculo. Si queda desplazada hacia el canto, el pestillo sigue en 60 mm o no trabó bien en la muesca de 70 mm.",
+      "title": "Evita que el teclado quede torcido o descentrado"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "h2",
+      "text": "Qué revisar si el pasador se endurece tras ajustar el backset"
+    },
+    {
+      "type": "p",
+      "text": "Un error clásico es extender el pestillo a **70 mm** pero dejar la leva mal encajada, lo que provoca que el pestillo se encoja de nuevo al empujar la varilla plana. Antes de cerrar el montaje, haz siempre la prueba con la [puerta abierta durante el ensamble](/instalacion-paso-a-paso-y-ajustes-de-puerta/orden-de-ensamble-con-la-puerta-siempre-abierta-evitando-que-el-motor-se-trabe/) y verifica si el marco requiere [alinear el recibidor metálico](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-alinear-el-recibidor-strike-plate-si-el-pasador-roza-manteniendo-el-teclado-recto-a-nivel/) o revisar los [burletes de goma](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-burletes-de-goma-si-exigen-empujar-la-puerta-evitando-que-el-motor-se-trabe/). Para ver el flujo completo de montaje, vuelve al [hub de instalación paso a paso](/instalacion-paso-a-paso-y-ajustes-de-puerta/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Revisa las especificaciones y disponibilidad actual de TEEHO TE001 y TEEHO TE002 en las tarjetas de Amazon de la página o consulta al Asesor IA para confirmar si tu puerta usa 60 mm o 70 mm."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en cerraduras TEEHO TE001 y TE002 si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Cómo sé con certeza si mi puerta necesita 60 mm o 70 mm?",
+      "a": "Mide desde el canto plano de la puerta (no desde la moldura del marco) hasta el centro exacto del agujero redondo de 54 mm. Si mide 6 cm, es 60 mm (2-3/8\"); si mide 7 cm, es 70 mm (2-3/4\")."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Por qué el pestillo se devuelve a 60 mm cuando intento meter el teclado?",
+      "a": "Probablemente el pestillo quedó a mitad de recorrido sin hacer clic en la muesca de bloqueo de 70 mm. Sácalo de la puerta, verifica que la ranura esté horizontal y gira la leva hasta que quede firmemente trabado en 70 mm."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿El ajuste del pestillo es idéntico en TEEHO TE001 y TEEHO TE002?",
+      "a": "Sí, ambos modelos comparten el mismo sistema de pestillo telescópico ajustable entre 60 mm y 70 mm con leva giratoria y orientación UP hacia arriba."
     }
   ],
   "related": [
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-en-sistemas-retrofit-sin-perforar/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-pasar-el-cable-plano-sin-pellizcarlo-al-montar-en-sistemas-retrofit-sin-perforar/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-en-sistemas-retrofit-sin-perforar/"
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-burletes-de-goma-si-exigen-empujar-la-puerta-evitando-que-el-motor-se-trabe/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-manteniendo-el-teclado-recto-a-nivel/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-alinear-el-recibidor-strike-plate-si-el-pasador-roza-manteniendo-el-teclado-recto-a-nivel/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/orden-de-ensamble-con-la-puerta-siempre-abierta-manteniendo-el-teclado-recto-a-nivel/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-en-modelos-teeho-te001-y-te002.webp"
 }

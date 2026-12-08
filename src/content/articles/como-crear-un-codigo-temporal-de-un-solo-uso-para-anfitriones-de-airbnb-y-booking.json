@@ -4,141 +4,126 @@
   "path": "/codigos-temporales-y-gestion-de-huespedes/como-crear-un-codigo-temporal-de-un-solo-uso-para-anfitriones-de-airbnb-y-booking/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como crear un codigo temporal de un solo uso para anfitriones de airbnb y booking",
   "title": "Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking",
-  "seoTitle": "Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking: manual operativo de códigos temporales: cómo crear un código temporal de un solo uso (one-time pin) sin internet para anfitriones de airbnb y booking.",
-  "quickAnswer": "Para dominar Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking | puertasinllave.com",
+  "metaDescription": "Crea un código temporal de un solo uso (One-Time PIN) sin internet en cerraduras TEEHO para Airbnb y Booking. Pasos reales, tabla comparativa y errores a…",
+  "excerpt": "Aprende a configurar códigos temporales de un solo uso sin depender de Wi-Fi en cerraduras TEEHO para técnicos, entregas rápidas o huéspedes de Airbnb y Booking.",
+  "quickAnswer": "Un código temporal de un solo uso (One-Time PIN) se graba en la memoria local de cerraduras como **TEEHO TE001** o **TEEHO TE002** usando el Código Maestro, sin requerir Wi-Fi ni aplicaciones. Tras completar una única apertura válida, el cerrojo invalida la clave automáticamente, protegiendo tu propiedad ante visitas puntuales de mantenimiento o entregas.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0700, Side-edge door profile photograph showing deadbolt latch and thickness: entering one-time PIN sequence on matte black keypad in scenario para anfitriones de airbnb y booking, on a contemporary Scandinavian home office interior wood door, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking' (como crear un codigo temporal de un solo uso para anfitriones de airbnb y booking) for puertasinllave.com, featuring equipment in terracotta copper accent with matte slate body, on a matte dark-gray technical mat with measuring tools nearby, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual operativo de códigos temporales: cómo crear un código temporal de un solo uso (one-time pin) sin internet para anfitriones de airbnb y booking** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Imagina que un técnico de climatización llega a tu departamento mientras estás de viaje y el router del edificio se quedó sin internet. Si cuentas con un **código temporal de un solo uso (One-Time PIN)** grabado previamente en la memoria local del cerrojo, podrá entrar una única vez sin depender de Wi-Fi ni aplicaciones."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking"
+      "text": "Cómo opera un One-Time PIN en memoria local sin Wi-Fi"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual operativo de códigos temporales: cómo crear un código temporal de un solo uso (one-time pin) sin internet para anfitriones de airbnb y booking** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "A diferencia de los códigos remotos por nube, el **One-Time PIN** vive en la memoria interna de la cerradura y se marca como invalidado en cuanto el motor completa una apertura válida. En modelos autónomos como el **TEEHO TE001** y el **TEEHO TE002** (con sensor biométrico de **0.3 s**), esta función no requiere puente ni red doméstica. Si gestionas reservas continuas, conviene distinguir cuándo usar un PIN único frente a [programar códigos con fecha y hora exacta](/codigos-temporales-y-gestion-de-huespedes/como-programar-codigos-por-fecha-y-hora-de-check-in-para-personal-de-limpieza-y-mantenimiento/) para estadías de varios días."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Tipo de código offline",
+        "Vigencia en cerradura",
+        "Requiere Wi-Fi / App",
+        "Uso recomendado en Airbnb"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "One-Time PIN (1 solo uso)",
+          "Se auto-borra tras 1 apertura válida",
+          "No (programación local)",
+          "Entrega de llaves, técnicos o early drop-off"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Código de usuario estándar",
+          "Activo hasta borrado manual",
+          "No (en TEEHO TE001/TE002)",
+          "Huéspedes sin conectividad remota"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Código Maestro (Admin)",
+          "Permanente, no abre puerta en algunos modelos",
+          "No",
+          "Solo configuración del propietario"
         ]
-      ]
+      ],
+      "caption": "Comparativa de modos de acceso offline en cerrojos digitales para alquiler temporal"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking"
+      "text": "Pasos para programarlo en teclados TEEHO TE001 y TE002"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Activa el modo de programación",
+          "text": "Pulsa dos veces la tecla TEEHO o candado, introduce tu Código Maestro actual y confirma para entrar al menú local."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual operativo de códigos temporales: cómo crear un código temporal de un solo uso (one-time pin) sin internet para anfitriones de airbnb y booking: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Selecciona la opción de PIN único",
+          "text": "Presiona el dígito correspondiente a códigos temporales en el manual del **TEEHO TE001** o **TEEHO TE002** hasta escuchar el pitido de confirmación."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Define la clave de 4 a 10 dígitos",
+          "text": "Escribe una combinación aleatoria no secuencial y confírmala repitiéndola una segunda vez en el teclado retroiluminado."
+        },
+        {
+          "name": "Verifica antes de enviarlo",
+          "text": "Si pruebas el código en la puerta, recuerda que se consumirá al instante; crea uno nuevo definitivo justo después de comprobar el pitido."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Errores frecuentes que dejan el código bloqueado o reutilizable"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "p",
+      "text": "El fallo más habitual ocurre cuando el anfitrión prueba el **One-Time PIN** en persona antes de recibir al huésped y olvida que la primera apertura ya agotó el permiso. Otro error crítico es compartir el **Código Maestro** en lugar de crear credenciales dedicadas; revisa la [diferencia entre el Código Maestro y los códigos de uso](/codigos-temporales-y-gestion-de-huespedes/codigo-maestro-vs-codigos-de-usuario-diferencias-para-personal-de-limpieza-y-mantenimiento/) antes de delegar accesos. También recuerda que si la puerta no cierra bien por desajuste del marco, el huésped puede intentar reabrir y toparse con el código ya caducado. Para explorar más estrategias sin llaves físicas, visita nuestra [guía central de códigos temporales](/codigos-temporales-y-gestion-de-huespedes/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "En cerrojos sin conexión como el TEEHO TE002, el One-Time PIN no tiene reloj de caducidad por fecha: permanece activo indefinidamente hasta que alguien lo usa una vez. Si el técnico cancela la visita, bórralo manualmente desde el teclado.",
+      "title": "Caducidad por uso, no por reloj"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta la disponibilidad actual del TEEHO TE001, TEEHO TE002 o modelos con Wi-Fi integrado como la eufy C220 en las tarjetas de Amazon integradas en esta página, o pregunta a nuestro Asesor IA qué cerrojo encaja mejor con tu puerta."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo crear un código temporal de un solo uso (One-Time PIN) sin internet para anfitriones de Airbnb y Booking si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿El código de un solo uso deja de funcionar inmediatamente después de abrir la puerta?",
+      "a": "Sí. Una vez que el huésped o técnico introduce el One-Time PIN correcto y el pestillo motorizado se retrae, la memoria local del cerrojo invalida automáticamente esa clave. Si la misma persona intenta volver a digitarla minutos después, el teclado emitirá un pitido de error y mantendrá la puerta asegurada."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Puedo crear un One-Time PIN sin internet si ya estoy en otra ciudad?",
+      "a": "En cerrojos totalmente offline como TEEHO TE001 y TE002 necesitas estar físicamente frente al teclado para grabarlos con el Código Maestro, por lo que conviene crear varios de respaldo antes de viajar. Si necesitas generarlos a distancia desde otra ciudad, requerirás un modelo con Wi-Fi como la eufy C210 o el puente G2."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué ocurre si el huésped introduce mal el código de un solo uso varias veces?",
+      "a": "Si el código fue probado y funcionó, ya se consumió. En caso de que la cerradura se haya quedado sin batería o el pestillo esté rozando el marco impidiendo el giro completo, el sistema puede no registrar la apertura o bloquearse tras cinco intentos fallidos durante unos minutos."
     }
   ],
   "related": [
-    "/codigos-temporales-y-gestion-de-huespedes/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-activar-el-modo-paso-libre-o-vacaciones-para-anfitriones-de-airbnb-y-booking/",
-    "/codigos-temporales-y-gestion-de-huespedes/auditoria-de-entradas-quien-entro-y-a-que-hora-para-anfitriones-de-airbnb-y-booking/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-crear-un-codigo-temporal-de-un-solo-uso-para-visitas-repartidores-y-familiares/"
+    "/codigos-temporales-y-gestion-de-huespedes/como-programar-codigos-por-fecha-y-hora-de-check-in-para-personal-de-limpieza-y-mantenimiento/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-borrar-o-caducar-codigos-de-huespedes-anteriores-para-personal-de-limpieza-y-mantenimiento/",
+    "/codigos-temporales-y-gestion-de-huespedes/que-longitud-de-digitos-conviene-usar-en-el-pin-para-personal-de-limpieza-y-mantenimiento/",
+    "/codigos-temporales-y-gestion-de-huespedes/codigo-maestro-vs-codigos-de-usuario-diferencias-para-personal-de-limpieza-y-mantenimiento/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-crear-un-codigo-temporal-de-un-solo-uso-para-anfitriones-de-airbnb-y-booking.webp"
 }

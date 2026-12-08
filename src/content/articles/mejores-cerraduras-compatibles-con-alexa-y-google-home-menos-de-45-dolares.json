@@ -4,157 +4,124 @@
   "path": "/cerraduras-por-precio-y-forma-de-acceso/mejores-cerraduras-compatibles-con-alexa-y-google-home-menos-de-45-dolares/",
   "isPillar": false,
   "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "mejores cerraduras compatibles con alexa y google home menos de 45 dolares",
   "title": "Mejores cerraduras digitales compatibles con Alexa y Google Assistant por menos de US$45 en Amazon EE. UU.",
-  "seoTitle": "Mejores cerraduras digitales compatibles con Alexa y Google Assistant por menos de US$45 en Amazon EE. UU. | PuertaSinLlave.com",
-  "metaDescription": "Guía y comparativa de Mejores cerraduras digitales compatibles con Alexa y Google Assistant por menos de US$45 en Amazon EE. UU. en Amazon EE. UU. Precio (US$32–$44), medidas compatibles, acceso, códigos de huéspedes y Wi-Fi.",
-  "excerpt": "Análisis completo de Mejores cerraduras digitales compatibles con Alexa y Google Assistant por menos de US$45 en Amazon EE. UU.: precio en Amazon, medidas de puerta, acceso, huéspedes y accesorios remotos.",
-  "quickAnswer": "En nuestro análisis de Mejores cerraduras digitales compatibles con Alexa y Google Assistant por menos de US$45 en Amazon EE. UU., el precio en Amazon EE. UU. ronda US$32–$44 y exige medidas de puerta Backset 60/70 mm · Grosor 35–55 mm · Orificio 54 mm. Ofrece acceso mediante código pin + llave; sobre huéspedes: 1 uso local, y para control remoto: sin wi-fi.",
-  "readingMinutes": 7,
+  "seoTitle": "Mejores cerraduras digitales compatibles con Alexa y Google Assistant por menos de US$45 en Amazon EE. UU. | puertasinllave.com",
+  "metaDescription": "Cerraduras compatibles con Alexa y Google Assistant económicas en Amazon EE. UU.: cómo usar el Gateway Wi-Fi G2, PIN de voz y requisitos de red 2.4 GHz.",
+  "excerpt": "Cómo lograr compatibilidad real con Alexa y Google Assistant en el segmento más económico de Amazon EE. UU.: rol del Gateway Wi-Fi G2, seguridad por PIN de voz y configuración paso a paso.",
+  "quickAnswer": "En el rango más económico de Amazon EE. UU., las cerraduras compatibles con **Alexa y Google Assistant** funcionan por **Bluetooth** y requieren añadir un **Gateway Wi-Fi G2** en red de **2.4 GHz**. Así habilitas rutinas de cierre nocturno y apertura segura mediante **PIN de voz**.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0419, Eye-level realistic lifestyle entry shot with authentic natural framing: smart door lock selection highlighting compatibles con alexa y google home feature on modern entry door, on a minimalist foyer oak bench next to installation tools and tape measure, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Mejores cerraduras digitales compatibles con Alexa y Google Assistant por menos de US$45 en Amazon EE. UU.' (mejores cerraduras compatibles con alexa y google home menos de 45 dolares) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, on a solid oak workbench in a tidy modern home space, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Mejores cerraduras digitales compatibles con Alexa y Google Assistant por menos de US$45 en Amazon EE. UU."
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Revisar en detalle **Mejores cerraduras digitales compatibles con Alexa y Google Assistant por menos de US$45 en Amazon EE. UU.** es fundamental antes de comprar en **Amazon Estados Unidos (`amazon.com`)** para tu casa, departamento o alquiler temporal. En esta ficha verificamos el **precio orientativo (US$32–$44)**, la **compatibilidad exacta con las medidas de tu puerta (Backset 60/70 mm · Grosor 35–55 mm · Orificio 54 mm)**, las **formas de acceso (Código PIN + Llave)**, si permite **códigos temporales para huéspedes (1 uso local)** y **qué accesorios exige para control remoto (Sin Wi-Fi)**."
+      "text": "Pedirle a Alexa que cierre la puerta principal desde la cama parece sencillo hasta que compras una cerradura económica y descubres que no aparece en la app de Amazon ni en Google Home. En nuestro [hub de cerraduras por precio y acceso](/cerraduras-por-precio-y-forma-de-acceso/) explicamos por qué ocurre esto en el segmento de entrada y cómo lograr compatibilidad de voz real sin gastar de más."
     },
     {
       "type": "h2",
-      "text": "Precio, formas de acceso y análisis para casa, departamento o Airbnb"
+      "text": "Por qué las cerraduras económicas necesitan un puente para Alexa y Google"
     },
     {
       "type": "p",
-      "text": "Dentro del rango de **US$32–$44**, las alternativas centradas en **TEEHO TE001** destacan por equilibrar rapidez de apertura y fiabilidad mecánica. Combinar **Código PIN + Llave** te permite adaptar el acceso diario para niños, adultos mayores, inquilinos o visitantes ocasionales sin depender de copias físicas de llaves."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Cómo comprobar las medidas de tu puerta antes de comprar (TEEHO TE001)",
-      "text": "• Compatibilidad física verificada: Backset 60/70 mm · Grosor 35–55 mm · Orificio 54 mm.\n• Paso 1: Mide del borde de la puerta al centro del orificio (debe dar 60 mm / 2-3/8\" o 70 mm / 2-3/4\").\n• Paso 2: Confirma que el grosor esté dentro del rango tolerado y que el cerrojo sea tipo tubular (deadbolt) independiente; si es caja embutida (mortise) o edificio con restricción, opta por sistema retrofit interior."
+      "text": "Para mantener el hardware accesible, casi ninguna cerradura de este escalón integra un chip Wi-Fi directo, ya que consumiría demasiada batería y encarecería la placa. En su lugar, utilizan **Bluetooth BLE** de bajo consumo. Para enlazarlas con **Alexa** o **Google Assistant**, necesitas una cerradura compatible con plataformas como **TTLock** o **Tuya** y sumar un **Gateway Wi-Fi G2** enchufado cerca de la entrada. Una vez vinculado, puedes crear rutinas nocturnas (\"Alexa, buenas noches\") que bloqueen la puerta, o consultar su estado desde la sala. Si prefieres priorizar paneles táctiles o protección de clave frente a curiosos, revisa también las guías de [pantallas anti-huellas económicas](/cerraduras-por-precio-y-forma-de-acceso/mejores-cerraduras-con-pantalla-tactil-anti-huellas-menos-de-45-dolares/) y [código anti-espía con huella](/cerraduras-por-precio-y-forma-de-acceso/mejores-cerraduras-con-codigo-anti-espia-virtual-menos-de-60-dolares/)."
     },
     {
       "type": "h2",
-      "text": "Tabla comparativa en Amazon EE. UU.: Mejores cerraduras digitales compatibles con Alexa y Google Assistant por menos de US$45 en Amazon EE. UU."
-    },
-    {
-      "type": "p",
-      "text": "Compara nuestra selección principal frente a los modelos líderes de **TEEHO** y **eufy Security** evaluando precio, medidas, códigos temporales y requisito de puente Wi-Fi:"
+      "text": "Requisitos técnicos para integrar voz en el rango de entrada"
     },
     {
       "type": "table",
-      "caption": "Comparativa técnica de compatibilidad y control remoto para Mejores cerraduras digitales compatibles con Alexa y Google Assistant por menos de US$45 en Amazon EE. UU.",
       "headers": [
-        "Modelo en Amazon EE. UU.",
-        "Precio y Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Control a Distancia / Accesorios"
+        "Elemento técnico",
+        "Bluetooth + Gateway Wi-Fi G2",
+        "Cerradura autónoma (ej. TEEHO TE001)"
       ],
       "rows": [
         [
-          "**Selección de esta Guía: TEEHO TE001**",
-          "US$32–$44 · Backset 60/70 mm · Grosor 35–55 mm · Orificio 54 mm",
-          "Código PIN + Llave · 1 uso local",
-          "Sin Wi-Fi"
+          "Compatibilidad Alexa / Google",
+          "Sí (bloqueo, estado y desbloqueo por PIN)",
+          "No compatible"
         ],
         [
-          "**TEEHO TE002 ([Ver reseña](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/))**",
-          "US$45–$59 · Backset 60/70 mm · Grosor 35–50 mm",
-          "Huella 0.3s + Código PIN + Llave · 1 uso offline",
-          "100 % local (no tiene app ni puente Wi-Fi)"
+          "Protocolo inalámbrico",
+          "Bluetooth en puerta + Wi-Fi 2.4 GHz en puente",
+          "Sin radio inalámbrica"
         ],
         [
-          "**eufy Smart Lock C220 ([Ver reseña](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/))**",
-          "US$119–$149 · Backset 60/70 mm · Grosor 35–55 mm",
-          "Huella + PIN + App + Llave · Códigos por fechas",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Desbloqueo por voz seguro",
+          "Exige PIN de confirmación en Alexa/Google",
+          "No aplica"
         ],
         [
-          "**eufy C210 ([Ver reseña](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)) / SwitchBot Lock Pro**",
-          "US$89–$109 (C210) o Retrofit universal sin taladrar",
-          "Teclado PIN Wi-Fi (C210) o sobre cilindro actual",
-          "Wi-Fi integrado (C210) o Hub Mini (SwitchBot)"
+          "Alimentación en puerta",
+          "4 pilas AA (autonomía conservada)",
+          "4 pilas AA"
+        ],
+        [
+          "Uso recomendado",
+          "Automatización doméstica y rutinas de voz",
+          "Puertas secundarias sin domótica"
         ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Códigos temporales para huéspedes y accesorios para funcionar a distancia"
+      ],
+      "caption": "Comparativa entre cerradura Bluetooth lista para puente y cerradura autónoma sin voz"
     },
     {
       "type": "callout",
-      "variant": "fabricante",
-      "title": "Alcance real de huéspedes y conectividad remota",
-      "text": "• Gestión de códigos temporales: 1 uso local.\n• Requisito de control desde el celular a distancia: Sin Wi-Fi.\n• Tip extra: si usas el equipo en puerta exterior o red Wi-Fi activa, instala pilas AA de litio de 1.5V (Energizer Ultimate Lithium) en lugar de recargables 1.2V para evitar falsos avisos de batería agotada."
+      "variant": "aviso",
+      "text": "Por seguridad, tanto **Alexa** como **Google Assistant** bloquean el desbloqueo por voz si no configuras primero un **PIN de voz de 4 dígitos** dentro de la app del asistente, evitando que alguien grite el comando desde fuera de la ventana.",
+      "title": "Seguridad obligatoria en comandos de voz"
     },
     {
       "type": "h2",
-      "text": "3 pasos para comprobar compatibilidad y pedir en Amazon EE. UU."
+      "text": "Pasos para vincular tu cerradura económica con Alexa o Google Assistant"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con regla o nuestro Verificador Interactivo",
-          "text": "Comprueba en persona el criterio físico (Backset 60/70 mm · Grosor 35–55 mm · Orificio 54 mm) o usa nuestro [Verificador de Medidas](/verificador-de-medidas/) para confirmar en segundos si entra directo o pide adaptador."
+          "name": "Comprueba el ecosistema de la cerradura",
+          "text": "Asegúrate de que la ficha técnica indique compatibilidad con **TTLock**, **Tuya Smart** o **Smart Life** antes de comprar, ya que los modelos puramente locales no son ampliables."
         },
         {
-          "name": "Confirma si necesitas crear códigos estando fuera de casa",
-          "text": "Si gestionas un Airbnb desde otra ciudad, asegúrate de elegir modelos con Wi-Fi directo (eufy C210/C220) o añade el Puente Gateway G2 si eliges un equipo Bluetooth."
+          "name": "Conecta el Gateway Wi-Fi G2 a red 2.4 GHz",
+          "text": "Enchufa el puente a menos de **8 metros** de la puerta y vincula la cerradura dentro de la app móvil."
         },
         {
-          "name": "Revisa acabado, stock y envío en Amazon Estados Unidos",
-          "text": "Haz clic en nuestras tarjetas para verificar disponibilidad en Matte Black o Satin Nickel en Amazon.com (o conmuta a Amazon.es si estás en España)."
+          "name": "Activa la Skill y el PIN de voz",
+          "text": "Enlaza la Skill correspondiente en Alexa o Google Home, habilita la opción de desbloqueo por voz y define tu código de confirmación."
         }
       ]
     },
     {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Aviso sobre redes Wi-Fi 5 GHz y respaldo físico",
-      "text": "Todas las cerraduras inteligentes con Wi-Fi o puentes Gateway operan exclusivamente en redes Wi-Fi de 2.4 GHz (no conectan a bandas exclusivas 5 GHz) y guardan una llave mecánica o puerto USB-C exterior para abrir si las pilas llegan al 0 %."
-    },
-    {
       "type": "cta",
-      "text": "¿Tienes dudas sobre si este modelo entra en el espesor de tu puerta o qué puente Wi-Fi necesita? Pregunta al instante a nuestro Asesor IA."
+      "text": "Consulta las tarjetas de Amazon integradas para verificar precios actuales y compatibilidad de modelos con Gateway Wi-Fi G2, o pregúntale al Asesor IA si tu sistema domótico es compatible."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué medidas necesita mi puerta para instalar TEEHO TE001?",
-      "a": "La compatibilidad oficial exige: Backset 60/70 mm · Grosor 35–55 mm · Orificio 54 mm. Compruébalo con una cinta métrica antes de realizar el pedido."
+      "q": "¿Una cerradura económica se conecta directo a Alexa sin accesorios extra?",
+      "a": "No de forma nativa. Las cerraduras del segmento más económico operan por Bluetooth y requieren emparejarse con un Gateway Wi-Fi G2 enchufado para aparecer en Alexa o Google Assistant."
     },
     {
-      "q": "¿Permite crear códigos temporales para huéspedes de Airbnb o visitas?",
-      "a": "1 uso local"
+      "q": "¿Es seguro habilitar el desbloqueo por voz con Alexa o Google?",
+      "a": "Por seguridad, ambos asistentes permiten cerrar la puerta libremente, pero para abrirla por voz te pedirán obligatoriamente decir un PIN de confirmación de 4 dígitos que configuras en la app."
     },
     {
-      "q": "¿Qué accesorios requiere para abrir o programar códigos desde el celular a distancia?",
-      "a": "Sin Wi-Fi"
-    },
-    {
-      "q": "¿Qué formas de acceso incluye además del teléfono o código?",
-      "a": "Cuenta con: Código PIN + Llave, permitiendo entrar aunque no tengas batería en el celular."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Smart Door Locks & Home Security Catalog",
-      "url": "https://www.amazon.com/Best-Sellers-Tools-Home-Improvement-Door-Deadbolts/zgbs/hi/511330"
-    },
-    {
-      "label": "ANSI/BHMA A156 Builders Hardware Compatibility Standards",
-      "url": "https://buildershardware.com/"
+      "q": "¿Necesito un Gateway distinto por cada puerta de mi casa?",
+      "a": "Un solo Gateway Wi-Fi G2 suele gestionar varias cerraduras Bluetooth de la misma marca siempre que todas estén dentro del radio de alcance Bluetooth (unos 8 a 10 metros sin muros gruesos)."
     }
   ],
   "related": [
-    "/cerraduras-por-precio-y-forma-de-acceso/",
-    "/cerraduras-por-precio-y-forma-de-acceso/mejores-cerraduras-compatibles-con-alexa-y-google-home-menos-de-60-dolares/",
-    "/cerraduras-por-precio-y-forma-de-acceso/mejores-cerraduras-compatibles-con-alexa-y-google-home-entre-80-y-110-dolares/",
-    "/cerraduras-por-precio-y-forma-de-acceso/mejores-cerraduras-compatibles-con-alexa-y-google-home-entre-120-y-160-dolares/"
+    "/cerraduras-por-precio-y-forma-de-acceso/mejores-cerraduras-con-teclado-fisico-retroiluminado-entre-80-y-110-dolares/",
+    "/cerraduras-por-precio-y-forma-de-acceso/mejores-cerraduras-con-pantalla-tactil-anti-huellas-menos-de-45-dolares/",
+    "/cerraduras-por-precio-y-forma-de-acceso/mejores-cerraduras-con-pantalla-tactil-anti-huellas-entre-120-y-160-dolares/",
+    "/cerraduras-por-precio-y-forma-de-acceso/mejores-cerraduras-con-codigo-anti-espia-virtual-menos-de-60-dolares/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/mejores-cerraduras-compatibles-con-alexa-y-google-home-menos-de-45-dolares.webp"
 }

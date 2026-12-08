@@ -4,141 +4,123 @@
   "path": "/formas-de-acceso-codigo-huella-y-llave/diferencia-entre-bloqueo-automatico-por-tiempo-y-sensor-con-configuracion-inicial-paso-a-paso/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "diferencia entre bloqueo automatico por tiempo y sensor con configuracion inicial paso a paso",
   "title": "Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso",
-  "seoTitle": "Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso: guía operativa sobre métodos de apertura: auto-lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso.",
-  "quickAnswer": "Para dominar Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso | puertasinllave.com",
+  "metaDescription": "Diferencia entre Auto-Lock por temporizador (10-99s) y sensor magnético de puerta cerrada, y cómo configurarlo paso a paso sin errores.",
+  "excerpt": "Compara el Auto-Lock por temporizador de 10 a 99 segundos frente al sensor de puerta cerrada y aprende a configurarlo paso a paso sin golpear el marco.",
+  "quickAnswer": "El Auto-Lock por temporizador (10–99 s) lanza el cerrojo tras una cuenta regresiva fija sin comprobar si la hoja está cerrada, mientras el sensor magnético o giroscopio confirma que la puerta encajó en el marco antes de bloquear. En modelos como TEEHO TE002 o eufy C210, configura inicialmente 30 segundos y combina con One-Touch Locking al salir.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1058, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): door sensor magnet aligned on jamb with auto-locking deadbolt in scenario con configuracion inicial paso a paso, on a coastal beach house painted wood door under a shaded veranda, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso' (diferencia entre bloqueo automatico por tiempo y sensor con configuracion inicial paso a paso) for puertasinllave.com, featuring equipment in arctic white with warm stone-gray details, on a warm walnut table beside a sunlit window, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía operativa sobre métodos de apertura: auto-lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Salir apurado de casa y dudar media cuadra después si echaste llave es el motivo principal por el que existe el **Auto-Lock**. Sin embargo, no todos los bloqueos automáticos piensan igual: un sistema por **temporizador** simplemente cuenta segundos a ciegas, mientras un **sensor magnético de puerta cerrada** confirma que la hoja realmente encajó en el marco antes de lanzar el pasador."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso"
+      "text": "Temporizador fijo (10–99 s) frente a sensor magnético de estado de puerta"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía operativa sobre métodos de apertura: auto-lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "El **Auto-Lock por temporizador** (presente en **TEEHO TE002**, **TEEHO TE001** y **eufy C210**) dispara el motor tras un conteo regresivo ajustable entre **10 y 99 segundos** desde el último desbloqueo, sin importar si la hoja quedó abierta o cerrada. Si dejas la puerta entornada para bajar la basura, el pestillo saldrá al aire y chocará contra el marco si alguien la empuja. En cambio, las cerraduras con **sensor magnético** o giroscopio integrado detectan la alineación con el marco y solo bloquean cuando la hoja está cerrada al **100 %**. Conoce otras funciones clave en nuestra [guía de modos de acceso digital](/formas-de-acceso-codigo-huella-y-llave/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Criterio operativo",
+        "Por temporizador (10–99 s)",
+        "Por sensor magnético / giroscopio"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Momento de bloqueo",
+          "Al cumplirse los segundos tras abrir",
+          "Inmediatamente o tras X segundos al cerrar la hoja"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Riesgo de golpear el marco",
+          "Sí, si la puerta queda abierta más tiempo del fijado",
+          "Nulo; espera a confirmar puerta cerrada"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Estado en app móvil",
+          "Muestra si el cerrojo está extendido o retraído",
+          "Informa si la puerta está abierta o cerrada físicamente"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Ejemplos compatibles",
+          "TEEHO TE002, TEEHO TE001, eufy C210",
+          "Modelos avanzados con imán en marco o sensor de giro"
         ]
-      ]
+      ],
+      "caption": "Comparativa técnica: Auto-Lock por temporizador vs sensor de puerta cerrada"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso"
+      "text": "Configuración inicial paso a paso para evitar golpes en el marco y bloqueos accidentales"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Mide cuánto tardas en cruzar y cerrar la puerta",
+          "text": "Si usas **TEEHO TE002** o **eufy C210**, no fijes el mínimo de **10 segundos** el primer día. Prueba con **30 segundos** para entrar tranquilo con bolsas y empujar la hoja hasta escuchar el clic del resbalón."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía operativa sobre métodos de apertura: auto-lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Activa el One-Touch Locking para salidas rápidas",
+          "text": "Cuando salgas con prisa y no quieras esperar el temporizador, pulsa cualquier tecla durante dos segundos para echar llave al instante. Consulta cómo sacarle partido en [la guía de One-Touch Locking](/formas-de-acceso-codigo-huella-y-llave/como-abrir-con-un-toque-desde-el-teclado-al-salir-en-teeho-te002-y-eufy-c220/)."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Verifica el Modo Paso (Passage Mode) si recibes visitas",
+          "text": "Si vas a entrar y salir cargando muebles o recibiendo invitados, desactiva temporalmente el **Auto-Lock** (o usa el modo paso) para que el cerrojo no quede extendido golpeando la madera."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "En modelos sin sensor magnético de puerta, si la madera se hincha por humedad y la hoja no cierra del todo sin empujar, el temporizador intentará sacar el pestillo contra la chapa metálica, provocando pitidos de error y mayor consumo de pilas AA.",
+      "title": "Cuidado con puertas que no cierran al ras por sí solas"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "h2",
+      "text": "Cuándo basta el temporizador y cuándo necesitas saber si la puerta quedó abierta"
+    },
+    {
+      "type": "p",
+      "text": "En entradas principales de casas con bisagras bien ajustadas o cierre hidráulico, un temporizador de **30 segundos** en **TEEHO TE002** o **eufy C220** funciona de maravilla y exige menos cables o imanes adheridos al marco. Por el contrario, en propiedades de alquiler temporal donde los huéspedes a veces dejan la puerta mal cerrada, verificar el estado en app o usar el [desbloqueo automático con retorno seguro](/formas-de-acceso-codigo-huella-y-llave/como-funciona-el-desbloqueo-automatico-por-gps-cuando-llegas-con-bolsas-o-mascotas/) aporta tranquilidad extra. Y recuerda mantener impecable el hardware siguiendo [los cuidados para limpiar el lector sin rayarlo](/formas-de-acceso-codigo-huella-y-llave/como-limpiar-el-lector-de-huella-sin-rayar-el-sensor-en-teeho-te002-y-eufy-c220/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta las especificaciones y disponibilidad actual de TEEHO TE002, eufy C220 y eufy C210 en las tarjetas de Amazon de esta página, o pide consejo a nuestro Asesor IA según el uso de tu puerta."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Auto-Lock por temporizador (10–99s) vs por sensor magnético de puerta cerrada durante la configuración inicial paso a paso si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Cuántos segundos conviene configurar en el Auto-Lock por temporizador?",
+      "a": "Para la mayoría de hogares, 30 segundos es el punto de equilibrio ideal: da tiempo suficiente para entrar, soltar llaves y cerrar la hoja sin prisa, evitando que el pestillo salga mientras la puerta sigue abierta."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Se puede pausar el bloqueo automático si estoy haciendo una mudanza?",
+      "a": "Sí, todas las cerraduras digitales permiten desactivar el Auto-Lock desde la app o mediante una combinación de teclas (modo paso) cuando estás limpiando, haciendo mudanza o recibiendo invitados frecuentes."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué ocurre si el Auto-Lock intenta cerrar con la puerta mal encajada?",
+      "a": "El motor detecta resistencia tras un par de intentos, retrocede por seguridad para no quemar los engranajes internos y emite una serie de pitidos o notificación de error de bloqueo en la aplicación."
     }
   ],
   "related": [
-    "/formas-de-acceso-codigo-huella-y-llave/",
-    "/formas-de-acceso-codigo-huella-y-llave/que-es-el-modo-silencioso-para-llegar-de-madrugada-para-familias-con-ninos-y-mayores/",
-    "/formas-de-acceso-codigo-huella-y-llave/como-funciona-el-sensor-biometrico-de-huella-3d-en-climas-humedos-o-muy-frios/",
-    "/formas-de-acceso-codigo-huella-y-llave/por-que-falla-la-huella-en-dedos-secos-humedos-o-mayores-en-climas-humedos-o-muy-frios/"
+    "/formas-de-acceso-codigo-huella-y-llave/como-abrir-con-un-toque-desde-el-teclado-al-salir-en-teeho-te002-y-eufy-c220/",
+    "/formas-de-acceso-codigo-huella-y-llave/como-limpiar-el-lector-de-huella-sin-rayar-el-sensor-en-teeho-te002-y-eufy-c220/",
+    "/formas-de-acceso-codigo-huella-y-llave/por-que-falla-la-huella-en-dedos-secos-humedos-o-mayores-cuando-llegas-con-bolsas-o-mascotas/",
+    "/formas-de-acceso-codigo-huella-y-llave/como-funciona-el-desbloqueo-automatico-por-gps-cuando-llegas-con-bolsas-o-mascotas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/diferencia-entre-bloqueo-automatico-por-tiempo-y-sensor-con-configuracion-inicial-paso-a-paso.webp"
 }

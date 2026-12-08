@@ -4,141 +4,127 @@
   "path": "/control-desde-el-celular-wifi-y-puentes/notificaciones-en-tiempo-real-cuando-abren-la-puerta-en-cerraduras-con-puente-gateway-g2/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "notificaciones en tiempo real cuando abren la puerta en cerraduras con puente gateway g2",
   "title": "Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2",
-  "seoTitle": "Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2 | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2: guía técnica de conectividad remota y puentes: cómo activar alertas instantáneas en iphone y android al abrir o quedar mal cerrada en cerraduras bluetooth con puente g2.",
-  "quickAnswer": "Para dominar Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2 | puertasinllave.com",
+  "metaDescription": "Aprende a activar notificaciones en tiempo real en iPhone y Android cuando abren tu puerta o queda mal cerrada usando cerraduras Bluetooth con puente Gateway…",
+  "excerpt": "Configura alertas instantáneas en iPhone y Android al abrir tu puerta o cuando el cerrojo queda mal pasado usando un puente Gateway G2 o cerraduras Wi-Fi.",
+  "quickAnswer": "Para recibir alertas instantáneas fuera de casa en una cerradura Bluetooth, necesitas enchufar un puente Gateway G2 conectado a Wi-Fi 2.4 GHz y activar la opción de notificación de desbloqueo dentro de la app (TTLock o Tuya). Además, debes desactivar la optimización de batería en Android y habilitar notificaciones inmediatas en iOS para evitar retrasos de entrega.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0824, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): push notification alert on smartphone screen showing front door unlocked in scenario en cerraduras con puente gateway g2, on a modern apartment door featuring a frosted glass sidelight panel, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2' (notificaciones en tiempo real cuando abren la puerta en cerraduras con puente gateway g2) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, on a warm walnut table beside a sunlit window, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía técnica de conectividad remota y puentes: cómo activar alertas instantáneas en iphone y android al abrir o quedar mal cerrada en cerraduras bluetooth con puente g2** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Saber que un huésped ya hizo check-in o detectar si el cerrojo quedó mal pasado al salir de casa depende de que las notificaciones push lleguen en segundos. Sin embargo, muchos usuarios instalan una cerradura Bluetooth con **Gateway G2** o una **eufy C220** y descubren que las alertas no suenan o llegan diez minutos tarde por ajustes de ahorro de energía en iOS y Android."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2"
+      "text": "Por qué el puente Gateway G2 es obligatorio para alertas fuera de casa"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía técnica de conectividad remota y puentes: cómo activar alertas instantáneas en iphone y android al abrir o quedar mal cerrada en cerraduras bluetooth con puente g2** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Una cerradura Bluetooth pura registra cada apertura en su memoria interna, pero solo descarga ese historial en tu teléfono cuando estás a menos de **8 metros**. Al enchufar un puente **Gateway G2** cerca de la entrada, el puente escucha los eventos Bluetooth en tiempo real y los reenvía por **Wi-Fi 2.4 GHz** a los servidores de **TTLock** o **Tuya** para disparar la notificación push en tu celular estés donde estés. En modelos con Wi-Fi integrado como **eufy C220** o **C210**, la cerradura envía el aviso directamente sin puente intermedio, aunque con un mayor impacto energético; puedes compararlo en nuestra guía sobre [consumo de pilas entre Wi-Fi integrado y puente externo](/control-desde-el-celular-wifi-y-puentes/como-afecta-el-wifi-integrado-al-consumo-de-pilas-para-controlar-alquileres-desde-el-extranjero/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Tipo de alerta en la app",
+        "Bluetooth + Puente G2",
+        "Wi-Fi Integrado (eufy C210 / C220)"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Apertura con usuario identificado (PIN/huella)",
+          "Sí, indica nombre y hora exacta",
+          "Sí, notificación inmediata con usuario"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Aviso de puerta mal cerrada o atascada",
+          "Solo si incluye sensor magnético de marco",
+          "Sí, alerta si el pestillo no completó recorrido"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Alerta de múltiples intentos fallidos (anti-tamper)",
+          "Sí, tras 5 códigos erróneos consecutivos",
+          "Sí, bloqueo temporal + aviso push"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Nivel de batería crítica (< 20 %)",
+          "Sí, sincronizado vía puente G2",
+          "Sí, aviso automático en iOS y Android"
         ]
-      ]
+      ],
+      "caption": "Eventos de seguridad que puedes recibir según el tipo de cerradura y sensor"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2"
+      "text": "Configuración en iPhone y Android para evitar retrasos en las alertas"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Activa permisos críticos y segundo plano en iOS",
+          "text": "En Ajustes de iPhone entra a la app (TTLock, Tuya o eufy Security), habilita **Notificaciones inmediatas** y activa **Actualización en segundo plano**."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía técnica de conectividad remota y puentes: cómo activar alertas instantáneas en iphone y android al abrir o quedar mal cerrada en cerraduras bluetooth con puente g2: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Excluye la app de la optimización de batería en Android",
+          "text": "En Android (especialmente Samsung, Xiaomi y Motorola), ve a Batería > Uso sin restricciones para evitar que el sistema duerma el servicio push."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Habilita el registro de desbloqueo dentro del puente G2",
+          "text": "Dentro de la configuración de la cerradura en la app, activa explícitamente **Notificación de desbloqueo** (Unlock Notification) y vincula el **Gateway G2** en estado Online."
+        },
+        {
+          "name": "Configura el Auto-Lock con tiempo realista",
+          "text": "Ajusta el cierre automático entre **10 y 30 segundos** para evitar falsas alarmas si sueles entrar con bolsas o paquetes."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Alertas de puerta entreabierta: diferencia entre cerrojo atascado y hoja abierta"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "p",
+      "text": "No todas las cerraduras detectan si la hoja de la puerta quedó físicamente abierta o solo si el motor del pestillo giró por completo. Si el pestillo choca contra el marco y retrocede, recibirás una alerta de **error de bloqueo** al instante. Para saber si la puerta quedó entornada sin cerrar el marco, necesitas un sensor magnético de contacto incluido en modelos avanzados o vinculado por automatización; si quieres combinar estas alertas con comandos de voz, revisa [cómo vincular apertura con PIN en Alexa y Google Home](/control-desde-el-celular-wifi-y-puentes/integracion-con-alexa-google-home-y-rutinas-de-voz-en-departamentos-con-paredes-de-concreto/) o visita el [hub de control Wi-Fi y puentes](/control-desde-el-celular-wifi-y-puentes/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "En **Android**, los modos de ahorro extremo (\"Batería adaptable\" o \"Ahorro de datos\") bloquean los sockets push de apps como **TTLock** cuando la pantalla lleva más de 15 minutos apagada. Verifica esa excepción tras cada actualización del sistema operativo.",
+      "title": "Causa frecuente de alertas tardías"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Buscas una cerradura con alertas confiables al instante, ya sea mediante **Gateway G2** o con Wi-Fi directo sin mensualidades como **eufy C220**? Consulta al Asesor IA o revisa disponibilidad actual en las tarjetas de Amazon."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada en cerraduras Bluetooth con puente G2 si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo saber qué persona específica abrió la puerta en la notificación?",
+      "a": "Sí, en las apps TTLock y eufy Security puedes activar notificaciones selectivas o revisar en el historial exactamente qué usuario (por nombre de huella o PIN asignado) abrió la puerta y a qué hora exacta."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿El sistema avisa si dejé la puerta abierta de par en par?",
+      "a": "La mayoría de cerraduras con puente Gateway G2 avisan cuando el motor del cerrojo se atasca al intentar bloquearse, pero no detectan si la hoja quedó abierta a menos que incorporen un sensor de puerta magnética adicional en el marco."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Por qué veo el registro en el historial pero no me llegó la notificación push?",
+      "a": "Si el puente Gateway G2 aparece desconectado en la app o si el reloj de la cerradura Bluetooth no se ha sincronizado recientemente, las notificaciones push no se enviarán en tiempo real hasta que se restablezca el enlace con el puente."
     }
   ],
   "related": [
-    "/control-desde-el-celular-wifi-y-puentes/",
-    "/control-desde-el-celular-wifi-y-puentes/como-funciona-matter-y-thread-en-cerraduras-modernas-en-routers-de-fibra-optica-y-redes-mesh/",
-    "/control-desde-el-celular-wifi-y-puentes/que-pasa-si-se-corta-el-internet-o-la-luz-en-casa-en-routers-de-fibra-optica-y-redes-mesh/",
-    "/control-desde-el-celular-wifi-y-puentes/notificaciones-en-tiempo-real-cuando-abren-la-puerta-en-routers-de-fibra-optica-y-redes-mesh/"
+    "/control-desde-el-celular-wifi-y-puentes/integracion-con-alexa-google-home-y-rutinas-de-voz-en-departamentos-con-paredes-de-concreto/",
+    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-chime-wifi-eufy-y-gateway-g2-generico-en-departamentos-con-paredes-de-concreto/",
+    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-bluetooth-local-y-wifi-a-distancia-para-controlar-alquileres-desde-el-extranjero/",
+    "/control-desde-el-celular-wifi-y-puentes/como-afecta-el-wifi-integrado-al-consumo-de-pilas-para-controlar-alquileres-desde-el-extranjero/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/notificaciones-en-tiempo-real-cuando-abren-la-puerta-en-cerraduras-con-puente-gateway-g2.webp"
 }

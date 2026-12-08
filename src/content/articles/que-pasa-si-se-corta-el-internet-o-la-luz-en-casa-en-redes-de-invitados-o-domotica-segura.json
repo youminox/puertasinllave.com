@@ -4,141 +4,114 @@
   "path": "/control-desde-el-celular-wifi-y-puentes/que-pasa-si-se-corta-el-internet-o-la-luz-en-casa-en-redes-de-invitados-o-domotica-segura/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que pasa si se corta el internet o la luz en casa en redes de invitados o domotica segura",
   "title": "Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad",
-  "seoTitle": "Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad: guía técnica de conectividad remota y puentes: siguen funcionando la huella y los códigos pin si se cae el wi-fi o se va la luz aislando la red iot por seguridad.",
-  "quickAnswer": "Para dominar Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad | puertasinllave.com",
+  "metaDescription": "Descubre si siguen funcionando la huella y los códigos PIN cuando se cae el Wi-Fi o la luz y cómo proteger tu red IoT con respaldo eléctrico.",
+  "excerpt": "Comprueba qué funciones de tu cerradura inteligente siguen activas sin Wi-Fi ni electricidad y cómo respaldar tu red IoT con un mini-UPS para no perder control remoto.",
+  "quickAnswer": "Sí, la huella biométrica, los códigos PIN guardados, el bloqueo automático y la llave física siguen funcionando normalmente si se cae el Wi-Fi o se va la luz, porque operan con las pilas AA y la memoria local de la cerradura. Solo pierdes el control remoto y alertas push hasta que el router recupere energía e internet.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0914, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): smart lock operating on AA batteries during home internet outage in scenario en redes de invitados o domotica segura, on a coastal beach house painted wood door under a shaded veranda, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad' (que pasa si se corta el internet o la luz en casa en redes de invitados o domotica segura) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, in a well-organized domestic utility area with natural plants nearby, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía técnica de conectividad remota y puentes: siguen funcionando la huella y los códigos pin si se cae el wi-fi o se va la luz aislando la red iot por seguridad** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Uno de los temores más extendidos antes de instalar una cerradura inteligente es quedar atrapado fuera de casa durante un apagón o una caída del proveedor de internet. La buena noticia es que modelos como la **eufy Security Smart Lock C220**, la **eufy C210** o la **TEEHO TE002** operan de forma autónoma gracias a su almacenamiento local, incluso si tu **red IoT aislada** pierde conexión por completo."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad"
+      "text": "Qué sigue funcionando en la puerta sin Wi-Fi ni electricidad"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía técnica de conectividad remota y puentes: siguen funcionando la huella y los códigos pin si se cae el wi-fi o se va la luz aislando la red iot por seguridad** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Las cerraduras digitales modernas no consultan la nube para validar una huella o un código PIN. Toda la base biométrica y los códigos activos (permanentes, programados o temporales ya sincronizados) residen cifrados en la **memoria flash interna** del cerrojo, alimentada por sus **pilas AA**. Por ello, si se corta el internet o la luz del edificio, el sensor de huella de **0.3 segundos**, el teclado PIN anti-espía, el bloqueo automático (*Auto-Lock*) y la **llave mecánica** física continúan trabajando con normalidad. Para entender el ecosistema completo, consulta el [hub de control desde el celular y puentes Wi-Fi](/control-desde-el-celular-wifi-y-puentes/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Función de la cerradura",
+        "Sin internet (router apagado)",
+        "Sin electricidad (con pilas AA activas)"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Huella biométrica y códigos PIN existentes",
+          "Funciona al 100 % localmente",
+          "Funciona al 100 % localmente"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Desbloqueo por Bluetooth cercano (< 8 m)",
+          "Funciona según modelo y app",
+          "Funciona según modelo y app"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Apertura remota desde otra ciudad",
+          "No disponible hasta reconectar",
+          "No disponible sin respaldo UPS en router"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Crear códigos dinámicos de un solo uso offline",
+          "Solo algoritmos offline (TTLock/Tuya) o espera conexión",
+          "Requiere app/puente con salida a internet"
         ]
-      ]
+      ],
+      "caption": "Disponibilidad de funciones durante un corte de internet o apagón eléctrico"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad"
+      "text": "Qué funciones se pausan y cómo influye la red IoT aislada"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía técnica de conectividad remota y puentes: siguen funcionando la huella y los códigos pin si se cae el wi-fi o se va la luz aislando la red iot por seguridad: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
+      "type": "p",
+      "text": "Cuando el router que gestiona tu **red de invitados o VLAN IoT** se apaga, se interrumpen las notificaciones *push*, el registro de auditoría en tiempo real y el desbloqueo a distancia. En alquileres temporales donde gestionas entradas desde otra ciudad, la falta de energía en el módem impide enviar códigos personalizados nuevos que requieran sincronización directa con la cerradura. Además, conviene tener claro el [consumo de internet de una cerradura Wi-Fi frente a una videocerradura 2K](/control-desde-el-celular-wifi-y-puentes/cuanto-ancho-de-banda-y-datos-consume-una-cerradura-wifi-en-modelos-eufy-c210-c220-y-e330/) si planeas respaldar la conexión con un plan de datos móvil secundario."
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Cómo blindar la conectividad ante apagones con un mini-UPS"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "Instala un **mini-UPS de 12V DC** exclusivamente para alimentar la ONT de fibra óptica, el router de tu red IoT y, si usas cerradura Bluetooth, un puerto USB de 5V para el [Gateway Wi-Fi G2 conectado cerca de la puerta](/control-desde-el-celular-wifi-y-puentes/donde-enchufar-el-puente-gateway-g2-para-senal-estable-en-cerraduras-con-puente-gateway-g2/).",
+        "Configura códigos de respaldo permanentes o de emergencia sincronizados previamente para personal de confianza o mantenimiento.",
+        "Evita depender únicamente de la apertura por app si tu edificio sufre cortes frecuentes; prioriza modelos con **teclado PIN físico** y **llave de respaldo**."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Ten presente que algunas plataformas como **TTLock** (usada en cerraduras Bluetooth con puente G2) permiten generar códigos algorítmicos offline calculados por fecha y hora desde la nube hacia la cerradura sin necesidad de conexión activa en el momento de uso, una ventaja clave para anfitriones remotos.",
+      "title": "Códigos algorítmicos offline como respaldo en Airbnb"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Verifica en las tarjetas de Amazon integradas en esta página la disponibilidad actual de cerraduras autónomas con huella, PIN y llave física, o consulta a nuestro Asesor IA para elegir el modelo más resiliente."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Siguen funcionando la huella y los códigos PIN si se cae el Wi-Fi o se va la luz aislando la red IoT por seguridad si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo entrar con mi huella o código si se va el internet en casa?",
+      "a": "Sí. Las huellas registradas y los códigos PIN ya guardados se almacenan en la memoria local cifrada de la cerradura y funcionan con sus propias pilas AA sin depender de internet ni de la red eléctrica."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Tengo que volver a configurar la cerradura cuando regresa la luz?",
+      "a": "Al restablecerse la corriente y reconectarse la red IoT de 2.4 GHz, la cerradura o el Gateway G2 vuelven a enlazarse automáticamente y suben los registros de apertura almacenados en caché hacia la app."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Cuántas horas dura un mini-UPS manteniendo activa la cerradura remota?",
+      "a": "Un mini-UPS dedicado de 12V/5V suele mantener encendidos un router doméstico, la ONT de fibra y un Gateway G2 entre 4 y 8 horas continuas, tiempo suficiente para superar la mayoría de los apagones urbanos."
     }
   ],
   "related": [
-    "/control-desde-el-celular-wifi-y-puentes/",
-    "/control-desde-el-celular-wifi-y-puentes/como-afecta-el-wifi-integrado-al-consumo-de-pilas-cuando-cambias-de-router-o-clave-wifi/",
-    "/control-desde-el-celular-wifi-y-puentes/como-funciona-matter-y-thread-en-cerraduras-modernas-cuando-cambias-de-router-o-clave-wifi/",
-    "/control-desde-el-celular-wifi-y-puentes/que-pasa-si-se-corta-el-internet-o-la-luz-en-casa-cuando-cambias-de-router-o-clave-wifi/"
+    "/control-desde-el-celular-wifi-y-puentes/que-pasa-si-se-corta-el-internet-o-la-luz-en-casa-en-modelos-eufy-c210-c220-y-e330/",
+    "/control-desde-el-celular-wifi-y-puentes/cuanto-ancho-de-banda-y-datos-consume-una-cerradura-wifi-en-modelos-eufy-c210-c220-y-e330/",
+    "/control-desde-el-celular-wifi-y-puentes/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-en-modelos-eufy-c210-c220-y-e330/",
+    "/control-desde-el-celular-wifi-y-puentes/donde-enchufar-el-puente-gateway-g2-para-senal-estable-en-cerraduras-con-puente-gateway-g2/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-pasa-si-se-corta-el-internet-o-la-luz-en-casa-en-redes-de-invitados-o-domotica-segura.webp"
 }

@@ -3,142 +3,114 @@
   "pillar": "baterias-autonomia-y-emergencias-sin-energia",
   "path": "/baterias-autonomia-y-emergencias-sin-energia/pilas-alcalinas-vs-litio-1-5v-vs-recargables-nimh-1-2v-cuando-viajas-fuera-varias-semanas/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "pilas alcalinas vs litio 1 5v vs recargables nimh 1 2v cuando viajas fuera varias semanas",
   "title": "Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa",
-  "seoTitle": "Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa: guía energética de baterías y emergencias: por qué no usar pilas recargables nimh 1.2v y elegir alcalinas o litio 1.5v cuando pasas varias semanas fuera de casa.",
-  "quickAnswer": "Para dominar Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa | puertasinllave.com",
+  "metaDescription": "Por qué evitar pilas recargables NiMH de 1,2 V en cerraduras digitales y elegir alcalinas o litio de 1,5 V cuando viajas fuera de casa varias semanas.",
+  "excerpt": "Comparativa técnica entre pilas alcalinas, litio 1,5 V y recargables NiMH 1,2 V para cerraduras digitales cuando dejas tu vivienda sola durante varias semanas.",
+  "quickAnswer": "No uses pilas recargables NiMH de 1,2 V en cerraduras digitales porque 4 celdas suman apenas 4,8 V frente a los 6,0 V que espera el circuito, disparando avisos tempranos y fallos tras semanas sin uso. Para viajar tranquilo, instala pilas de litio de 1,5 V (hasta 10 años en reposo y cero fugas) o alcalinas premium nuevas.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1256, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): comparing 1.5V lithium AA cells against 1.2V rechargeable NiMH batteries in scenario cuando viajas fuera varias semanas, on a modern apartment door featuring a frosted glass sidelight panel, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa' (pilas alcalinas vs litio 1 5v vs recargables nimh 1 2v cuando viajas fuera varias semanas) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, on a solid oak workbench in a tidy modern home space, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía energética de baterías y emergencias: por qué no usar pilas recargables nimh 1.2v y elegir alcalinas o litio 1.5v cuando pasas varias semanas fuera de casa** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Vas a viajar cuatro o seis semanas y quieres dejar tu casa o departamento protegido con total tranquilidad. Aunque tengas la tentación de colocar **pilas recargables NiMH** para ahorrar a largo plazo, esa decisión es una de las causas más frecuentes de falsas alertas de batería baja y fallos en cerraduras como **TEEHO TE002**, **TEEHO TE001** o **eufy C220** cuando nadie está en casa para atender un aviso temprano."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa"
+      "text": "La trampa del voltaje: por qué 1,2 V frente a 1,5 V importa tanto"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía energética de baterías y emergencias: por qué no usar pilas recargables nimh 1.2v y elegir alcalinas o litio 1.5v cuando pasas varias semanas fuera de casa** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Los circuitos de monitoreo de las cerraduras digitales están calibrados para celdas primarias de **1,5 V**. En un compartimento de **4 pilas AA** como el del **TEEHO TE002**, cuatro alcalinas o de litio nuevas suman **6,0 V** a **6,4 V**. En cambio, cuatro recargables **NiMH** recién salidas del cargador entregan apenas **1,2 V** cada una (**4,8 V** en total), un nivel que la cerradura interpreta casi de inmediato como batería baja. Además, las NiMH presentan mayor autodescarga en reposo si permanecen semanas sin uso en climas cálidos. Para garantizar meses de autonomía sin vigilancia, conviene comparar la duración real entre [4 pilas AA y 8 pilas AA](/baterias-autonomia-y-emergencias-sin-energia/cuantos-meses-duran-4-pilas-aa-vs-8-pilas-aa-en-puertas-con-alta-exposicion-solar-o-frio/) antes de viajar."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Tipo de pila AA",
+        "Voltaje por celda",
+        "Autodescarga en reposo",
+        "Idoneidad para viajes largos"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Litio primario (Li-FeS2)",
+          "1,5 V (curva plana)",
+          "< 1 % anual (conserva 10 años)",
+          "Óptima: resiste calor, frío y cero fugas"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Alcalina premium (Zn/MnO2)",
+          "1,5 V (descenso gradual)",
+          "2–3 % anual en clima templado",
+          "Muy buena en interiores o clima moderado"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Recargable NiMH estándar",
+          "1,2 V (arranca baja)",
+          "15–30 % el primer mes",
+          "No recomendada: riesgo de corte prematuro"
         ]
-      ]
+      ],
+      "caption": "Comparativa de químicas AA para ausencias prolongadas de varias semanas"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa"
+      "text": "Alcalinas premium frente a litio 1,5 V antes de cerrar la maleta"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía energética de baterías y emergencias: por qué no usar pilas recargables nimh 1.2v y elegir alcalinas o litio 1.5v cuando pasas varias semanas fuera de casa: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
+      "type": "p",
+      "text": "Si tu puerta da a un pasillo interior con temperatura estable, unas **alcalinas de marca reconocida** recién instaladas ofrecen una curva de descarga gradual muy predecible para leer el porcentaje en la app de la **eufy C210** o **TEEHO Smart con Gateway G2**. Por el contrario, si la puerta da al exterior con heladas o sol directo, las **pilas de litio 1,5 V** eliminan el riesgo de sulfatación durante tu ausencia y entregan corriente plena el día que regreses. Si optas por un modelo con batería integrada como la **eufy E330**, revisa antes cómo mantener [su batería extraíble de 10,000 mAh](/baterias-autonomia-y-emergencias-sin-energia/como-cargar-y-mantener-la-bateria-10000-mah-de-eufy-e330-en-puertas-con-alta-exposicion-solar-o-frio/) cargada al **100 %** antes de salir."
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Preparación energética rápida antes de ausentarte varias semanas"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "Instala un juego nuevo idéntico de **litio 1,5 V** o alcalinas premium si las actuales superan los **4 meses** de uso.",
+        "Guarda una llave mecánica física fuera de la propiedad o lleva un cable y batería portátil para usar [el puerto USB-C de emergencia al volver](/baterias-autonomia-y-emergencias-sin-energia/como-usar-el-puerto-usb-c-de-emergencia-con-powerbank-en-puertas-con-alta-exposicion-solar-o-frio/).",
+        "Aplica un [protocolo preventivo semestral](/baterias-autonomia-y-emergencias-sin-energia/como-programar-recordatorios-y-cambio-preventivo-en-airbnb-en-departamentos-de-alquiler-airbnb/) si dejas la vivienda cerrada con frecuencia o recibes visitas periódicas."
       ]
     },
     {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Antes de comprar recambios para viajar tranquilo, verifica en el empaque la leyenda exacta de 1,5 V y evita pilas recargables de 1,2 V salvo que el fabricante del modelo específico las autorice expresamente.",
+      "title": "Verificación rápida en el empaque"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Revisa la sección de recomendaciones de Amazon en esta página para comparar **TEEHO TE002**, **eufy C220** y packs compatibles con **1,5 V** sin mensualidades, y consulta al Asesor IA si viajas con frecuencia."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Por qué NO usar pilas recargables NiMH 1.2V y elegir alcalinas o litio 1.5V cuando pasas varias semanas fuera de casa si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Tampoco sirven las pilas NiMH de baja autodescarga?",
+      "a": "No. Aunque tengan el sello de baja autodescarga, su voltaje base de 1,2 V deja el paquete total muy cerca del umbral de corte de TEEHO y eufy, provocando alertas falsas o bloqueos en pleno viaje."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué modelo conviene revisar si quiero máxima autonomía al viajar?",
+      "a": "Sí. En las tarjetas de Amazon puedes verificar disponibilidad de cerraduras como TEEHO TE002 o eufy C220 y buscar packs de pilas AA de litio de 1,5 V no recargables para instalarlas antes de viajar."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Es mejor quitar las pilas si me voy más de un mes?",
+      "a": "No es necesario si instalaste pilas nuevas de litio 1,5 V o alcalinas premium antes de partir; el consumo en reposo sin aperturas diarias es mínimo y conservarán energía de sobra al regresar."
     }
   ],
   "related": [
-    "/baterias-autonomia-y-emergencias-sin-energia/",
-    "/baterias-autonomia-y-emergencias-sin-energia/como-usar-bateria-cuadrada-de-9v-en-contactos-inferiores-en-cerraduras-teeho-te001-y-te002/",
-    "/baterias-autonomia-y-emergencias-sin-energia/cuantos-meses-duran-4-pilas-aa-vs-8-pilas-aa-en-cerraduras-teeho-te001-y-te002/",
-    "/baterias-autonomia-y-emergencias-sin-energia/como-interpretar-el-aviso-de-bateria-baja-rojo-y-pitidos-en-cerraduras-teeho-te001-y-te002/"
+    "/baterias-autonomia-y-emergencias-sin-energia/como-programar-recordatorios-y-cambio-preventivo-en-airbnb-en-departamentos-de-alquiler-airbnb/",
+    "/baterias-autonomia-y-emergencias-sin-energia/como-usar-el-puerto-usb-c-de-emergencia-con-powerbank-en-puertas-con-alta-exposicion-solar-o-frio/",
+    "/baterias-autonomia-y-emergencias-sin-energia/cuantos-meses-duran-4-pilas-aa-vs-8-pilas-aa-en-puertas-con-alta-exposicion-solar-o-frio/",
+    "/baterias-autonomia-y-emergencias-sin-energia/como-cargar-y-mantener-la-bateria-10000-mah-de-eufy-e330-en-puertas-con-alta-exposicion-solar-o-frio/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/pilas-alcalinas-vs-litio-1-5v-vs-recargables-nimh-1-2v-cuando-viajas-fuera-varias-semanas.webp"
 }

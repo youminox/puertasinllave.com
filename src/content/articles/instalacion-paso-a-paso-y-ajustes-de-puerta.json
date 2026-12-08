@@ -3,163 +3,124 @@
   "pillar": "instalacion-paso-a-paso-y-ajustes-de-puerta",
   "path": "/instalacion-paso-a-paso-y-ajustes-de-puerta/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como instalar una cerradura digital paso a paso y calibrar puerta",
   "title": "Instalación Paso a Paso de Cerraduras Digitales, Calibración y Ajuste del Marco",
-  "seoTitle": "Instalación Paso a Paso de Cerraduras Digitales, Calibración y Ajuste del Marco | PuertaSinLlave.com",
-  "metaDescription": "Guía en español sobre procedimiento de montaje con destornillador manual, ajuste del pestillo telescópico de 60 a 70 mm, tendido del cable plano, calibración de apertura izquierda/derecha y alineación del recibidor sin rebote. Compara TEEHO y eufy por precio, medidas de puerta, acceso y control remoto en Amazon EE. UU.",
-  "excerpt": "Explora las 125 guías sobre procedimiento de montaje con destornillador manual, ajuste del pestillo telescópico de 60 a 70 mm, tendido del cable plano, calibración de apertura izquierda/derecha y alineación del recibidor sin rebote con verificación de medidas, huéspedes y accesorios remotos.",
-  "quickAnswer": "En esta sección reunimos 125 guías especializadas sobre procedimiento de montaje con destornillador manual, ajuste del pestillo telescópico de 60 a 70 mm, tendido del cable plano, calibración de apertura izquierda/derecha y alineación del recibidor sin rebote. Explicamos cómo comprobar las medidas de tu puerta antes de comprar, si permite códigos temporales para huéspedes y qué accesorios requiere cada cerradura en Amazon Estados Unidos.",
-  "readingMinutes": 8,
+  "seoTitle": "Instalación Paso a Paso de Cerraduras Digitales, Calibración y Ajuste del Marco | puertasinllave.com",
+  "metaDescription": "Guía técnica paso a paso para instalar cerraduras digitales: medidas de puerta, backset, ajuste del recibidor a 25 mm y calibración de giro automática.",
+  "excerpt": "Aprende a medir backset, espesor de hoja y profundidad de marco para instalar cerraduras digitales sin forzar el motor ni taladrar de más tu puerta.",
+  "quickAnswer": "Para instalar una cerradura digital sin dañar el motor necesitas confirmar un espesor de hoja de **35 a 50 mm**, perforación de **54 mm** y backset de **60 o 70 mm**. Usa siempre destornillador Phillips manual, profundiza el hueco del marco a **25 mm (1\")** y ejecuta la calibración automática (door handing) con la puerta abierta antes de cerrar.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0010, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): careful hands using a manual Phillips screwdriver to fasten the interior mounting plate of a smart deadbolt on a white painted door, on a warm natural oak house front door with dark stone trim, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Eye-level 35mm editorial documentary photograph: realistic scene illustrating 'Instalación Paso a Paso de Cerraduras Digitales, Calibración y Ajuste del Marco' (como instalar una cerradura digital paso a paso y calibrar puerta) for puertasinllave.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a solid oak workbench in a tidy modern home space, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Instalación Paso a Paso de Cerraduras Digitales, Calibración y Ajuste del Marco"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub especializado de **Instalación Paso a Paso de Cerraduras Digitales, Calibración y Ajuste del Marco** en **PuertaSinLlave.com**. Aquí agrupamos nuestras **125 guías verificadas** sobre **procedimiento de montaje con destornillador manual, ajuste del pestillo telescópico de 60 a 70 mm, tendido del cable plano, calibración de apertura izquierda/derecha y alineación del recibidor sin rebote**, diseñadas sin canibalización para ayudarte a acertar antes de comprar en **Amazon Estados Unidos (`amazon.com`)** o **Amazon España (`amazon.es`)**."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si quieres revisar nuestro **[duelo completo TEEHO vs eufy](/comparativas-cerraduras-digitales/teeho-vs-eufy-cual-cerradura-digital-elegir-casa-departamento-airbnb/)**, analizar la **[TEEHO TE002 con huella](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** o la **[eufy C220 con Wi-Fi integrado](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)**, como si necesitas comprobar el **[backset y grosor de tu puerta](/como-medir-tu-puerta-y-compatibilidad/como-medir-backset-grosor-y-orificio-de-puerta-antes-de-comprar-cerradura-digital/)** o validar nuestro **[Verificador Interactivo](/verificador-de-medidas/)**, cada guía detalla medidas, acceso y requisitos remotos."
+      "text": "Desempacar una cerradura inteligente y apretar sus tornillos sin verificar la geometría del marco es la causa número uno de motores forzados y baterías agotadas en semanas. Antes de retirar tu cerrojo antiguo, confirma que la hoja mida entre **35 y 50 mm (1-3/8\" a 2\")** de espesor y que la perforación principal tenga **54 mm (2-1/8\")** de diámetro; en hojas metálicas huecas conviene además revisar [por qué instalar solo con destornillador manual](/instalacion-paso-a-paso-y-ajustes-de-puerta/por-que-instalar-solo-con-destornillador-manual-en-puertas-metalicas-huecas/) para no aplastar los refuerzos internos."
     },
     {
       "type": "h2",
-      "text": "Qué comprobamos en Instalación Paso a Paso de Cerraduras Digitales, Calibración y Ajuste del Marco"
+      "text": "Verificación previa de medidas, backset y herramientas manuales"
     },
     {
       "type": "p",
-      "text": "En cada una de las **125 guías** de este silo verificamos los cuatro factores obligatorios: **1) El rango de precio real en Amazon EE. UU.**; **2) Cómo comprobar las medidas de tu puerta antes de comprar** (*backset* `60/70 mm`, grosor `35–55 mm`, orificio `54 mm` y tipo de cerrojo); **3) Las formas de acceso y códigos temporales para huéspedes**; y **4) Qué accesorios requiere el modelo para funcionar a distancia** (Wi-Fi integrado vs Puente Gateway)."
+      "text": "El ajuste del **backset a 60 mm (2-3/8\") o 70 mm (2-3/4\")** determina si el pestillo entra centrado en el canto de la puerta. Si notas que el motor frena al final del recorrido, el problema suele estar en el marco: consulta [cómo ajustar la caja guardapolvo detrás del recibidor](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-la-caja-guardapolvo-detras-del-recibidor-en-puertas-metalicas-huecas/) para asegurar **25 mm (1\")** libres y, tras conectar las pilas con la hoja abierta, ejecuta la [calibración automática de orientación (door handing)](/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-en-puertas-metalicas-huecas/) para definir si las bisagras están a izquierda o derecha."
     },
     {
       "type": "table",
-      "caption": "Guías principales en Instalación Paso a Paso de Cerraduras Digitales, Calibración y Ajuste del Marco",
       "headers": [
-        "Guía / Comparativa de Cerraduras Digitales",
-        "Enlace Directo"
+        "Parámetro físico",
+        "Medida compatible",
+        "Impacto si no coincide"
       ],
       "rows": [
         [
-          "Por qué instalar tu cerradura digital con destornillador manual y nunca con atornillador de impacto en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/por-que-instalar-solo-con-destornillador-manual-en-puertas-estandar-de-madera/)"
+          "Espesor de hoja",
+          "35 a 50 mm (1-3/8\" a 2\")",
+          "El eje plano queda corto o el teclado baila"
         ],
         [
-          "Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-en-puertas-estandar-de-madera/)"
+          "Perforación frontal",
+          "54 mm (2-1/8\")",
+          "La placa interior no asienta plana sobre el canto"
         ],
         [
-          "Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-pasar-el-cable-plano-sin-pellizcarlo-al-montar-en-puertas-estandar-de-madera/)"
+          "Backset del pestillo",
+          "60 mm o 70 mm ajustable",
+          "El pasador roza con el borde metálico del marco"
         ],
         [
-          "Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-en-puertas-estandar-de-madera/)"
-        ],
-        [
-          "Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-alinear-el-recibidor-strike-plate-si-el-pasador-roza-en-puertas-estandar-de-madera/)"
-        ],
-        [
-          "Cuándo usar la arandela o placa adaptadora para orificios de 54 mm o 38 mm en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-en-puertas-estandar-de-madera/)"
-        ],
-        [
-          "Por qué profundizar el hueco de madera del marco a 25 mm (1\") evita errores del motor en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-la-caja-guardapolvo-detras-del-recibidor-en-puertas-estandar-de-madera/)"
-        ],
-        [
-          "Regla de oro: por qué probar códigos y calibración con la puerta abierta en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/orden-de-ensamble-con-la-puerta-siempre-abierta-en-puertas-estandar-de-madera/)"
-        ],
-        [
-          "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-en-puertas-estandar-de-madera/)"
-        ],
-        [
-          "Cómo ajustar el tornillo deslizante inferior en sets Handleset como TEEHO TE002H en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-instalar-el-manillon-inferior-sin-volver-a-taladrar-en-puertas-estandar-de-madera/)"
-        ],
-        [
-          "Cómo retirar la cerradura vieja y limpiar marcas antes de montar la nueva en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-desinstalar-cerradura-anterior-sin-danar-la-pintura-en-puertas-estandar-de-madera/)"
-        ],
-        [
-          "Cómo corregir burletes de goma muy duros que bloquean el cierre automático en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-burletes-de-goma-si-exigen-empujar-la-puerta-en-puertas-estandar-de-madera/)"
-        ],
-        [
-          "Cómo perforar paso a paso una puerta de madera nueva con plantilla guía en puertas estándar de madera",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/instalacion-en-puerta-virgen-con-plantilla-y-sierra-copa-en-puertas-estandar-de-madera/)"
-        ],
-        [
-          "Por qué instalar tu cerradura digital con destornillador manual y nunca con atornillador de impacto en puertas metálicas huecas",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/por-que-instalar-solo-con-destornillador-manual-en-puertas-metalicas-huecas/)"
-        ],
-        [
-          "Cómo girar la leva del pestillo para pasar de 60 mm (2-3/8\") a 70 mm (2-3/4\") sin romperlo en puertas metálicas huecas",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-en-puertas-metalicas-huecas/)"
-        ],
-        [
-          "Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas metálicas huecas",
-          "[Ver guía completa](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-pasar-el-cable-plano-sin-pellizcarlo-al-montar-en-puertas-metalicas-huecas/)"
+          "Hueco del recibidor",
+          "25 mm (1\") de profundidad",
+          "Error de motor atascado al extender el cerrojo"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Cómo comprobar tus medidas antes de ordenar en Amazon EE. UU.",
-      "text": "Antes de comprar cualquier cerradura TEEHO o eufy, mide con cinta métrica: (a) Backset del borde al centro del agujero (debe ser 60 mm / 2-3/8\" o 70 mm / 2-3/4\"); (b) Grosor de la puerta (35–50 mm en TEEHO, 35–55 mm en eufy); (c) Diámetro del orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\")."
+      ],
+      "caption": "Tolerancias estándar de carpintería para cerrojos digitales en EE. UU."
     },
     {
       "type": "h2",
-      "text": "Cómo elegir en 3 pasos sin equivocarte"
+      "text": "Secuencia de montaje y ajuste del recibidor en el marco"
     },
     {
-      "type": "ol",
+      "type": "steps",
       "items": [
-        "**Confirma si tu puerta usa cerrojo tubular (deadbolt) o caja embutida:** si tienes un cerrojo independiente arriba de la manija, casi cualquier modelo **TEEHO** o **eufy** encaja en 15 minutos. Si es caja embutida o departamento alquilado sin permiso, elige un sistema *retrofit* como **SwitchBot Lock Pro**.",
-        "**Separa uso local vs gestión remota para huéspedes:** si vives en la casa y quieres ahorrar (`<$60`), **TEEHO TE001/TE002** crea códigos de 1 uso en el teclado sin internet. Si administras un Airbnb a distancia, elige **eufy C210/C220** con códigos por fecha y hora desde el celular.",
-        "**Comprueba si incluye Wi-Fi o exige puente:** **eufy C210 y C220** ya integran Wi-Fi `2.4 GHz` sin compras adicionales; **eufy E330** trae su Chime Wi-Fi en la caja; y las cerraduras Bluetooth requieren enchufar un **Gateway Wi-Fi G2** a menos de `5 metros`."
+        {
+          "name": "Centrar el pestillo en posición retraída",
+          "text": "Gira la leva del pestillo según tu backset (60 o 70 mm) e insértalo con la palabra UP hacia arriba manteniendo el pasador guardado."
+        },
+        {
+          "name": "Pasar el cable de datos sin pellizcos",
+          "text": "Desliza el módulo exterior y guía el cable plano por debajo del pestillo hacia la placa metálica interior sin doblarlo en ángulo agudo."
+        },
+        {
+          "name": "Profundizar la caja guardapolvo del marco",
+          "text": "Comprueba con la puerta cerrada que el pasador entre libremente; el hueco detrás del recibidor debe alcanzar **25 mm (1\")** libres."
+        },
+        {
+          "name": "Alineación en kits con manillón inferior",
+          "text": "Si montas un set doble como **TEEHO TE002H**, ajusta el tornillo deslizante inferior en el orificio existente antes de fijar la roseta."
+        }
       ]
     },
     {
+      "type": "h2",
+      "text": "Prueba en seco y calibración final antes de cerrar"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Antes de cerrar la hoja por primera vez tras montar el módulo interior, acciona el pestillo tres veces con la puerta abierta. Si el pasador sale suave y silencioso, recién entonces prueba el cierre contra el marco para validar que no exista roce con el burlete.",
+      "title": "Prueba en seco obligatoria"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres validar tus medidas exactas o comparar TEEHO y eufy para tu vivienda? Pregúntale ahora mismo a nuestro Asesor IA."
+      "text": "¿No estás seguro de si tu puerta actual admite un cerrojo estándar o un handleset completo? Consulta al Asesor IA del sitio o revisa las especificaciones de compatibilidad en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué modelos principales comparamos en Instalación Paso a Paso de Cerraduras Digitales, Calibración y Ajuste del Marco?",
-      "a": "Evaluamos principalmente modelos líderes en Amazon Estados Unidos de TEEHO (TE001, TE002, TE002H, TE004) y eufy Security (C210, C220, C33, Video Smart Lock E330/S330), junto a referentes como Schlage Encode, Aqara U100 y SwitchBot Lock Pro para casos especiales."
+      "q": "¿Puedo usar taladro eléctrico o atornillador de impacto al instalar una cerradura digital?",
+      "a": "No es recomendable. Un atornillador de impacto aplica un par excesivo que puede aplastar puertas metálicas huecas, desalinear la placa interior y pellizcar el cable de datos. Un destornillador Phillips manual permite sentir la resistencia justa de cada tornillo."
     },
     {
-      "q": "¿Todas permiten crear códigos temporales para huéspedes?",
-      "a": "Sí, pero con distinto alcance: TEEHO TE001 y TE002 permiten códigos de 1 solo uso creados presencialmente en el teclado, mientras que eufy C210, C220, E330 y Schlage Encode permiten programar códigos con fecha y hora de inicio y vencimiento desde el celular a distancia."
+      "q": "¿Cómo mido el backset si nunca he cambiado una cerradura?",
+      "a": "El backset es la distancia desde el borde lateral de la puerta hasta el centro del agujero de 54 mm. La mayoría de cerrojos TEEHO y eufy traen un pestillo extensible que se gira para encajar tanto en 60 mm (2-3/8\") como en 70 mm (2-3/4\")."
     },
     {
-      "q": "¿Qué accesorio se necesita para abrir desde el celular fuera de casa?",
-      "a": "En eufy C210 y C220 no necesitas ningún accesorio extra porque integran Wi-Fi 2.4 GHz. En cerraduras Bluetooth (como TEEHO App/TTLock o SwitchBot) debes comprar e instalar un puente Wi-Fi (Gateway G2 o Hub Mini) en un enchufe a 3–5 metros de la puerta."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Best Sellers in Smart Door Locks & Deadbolts",
-      "url": "https://www.amazon.com/Best-Sellers-Tools-Home-Improvement-Door-Deadbolts/zgbs/hi/511330"
-    },
-    {
-      "label": "ANSI/BHMA A156 Standards for Residential & Commercial Door Hardware",
-      "url": "https://buildershardware.com/"
+      "q": "¿Por qué mi cerradura nueva funciona bien con la puerta abierta pero falla al cerrarla?",
+      "a": "Porque el cerrojo digital necesita girar el pasador sin fricción usando pilas AA. Si el recibidor o el hueco trasero tienen menos de 25 mm o rozan contra el marco por un burlete grueso, el motor detecta resistencia, pita y marca error de atasco."
     }
   ],
   "related": [
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/por-que-instalar-solo-con-destornillador-manual-en-puertas-estandar-de-madera/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-en-puertas-estandar-de-madera/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-pasar-el-cable-plano-sin-pellizcarlo-al-montar-en-puertas-estandar-de-madera/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-en-puertas-estandar-de-madera/"
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/por-que-instalar-solo-con-destornillador-manual-en-puertas-metalicas-huecas/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-en-puertas-metalicas-huecas/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-la-caja-guardapolvo-detras-del-recibidor-en-puertas-metalicas-huecas/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-instalar-el-manillon-inferior-sin-volver-a-taladrar-en-puertas-metalicas-huecas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": "/img/ambiente/cat-instalacion-paso-a-paso-y-ajustes-de-puerta.webp"
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/instalacion-paso-a-paso-y-ajustes-de-puerta.webp"
 }

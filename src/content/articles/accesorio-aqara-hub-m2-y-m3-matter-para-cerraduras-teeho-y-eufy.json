@@ -4,157 +4,132 @@
   "path": "/puentes-wifi-baterias-y-accesorios/accesorio-aqara-hub-m2-y-m3-matter-para-cerraduras-teeho-y-eufy/",
   "isPillar": false,
   "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "aqara hub m2 y m3 matter para cerraduras teeho y eufy",
   "title": "Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50 compatible con cerraduras TEEHO y eufy",
-  "seoTitle": "Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50 compatible con cerraduras TEEHO y eufy | PuertaSinLlave.com",
-  "metaDescription": "Guía y comparativa de Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50 compatible con cerraduras TEEHO y eufy en Amazon EE. UU. Precio (US$49–$129), medidas compatibles, acceso, códigos de huéspedes y Wi-Fi.",
-  "excerpt": "Análisis completo de Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50 compatible con cerraduras TEEHO y eufy: precio en Amazon, medidas de puerta, acceso, huéspedes y accesorios remotos.",
-  "quickAnswer": "En nuestro análisis de Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50 compatible con cerraduras TEEHO y eufy, el precio en Amazon EE. UU. ronda US$49–$129 y exige medidas de puerta Conexión USB/PoE a ≤8 m de la cerradura. Ofrece acceso mediante conecta zigbee/thread con internet; sobre huéspedes: permite códigos temporales remotos, y para control remoto: puente obligatorio para u100 a distancia.",
-  "readingMinutes": 7,
+  "seoTitle": "Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50 compatible con cerraduras TEEHO y eufy | puertasinllave.com",
+  "metaDescription": "Comparativa técnica entre Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50: protocolos Thread/Zigbee, Ethernet y convivencia con cerraduras TEEHO y eufy.",
+  "excerpt": "Analizamos el Aqara Hub M2 y el Hub M3 Matter para Aqara U100/U50: qué ofrecen vía Thread, Zigbee y Ethernet y cómo conviven con cerraduras TEEHO y eufy.",
+  "quickAnswer": "El Aqara Hub M2 (Zigbee 3.0 + Ethernet) y el Hub M3 (Thread Border Router + controlador Matter + PoE) habilitan el control remoto de cerraduras Aqara U100 y U50. No controlan directamente cerraduras TEEHO ni eufy por radio nativa, pero permiten unificar escenas de bienvenida en Apple Home o Alexa dentro de una misma propiedad.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0471, Split comparative studio tabletop shot with crisp metallic hardware textures: smart lock accessory aqara hub m2 y m3 matter displayed neatly next to a modern digital lock on an oak table, on a timber studio doorframe with crisp recessed strike plate, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50 compatible con cerraduras TEEHO y eufy' (aqara hub m2 y m3 matter para cerraduras teeho y eufy) for puertasinllave.com, featuring equipment in arctic white with warm stone-gray details, on a warm walnut table beside a sunlit window, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50 compatible con cerraduras TEEHO y eufy"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Revisar en detalle **Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50 compatible con cerraduras TEEHO y eufy** es fundamental antes de comprar en **Amazon Estados Unidos (`amazon.com`)** para tu casa, departamento o alquiler temporal. En esta ficha verificamos el **precio orientativo (US$49–$129)**, la **compatibilidad exacta con las medidas de tu puerta (Conexión USB/PoE a ≤8 m de la cerradura)**, las **formas de acceso (Conecta Zigbee/Thread con internet)**, si permite **códigos temporales para huéspedes (Permite códigos temporales remotos)** y **qué accesorios exige para control remoto (Puente obligatorio para U100 a distancia)**."
+      "text": "Integrar cerraduras de distintas marcas en una vivienda inteligente suele generar frustración cuando la puerta principal lleva un cerrojo **eufy C220** o **TEEHO TE002** y las puertas secundarias incorporan cerraduras **Aqara U100** o **U50**. El **Aqara Hub M2** y el **Aqara Hub M3** resuelven la pasarela hacia **Matter**, **Apple Home** y **Alexa**, pero conviene entender hasta dónde llega su compatibilidad directa. En nuestro [hub de puentes Wi-Fi, baterías y accesorios](/puentes-wifi-baterias-y-accesorios/) comparamos qué protocolos hablan entre sí."
     },
     {
       "type": "h2",
-      "text": "Precio, formas de acceso y análisis para casa, departamento o Airbnb"
+      "text": "Diferencias técnicas entre Aqara Hub M2 y Hub M3 Matter"
     },
     {
       "type": "p",
-      "text": "Dentro del rango de **US$49–$129**, las alternativas centradas en **Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50** destacan por equilibrar rapidez de apertura y fiabilidad mecánica. Combinar **Conecta Zigbee/Thread con internet** te permite adaptar el acceso diario para niños, adultos mayores, inquilinos o visitantes ocasionales sin depender de copias físicas de llaves."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Cómo comprobar las medidas de tu puerta antes de comprar (Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50)",
-      "text": "• Compatibilidad física verificada: Conexión USB/PoE a ≤8 m de la cerradura.\n• Paso 1: Mide del borde de la puerta al centro del orificio (debe dar 60 mm / 2-3/8\" o 70 mm / 2-3/4\").\n• Paso 2: Confirma que el grosor esté dentro del rango tolerado y que el cerrojo sea tipo tubular (deadbolt) independiente; si es caja embutida (mortise) o edificio con restricción, opta por sistema retrofit interior."
-    },
-    {
-      "type": "h2",
-      "text": "Tabla comparativa en Amazon EE. UU.: Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50 compatible con cerraduras TEEHO y eufy"
-    },
-    {
-      "type": "p",
-      "text": "Compara nuestra selección principal frente a los modelos líderes de **TEEHO** y **eufy Security** evaluando precio, medidas, códigos temporales y requisito de puente Wi-Fi:"
+      "text": "El **Aqara Hub M2** actúa como puente **Zigbee 3.0** con emisor infrarrojo de **360°** y puerto **Ethernet RJ45**, permitiendo vincular cerraduras **Aqara U100** o **U50** con Apple HomeKit, Google Home y Alexa. El **Aqara Hub M3** da un salto arquitectónico al incorporar **Thread Border Router**, controlador **Matter**, radio **Zigbee 3.0**, **Wi-Fi dual-band** y alimentación **PoE**. Ni el M2 ni el M3 se emparejan directamente por Bluetooth con cerraduras **TEEHO** ni con **eufy**, pero en Apple Home o Alexa pueden ejecutar rutinas conjuntas al abrir cualquier acceso de la casa. Si buscas respaldo físico para llaves de emergencia en propiedades mixtas, conviene sumar una [caja guardallaves metálica con combinación para Airbnb](/puentes-wifi-baterias-y-accesorios/accesorio-caja-guardallaves-pared-lockbox-para-airbnb-y-alquiler-temporal/)."
     },
     {
       "type": "table",
-      "caption": "Comparativa técnica de compatibilidad y control remoto para Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50 compatible con cerraduras TEEHO y eufy",
       "headers": [
-        "Modelo en Amazon EE. UU.",
-        "Precio y Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Control a Distancia / Accesorios"
+        "Parámetro técnico",
+        "Aqara Hub M2",
+        "Aqara Hub M3",
+        "Relación con TEEHO / eufy"
       ],
       "rows": [
         [
-          "**Selección de esta Guía: Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50**",
-          "US$49–$129 · Conexión USB/PoE a ≤8 m de la cerradura",
-          "Conecta Zigbee/Thread con internet · Permite códigos temporales remotos",
-          "Puente obligatorio para U100 a distancia"
+          "Protocolos de radio",
+          "Zigbee 3.0 + IR 360°",
+          "Thread + Zigbee 3.0 + BLE + IR",
+          "Sin enlace directo BLE/Zigbee"
         ],
         [
-          "**TEEHO TE002 ([Ver reseña](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/))**",
-          "US$45–$59 · Backset 60/70 mm · Grosor 35–50 mm",
-          "Huella 0.3s + Código PIN + Llave · 1 uso offline",
-          "100 % local (no tiene app ni puente Wi-Fi)"
+          "Soporte Matter",
+          "Puente Matter (bridge)",
+          "Controlador Matter + Border Router",
+          "Automatización vía Alexa / Apple Home"
         ],
         [
-          "**eufy Smart Lock C220 ([Ver reseña](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/))**",
-          "US$119–$149 · Backset 60/70 mm · Grosor 35–55 mm",
-          "Huella + PIN + App + Llave · Códigos por fechas",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Conexión cableada",
+          "Ethernet 10/100 Mbps",
+          "Ethernet con soporte PoE",
+          "Estabilidad de red superior al Wi-Fi"
         ],
         [
-          "**eufy C210 ([Ver reseña](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)) / SwitchBot Lock Pro**",
-          "US$89–$109 (C210) o Retrofit universal sin taladrar",
-          "Teclado PIN Wi-Fi (C210) o sobre cilindro actual",
-          "Wi-Fi integrado (C210) o Hub Mini (SwitchBot)"
+          "Cerraduras nativas",
+          "Aqara U100 / U50",
+          "Aqara U100 / U50 y dispositivos Matter",
+          "eufy C220 usa Wi-Fi propio; TEEHO usa G2"
         ]
-      ]
+      ],
+      "caption": "Comparativa de conectividad entre Aqara Hub M2, Hub M3 y cerraduras TEEHO/eufy"
     },
     {
       "type": "h2",
-      "text": "Códigos temporales para huéspedes y accesorios para funcionar a distancia"
-    },
-    {
-      "type": "callout",
-      "variant": "fabricante",
-      "title": "Alcance real de huéspedes y conectividad remota",
-      "text": "• Gestión de códigos temporales: Permite códigos temporales remotos.\n• Requisito de control desde el celular a distancia: Puente obligatorio para U100 a distancia.\n• Tip extra: si usas el equipo en puerta exterior o red Wi-Fi activa, instala pilas AA de litio de 1.5V (Energizer Ultimate Lithium) en lugar de recargables 1.2V para evitar falsos avisos de batería agotada."
-    },
-    {
-      "type": "h2",
-      "text": "3 pasos para comprobar compatibilidad y pedir en Amazon EE. UU."
+      "text": "Cómo configurar una propiedad híbrida sin conflictos de red"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con regla o nuestro Verificador Interactivo",
-          "text": "Comprueba en persona el criterio físico (Conexión USB/PoE a ≤8 m de la cerradura) o usa nuestro [Verificador de Medidas](/verificador-de-medidas/) para confirmar en segundos si entra directo o pide adaptador."
+          "name": "Conecta el hub por cable Ethernet",
+          "text": "Ubica el Hub M2 o M3 junto al router principal usando cable RJ45 para eliminar latencia en automatizaciones de entrada y salida."
         },
         {
-          "name": "Confirma si necesitas crear códigos estando fuera de casa",
-          "text": "Si gestionas un Airbnb desde otra ciudad, asegúrate de elegir modelos con Wi-Fi directo (eufy C210/C220) o añade el Puente Gateway G2 si eliges un equipo Bluetooth."
+          "name": "Vincula primero las cerraduras Aqara U100/U50",
+          "text": "Añade la cerradura desde la app Aqara Home seleccionando el hub como puente Zigbee/Thread para habilitar códigos remotos y alertas de puerta abierta."
         },
         {
-          "name": "Revisa acabado, stock y envío en Amazon Estados Unidos",
-          "text": "Haz clic en nuestras tarjetas para verificar disponibilidad en Matte Black o Satin Nickel en Amazon.com (o conmuta a Amazon.es si estás en España)."
+          "name": "Centraliza rutinas en Apple Home o Alexa",
+          "text": "Integra tu cerradura eufy C220/C210 en la misma plataforma de voz para encender luces o climatización sin importar qué puerta se desbloquee."
+        },
+        {
+          "name": "Prevé alimentación de emergencia exterior",
+          "text": "Ten a mano un kit de [powerbanks compactos y cables USB-C para emergencia](/puentes-wifi-baterias-y-accesorios/accesorio-cables-powerbank-usb-c-emergencia-para-airbnb-y-alquiler-temporal/) en caso de descarga total de baterías."
         }
       ]
     },
     {
       "type": "callout",
-      "variant": "aviso",
-      "title": "Aviso sobre redes Wi-Fi 5 GHz y respaldo físico",
-      "text": "Todas las cerraduras inteligentes con Wi-Fi o puentes Gateway operan exclusivamente en redes Wi-Fi de 2.4 GHz (no conectan a bandas exclusivas 5 GHz) y guardan una llave mecánica o puerto USB-C exterior para abrir si las pilas llegan al 0 %."
+      "variant": "fabricante",
+      "text": "El Aqara Hub M3 funciona como Thread Border Router y controlador Matter local, lo que significa que tus automatizaciones de cerradura siguen respondiendo en la red doméstica aunque se caiga temporalmente la conexión a internet.",
+      "title": "Ventaja del procesamiento local en el Hub M3"
+    },
+    {
+      "type": "h2",
+      "text": "Elección práctica según tu parque de cerraduras"
+    },
+    {
+      "type": "p",
+      "text": "Si todas tus puertas utilizan **TEEHO** o **eufy**, no necesitas comprar un hub Aqara; en cambio, si combinas una **Aqara U100** con **HomeKey** en el acceso principal y una **TEEHO TE001** en el garaje, el Hub M3 aporta la base **Matter** más preparada a futuro. Para revisar versiones y disponibilidad en tiendas de EE. UU., consulta la guía de [Aqara Hub M2 y Hub M3 Matter en Amazon Estados Unidos](/puentes-wifi-baterias-y-accesorios/accesorio-aqara-hub-m2-y-m3-matter-en-amazon-estados-unidos-precio/)."
     },
     {
       "type": "cta",
-      "text": "¿Tienes dudas sobre si este modelo entra en el espesor de tu puerta o qué puente Wi-Fi necesita? Pregunta al instante a nuestro Asesor IA."
+      "text": "Revisa las especificaciones y disponibilidad actual en las tarjetas de Amazon de esta página, o consulta con el Asesor IA si tu configuración actual requiere un puente Matter o un gateway TTLock."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué medidas necesita mi puerta para instalar Aqara Hub M2 y Hub M3 Matter para Aqara U100/U50?",
-      "a": "La compatibilidad oficial exige: Conexión USB/PoE a ≤8 m de la cerradura. Compruébalo con una cinta métrica antes de realizar el pedido."
+      "q": "¿Puedo enlazar una cerradura TEEHO o eufy directamente al Aqara Hub M3?",
+      "a": "No de forma directa. Los hubs Aqara se comunican por Zigbee 3.0 y Thread con cerraduras Aqara U100 o U50, mientras que TEEHO utiliza Bluetooth/TTLock y eufy usa Wi-Fi directo o su puente propietario. Solo interactúan mediante rutinas en Alexa o Apple Home."
     },
     {
-      "q": "¿Permite crear códigos temporales para huéspedes de Airbnb o visitas?",
-      "a": "Permite códigos temporales remotos"
+      "q": "¿Cuál es la diferencia clave entre el Aqara Hub M2 y el Hub M3?",
+      "a": "El Hub M3 incorpora Thread Border Router, controlador Matter local, Wi-Fi de doble banda y alimentación PoE por Ethernet, ofreciendo mayor capacidad de procesamiento y compatibilidad futura que el Hub M2 basado en Zigbee 3.0."
     },
     {
-      "q": "¿Qué accesorios requiere para abrir o programar códigos desde el celular a distancia?",
-      "a": "Puente obligatorio para U100 a distancia"
-    },
-    {
-      "q": "¿Qué formas de acceso incluye además del teléfono o código?",
-      "a": "Cuenta con: Conecta Zigbee/Thread con internet, permitiendo entrar aunque no tengas batería en el celular."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Smart Door Locks & Home Security Catalog",
-      "url": "https://www.amazon.com/Best-Sellers-Tools-Home-Improvement-Door-Deadbolts/zgbs/hi/511330"
-    },
-    {
-      "label": "ANSI/BHMA A156 Builders Hardware Compatibility Standards",
-      "url": "https://buildershardware.com/"
+      "q": "¿El hub es obligatorio para gestionar la Aqara U100 a distancia?",
+      "a": "Sí. Al conectar el Hub M2 o M3 mediante cable Ethernet RJ45 y añadir la cerradura Aqara U100, puedes crear códigos temporales y consultar el historial de accesos desde cualquier país sin depender de Bluetooth cercano."
     }
   ],
   "related": [
-    "/puentes-wifi-baterias-y-accesorios/",
-    "/puentes-wifi-baterias-y-accesorios/accesorio-switchbot-hub-mini-y-keypad-touch-para-cerraduras-teeho-y-eufy/",
-    "/puentes-wifi-baterias-y-accesorios/accesorio-pilas-energizer-ultimate-lithium-aa-para-cerraduras-teeho-y-eufy/",
-    "/puentes-wifi-baterias-y-accesorios/accesorio-bateria-recargable-eufy-10000mah-para-cerraduras-teeho-y-eufy/"
+    "/puentes-wifi-baterias-y-accesorios/accesorio-caja-guardallaves-pared-lockbox-para-airbnb-y-alquiler-temporal/",
+    "/puentes-wifi-baterias-y-accesorios/accesorio-manijas-inferiores-sin-llave-matching-para-airbnb-y-alquiler-temporal/",
+    "/puentes-wifi-baterias-y-accesorios/accesorio-cables-powerbank-usb-c-emergencia-para-airbnb-y-alquiler-temporal/",
+    "/puentes-wifi-baterias-y-accesorios/accesorio-aqara-hub-m2-y-m3-matter-en-amazon-estados-unidos-precio/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/accesorio-aqara-hub-m2-y-m3-matter-para-cerraduras-teeho-y-eufy.webp"
 }

@@ -4,157 +4,128 @@
   "path": "/cerraduras-para-casas-y-departamentos/cerraduras-puerta-con-manija-inferior-existente-resistentes-al-sol-y-lluvia/",
   "isPillar": false,
   "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "cerraduras puerta con manija inferior existente resistentes al sol y lluvia",
   "title": "Mejores cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a lluvia exterior y sol directo",
-  "seoTitle": "Mejores cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a lluvia exterior y sol directo | PuertaSinLlave.com",
-  "metaDescription": "Guía y comparativa de Mejores cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a lluvia exterior y sol directo en Amazon EE. UU. Precio (US$45–$149), medidas compatibles, acceso, códigos de huéspedes y Wi-Fi.",
-  "excerpt": "Análisis completo de Mejores cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a lluvia exterior y sol directo: precio en Amazon, medidas de puerta, acceso, huéspedes y accesorios remotos.",
-  "quickAnswer": "En nuestro análisis de Mejores cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a lluvia exterior y sol directo, el precio en Amazon EE. UU. ronda US$45–$149 y exige medidas de puerta Mínimo 140 mm entre ambos centros. Ofrece acceso mediante huella digital, código pin, celular wi-fi o llave según versión; sobre huéspedes: códigos de 1 uso o programados por horario para visitas y servicio, y para control remoto: wi-fi integrado en eufy/schlage o local en teeho te001/te002.",
-  "readingMinutes": 7,
+  "seoTitle": "Mejores cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a lluvia exterior y sol directo | puertasinllave.com",
+  "metaDescription": "Elige cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a sol y lluvia: distancia entre centros, sellado IP54 y modelos…",
+  "excerpt": "Guía para instalar cerraduras digitales en puertas con cerrojo arriba y manija abajo expuestas a sol y lluvia: distancia entre centros, sellado IP54 y comparativa entre TEEHO TE002, TE002H y eufy C220.",
+  "quickAnswer": "Para puertas con doble perforación expuestas a sol y lluvia, puedes conservar la manija inferior e instalar arriba un cerrojo IP54 como TEEHO TE002 o eufy C220, verificando una distancia mínima de 140–150 mm entre centros y backset de 60/70 mm. Si la manija inferior está oxidada, TEEHO TE002H renueva el conjunto completo con acabado uniforme.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0363, Eye-level realistic lifestyle entry shot with authentic natural framing: smart door lock installed puerta con manija inferior existente resistentes al sol y lluvia, on a timber studio doorframe with crisp recessed strike plate, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Mejores cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a lluvia exterior y sol directo' (cerraduras puerta con manija inferior existente resistentes al sol y lluvia) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, on a light terrazzo surface in a contemporary living space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Mejores cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a lluvia exterior y sol directo"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Revisar en detalle **Mejores cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a lluvia exterior y sol directo** es fundamental antes de comprar en **Amazon Estados Unidos (`amazon.com`)** para tu casa, departamento o alquiler temporal. En esta ficha verificamos el **precio orientativo (US$45–$149)**, la **compatibilidad exacta con las medidas de tu puerta (Mínimo 140 mm entre ambos centros)**, las **formas de acceso (Huella digital, Código PIN, Celular Wi-Fi o Llave según versión)**, si permite **códigos temporales para huéspedes (Códigos de 1 uso o programados por horario para visitas y servicio)** y **qué accesorios exige para control remoto (Wi-Fi integrado en eufy/Schlage o local en TEEHO TE001/TE002)**."
+      "text": "Si tu puerta principal ya cuenta con una manija inferior de bronce, acero o hierro forjado y un cerrojo mecánico superior, no necesitas desmontar todo el herraje ni repintar la madera para dar el salto al acceso sin llaves. Sin embargo, cuando esa entrada carece de porche profundo y recibe lluvia diagonal y sol directo, sustituir únicamente el cerrojo superior exige cuidar la **distancia entre centros**, el sellado **IP54** del teclado y la compatibilidad estética con la manija que ya tienes. Puedes explorar todas las configuraciones en el [hub de cerraduras para casas y departamentos](/cerraduras-para-casas-y-departamentos/)."
     },
     {
       "type": "h2",
-      "text": "Precio, formas de acceso y análisis para casa, departamento o Airbnb"
+      "text": "Opciones del catálogo para puertas con cerrojo arriba y manija inferior bajo sol y lluvia"
     },
     {
-      "type": "p",
-      "text": "Dentro del rango de **US$45–$149**, las alternativas centradas en **TEEHO TE002 / eufy C220 / TE002H** destacan por equilibrar rapidez de apertura y fiabilidad mecánica. Combinar **Huella digital, Código PIN, Celular Wi-Fi o Llave según versión** te permite adaptar el acceso diario para niños, adultos mayores, inquilinos o visitantes ocasionales sin depender de copias físicas de llaves."
+      "type": "table",
+      "headers": [
+        "Modelo recomendado",
+        "Cómo se integra",
+        "Resistencia climática",
+        "Conectividad y energía"
+      ],
+      "rows": [
+        [
+          "TEEHO TE002 Fingerprint Door Lock",
+          "Sustituye solo el cerrojo superior (orificio 54 mm)",
+          "IP54 con teclado físico resistente a UV",
+          "Sin Wi-Fi ni app; 4 pilas AA (litio en zonas cálidas)"
+        ],
+        [
+          "eufy Security Smart Lock C220",
+          "Reemplaza el cerrojo superior conservando tu manija",
+          "Sellado IP53/IP54 con empaque trasero",
+          "Wi-Fi integrado sin suscripción ni puente externo"
+        ],
+        [
+          "eufy Security Smart Lock C210",
+          "Solo cerrojo superior con teclado táctil",
+          "Protección exterior IP54 para lluvia ligera",
+          "Wi-Fi integrado remoto; sin lector biométrico"
+        ],
+        [
+          "TEEHO TE002H Front Door Lock Set",
+          "Renueva cerrojo biométrico + manillón inferior a juego",
+          "Acabado exterior uniforme y sellado IP54",
+          "Huella 0.3 s + PIN anti-espía + 2 llaves físicas"
+        ]
+      ],
+      "caption": "Comparativa para reemplazar el cerrojo superior manteniendo la manija inferior existente"
     },
     {
       "type": "callout",
       "variant": "etiqueta",
-      "title": "Cómo comprobar las medidas de tu puerta antes de comprar (TEEHO TE002 / eufy C220 / TE002H)",
-      "text": "• Compatibilidad física verificada: Mínimo 140 mm entre ambos centros.\n• Paso 1: Mide del borde de la puerta al centro del orificio (debe dar 60 mm / 2-3/8\" o 70 mm / 2-3/4\").\n• Paso 2: Confirma que el grosor esté dentro del rango tolerado y que el cerrojo sea tipo tubular (deadbolt) independiente; si es caja embutida (mortise) o edificio con restricción, opta por sistema retrofit interior."
+      "text": "Comprueba que entre el borde inferior del nuevo cerrojo digital y la parte superior de tu manija actual exista una separación mínima de **35 a 45 mm** (aproximadamente **140 a 150 mm** entre centros de perforación). Modelos altos con teclado alargado pueden rozar el chapetón de la manija inferior si los agujeros están muy juntos.",
+      "title": "Verifica la distancia entre centros antes de comprar"
     },
     {
       "type": "h2",
-      "text": "Tabla comparativa en Amazon EE. UU.: Mejores cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a lluvia exterior y sol directo"
-    },
-    {
-      "type": "p",
-      "text": "Compara nuestra selección principal frente a los modelos líderes de **TEEHO** y **eufy Security** evaluando precio, medidas, códigos temporales y requisito de puente Wi-Fi:"
-    },
-    {
-      "type": "table",
-      "caption": "Comparativa técnica de compatibilidad y control remoto para Mejores cerraduras digitales para puertas con cerrojo arriba y manija abajo resistentes a lluvia exterior y sol directo",
-      "headers": [
-        "Modelo en Amazon EE. UU.",
-        "Precio y Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Control a Distancia / Accesorios"
-      ],
-      "rows": [
-        [
-          "**Selección de esta Guía: TEEHO TE002 / eufy C220 / TE002H**",
-          "US$45–$149 · Mínimo 140 mm entre ambos centros",
-          "Huella digital, Código PIN, Celular Wi-Fi o Llave según versión · Códigos de 1 uso o programados por horario para visitas y servicio",
-          "Wi-Fi integrado en eufy/Schlage o local en TEEHO TE001/TE002"
-        ],
-        [
-          "**TEEHO TE002 ([Ver reseña](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/))**",
-          "US$45–$59 · Backset 60/70 mm · Grosor 35–50 mm",
-          "Huella 0.3s + Código PIN + Llave · 1 uso offline",
-          "100 % local (no tiene app ni puente Wi-Fi)"
-        ],
-        [
-          "**eufy Smart Lock C220 ([Ver reseña](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/))**",
-          "US$119–$149 · Backset 60/70 mm · Grosor 35–55 mm",
-          "Huella + PIN + App + Llave · Códigos por fechas",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
-        ],
-        [
-          "**eufy C210 ([Ver reseña](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)) / SwitchBot Lock Pro**",
-          "US$89–$109 (C210) o Retrofit universal sin taladrar",
-          "Teclado PIN Wi-Fi (C210) o sobre cilindro actual",
-          "Wi-Fi integrado (C210) o Hub Mini (SwitchBot)"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Códigos temporales para huéspedes y accesorios para funcionar a distancia"
-    },
-    {
-      "type": "callout",
-      "variant": "fabricante",
-      "title": "Alcance real de huéspedes y conectividad remota",
-      "text": "• Gestión de códigos temporales: Códigos de 1 uso o programados por horario para visitas y servicio.\n• Requisito de control desde el celular a distancia: Wi-Fi integrado en eufy/Schlage o local en TEEHO TE001/TE002.\n• Tip extra: si usas el equipo en puerta exterior o red Wi-Fi activa, instala pilas AA de litio de 1.5V (Energizer Ultimate Lithium) en lugar de recargables 1.2V para evitar falsos avisos de batería agotada."
-    },
-    {
-      "type": "h2",
-      "text": "3 pasos para comprobar compatibilidad y pedir en Amazon EE. UU."
+      "text": "Pasos para instalar un cerrojo exterior sin comprometer la estanqueidad"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con regla o nuestro Verificador Interactivo",
-          "text": "Comprueba en persona el criterio físico (Mínimo 140 mm entre ambos centros) o usa nuestro [Verificador de Medidas](/verificador-de-medidas/) para confirmar en segundos si entra directo o pide adaptador."
+          "name": "Mide distancia entre agujeros y espesor",
+          "text": "Confirma espesor de hoja entre 35 y 50 mm, backset de 60 o 70 mm y separación libre respecto a la manija inferior."
         },
         {
-          "name": "Confirma si necesitas crear códigos estando fuera de casa",
-          "text": "Si gestionas un Airbnb desde otra ciudad, asegúrate de elegir modelos con Wi-Fi directo (eufy C210/C220) o añade el Puente Gateway G2 si eliges un equipo Bluetooth."
+          "name": "Limpia y nivela la zona del cerrojo superior",
+          "text": "Retira el cerrojo antiguo y elimina restos de pintura suelta para que la junta de goma del nuevo teclado asiente sin huecos."
         },
         {
-          "name": "Revisa acabado, stock y envío en Amazon Estados Unidos",
-          "text": "Haz clic en nuestras tarjetas para verificar disponibilidad en Matte Black o Satin Nickel en Amazon.com (o conmuta a Amazon.es si estás en España)."
+          "name": "Protege el cable plano de datos",
+          "text": "Pasa el cable por debajo del pestillo sin pellizcarlo con los tornillos pasantes y verifica que la goma trasera selle el orificio de 54 mm."
+        },
+        {
+          "name": "Sella el hembrón del marco y prueba el bulón",
+          "text": "Asegúrate de que el pestillo motorizado entre suave en el marco sin rozar metal o madera hinchada por la humedad."
         }
       ]
     },
     {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Aviso sobre redes Wi-Fi 5 GHz y respaldo físico",
-      "text": "Todas las cerraduras inteligentes con Wi-Fi o puentes Gateway operan exclusivamente en redes Wi-Fi de 2.4 GHz (no conectan a bandas exclusivas 5 GHz) y guardan una llave mecánica o puerto USB-C exterior para abrir si las pilas llegan al 0 %."
+      "type": "h2",
+      "text": "Cuándo conviene cambiar solo el cerrojo frente a renovar el juego completo"
+    },
+    {
+      "type": "p",
+      "text": "Si tu manija inferior funciona con suavidad y combina en negro mate o níquel satinado, reemplazar únicamente el cerrojo superior por un **TEEHO TE002** o **eufy C220** ahorra trabajo y conserva la estética original. En cambio, si el pestillo inferior ya tiene holgura o presenta óxido por la lluvia, el kit **TEEHO TE002H** renueva ambas piezas con un mismo acabado. Para comparar variantes de uso familiar o entradas en edificios, consulta nuestras guías de [cerraduras con manija inferior pensadas para adultos mayores y familias](/cerraduras-para-casas-y-departamentos/cerraduras-puerta-con-manija-inferior-existente-para-adultos-mayores-y-familias/) y [cerraduras para puertas de aluminio estrecho con cierre automático silencioso](/cerraduras-para-casas-y-departamentos/cerraduras-puerta-aluminio-con-perfil-estrecho-silenciosas-y-cierre-automatico/)."
     },
     {
       "type": "cta",
-      "text": "¿Tienes dudas sobre si este modelo entra en el espesor de tu puerta o qué puente Wi-Fi necesita? Pregunta al instante a nuestro Asesor IA."
+      "text": "Consulta disponibilidad y precios vigentes en las tarjetas de Amazon integradas en esta página, o pregúntale a nuestro Asesor IA si la distancia entre tus dos cerraduras permite instalar el cerrojo sin rozar la manija inferior."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué medidas necesita mi puerta para instalar TEEHO TE002 / eufy C220 / TE002H?",
-      "a": "La compatibilidad oficial exige: Mínimo 140 mm entre ambos centros. Compruébalo con una cinta métrica antes de realizar el pedido."
+      "q": "¿Puedo dejar mi manija inferior actual y cambiar solo el cerrojo de arriba?",
+      "a": "Sí. Modelos como TEEHO TE002, eufy C220 y eufy C210 están diseñados como cerrojos superiores independientes que trabajan en conjunto con cualquier manija o pomo inferior existente, siempre que la distancia entre centros sea de al menos 140 mm."
     },
     {
-      "q": "¿Permite crear códigos temporales para huéspedes de Airbnb o visitas?",
-      "a": "Códigos de 1 uso o programados por horario para visitas y servicio"
+      "q": "¿Qué precaución debo tomar si la puerta recibe sol de tarde y lluvia diagonal?",
+      "a": "En fachadas que reciben lluvia directa sin alero, conviene usar teclados con botones físicos resistentes a UV como TEEHO TE002 o asegurarse de que el empaque trasero quede bien comprimido contra la puerta. Además, se recomienda usar 4 pilas AA de litio para resistir calor intenso."
     },
     {
-      "q": "¿Qué accesorios requiere para abrir o programar códigos desde el celular a distancia?",
-      "a": "Wi-Fi integrado en eufy/Schlage o local en TEEHO TE001/TE002"
-    },
-    {
-      "q": "¿Qué formas de acceso incluye además del teléfono o código?",
-      "a": "Cuenta con: Huella digital, Código PIN, Celular Wi-Fi o Llave según versión, permitiendo entrar aunque no tengas batería en el celular."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Smart Door Locks & Home Security Catalog",
-      "url": "https://www.amazon.com/Best-Sellers-Tools-Home-Improvement-Door-Deadbolts/zgbs/hi/511330"
-    },
-    {
-      "label": "ANSI/BHMA A156 Builders Hardware Compatibility Standards",
-      "url": "https://buildershardware.com/"
+      "q": "¿Cuál es la diferencia práctica entre TEEHO TE002 y TEEHO TE002H?",
+      "a": "TEEHO TE002 sustituye únicamente el cerrojo superior y conserva tu manija actual; TEEHO TE002H incluye ese mismo cerrojo biométrico junto con el manillón inferior a juego para renovar por completo una entrada desgastada."
     }
   ],
   "related": [
-    "/cerraduras-para-casas-y-departamentos/",
-    "/cerraduras-para-casas-y-departamentos/cerraduras-puerta-aluminio-con-perfil-estrecho-con-camara-y-timbre-integrado/",
-    "/cerraduras-para-casas-y-departamentos/cerraduras-puerta-con-manija-inferior-existente-con-camara-y-timbre-integrado/",
-    "/cerraduras-para-casas-y-departamentos/cerraduras-puerta-principal-de-casa-madera-resistentes-al-sol-y-lluvia/"
+    "/cerraduras-para-casas-y-departamentos/cerraduras-puerta-aluminio-con-perfil-estrecho-silenciosas-y-cierre-automatico/",
+    "/cerraduras-para-casas-y-departamentos/cerraduras-departamento-propio-edificio-para-adultos-mayores-y-familias/",
+    "/cerraduras-para-casas-y-departamentos/cerraduras-puerta-interior-oficina-estudio-para-adultos-mayores-y-familias/",
+    "/cerraduras-para-casas-y-departamentos/cerraduras-puerta-con-manija-inferior-existente-para-adultos-mayores-y-familias/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cerraduras-puerta-con-manija-inferior-existente-resistentes-al-sol-y-lluvia.webp"
 }

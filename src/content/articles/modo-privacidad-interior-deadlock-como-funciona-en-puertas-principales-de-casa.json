@@ -4,141 +4,128 @@
   "path": "/seguridad-fisica-certificaciones-y-clima/modo-privacidad-interior-deadlock-como-funciona-en-puertas-principales-de-casa/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "modo privacidad interior deadlock como funciona en puertas principales de casa",
   "title": "Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas",
-  "seoTitle": "Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas: análisis técnico de seguridad y resistencia: cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas.",
-  "quickAnswer": "Para dominar Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas | puertasinllave.com",
+  "metaDescription": "Cómo funciona el modo privacidad interior (Deadlock) en cerraduras digitales para bloquear códigos y huellas desde dentro en puertas principales.",
+  "excerpt": "Aprende cómo funciona el botón interior de privacidad (Deadlock) para bloquear códigos y huellas desde dentro por la noche sin impedir la salida rápida de emergencia.",
+  "quickAnswer": "El modo privacidad interior (Deadlock) se activa manteniendo pulsado el botón multifunción interior durante 2–3 segundos y bloquea desde el exterior todos los códigos PIN y huellas registradas. Para desactivarlo, basta con girar manualmente la mariposa interior al salir, manteniendo libre la evacuación de emergencia.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1309, Over-the-shoulder perspective holding a smartphone beside the entry keypad: sliding privacy lock switch on interior escutcheon plate in scenario en puertas principales de casa, on a sunlit mudroom entry door leading from a residential garage, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas' (modo privacidad interior deadlock como funciona en puertas principales de casa) for puertasinllave.com, featuring equipment in olive sage green with anodized silver accents, in a clean modern garage or studio corner with slate flooring, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **análisis técnico de seguridad y resistencia: cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Llegas de noche, cierras la puerta principal y quieres asegurarte de que nadie del exterior —ni siquiera un familiar con copia del PIN o un huésped anterior cuyo código olvidaste desactivar— pueda entrar mientras duermes. Para ese escenario existe el **modo privacidad interior (Deadlock / Privacy Mode)**, una función física o electrónica ubicada en el módulo interior de la cerradura que anula temporalmente todos los códigos y huellas desde fuera."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas"
+      "text": "Cómo funciona el bloqueo interior y qué credenciales desactiva"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **análisis técnico de seguridad y resistencia: cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Al activar el modo privacidad (mediante un botón dedicado o manteniendo presionado el botón multifunción interior durante **2 a 3 segundos** según el modelo), la placa lógica entra en estado de aislamiento: cualquier intento de introducir un código PIN válido o apoyar una huella registrada desde el exterior es rechazado con una luz roja o pitido corto. Modelos como **TEEHO TE001**, **TEEHO TE002** y **eufy Security Smart Lock C220** permiten activarlo en un segundo desde dentro sin necesidad de abrir la aplicación del teléfono. Si quieres conocer los atajos exactos por marca, revisa nuestra guía sobre [cómo activar el modo privacidad interior en TEEHO, eufy y Schlage](/seguridad-fisica-certificaciones-y-clima/modo-privacidad-interior-deadlock-como-funciona-evaluando-modelos-teeho-eufy-y-schlage/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Método de apertura",
+        "Estado con Modo Privacidad activo",
+        "Observación práctica importante"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Códigos PIN de usuario y huéspedes",
+          "Bloqueado desde el exterior",
+          "El teclado rechaza incluso claves activas"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Huellas dactilares registradas",
+          "Bloqueado desde el exterior",
+          "Aplica a TEEHO TE002 / TE002H y eufy C220"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Código maestro o administrador (según modelo)",
+          "Permitido en algunos modelos / Bloqueado en otros",
+          "Verifica el manual de tu modelo exacto"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Mariposa interior manual",
+          "Siempre operativo (salida libre)",
+          "Girar la perilla interior desactiva el modo privacidad"
+        ],
+        [
+          "Llave mecánica física exterior",
+          "Siempre operativo (anulación física)",
+          "El cilindro mecánico no depende de la electrónica"
         ]
-      ]
+      ],
+      "caption": "Qué bloquea y qué sigue abriendo cuando el modo privacidad interior está activado"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas"
+      "text": "Salida rápida en emergencias y precauciones si hay vidrio cerca"
+    },
+    {
+      "type": "p",
+      "text": "Por normativa de seguridad contra incendios, el modo privacidad **nunca bloquea la salida desde el interior**: basta con girar manualmente la mariposa (thumbturn) para retraer el pasador y cancelar automáticamente el bloqueo electrónico. Sin embargo, si tu puerta principal tiene una ventana lateral o vitral junto al cerrojo, un intruso que rompa el cristal podría girar esa mariposa con la mano; por eso es fundamental revisar las [precauciones en puertas con vidrio junto a la cerradura](/seguridad-fisica-certificaciones-y-clima/seguridad-en-casas-con-puerta-de-vidrio-junto-a-la-cerradura-en-puertas-al-aire-libre-sin-alero/). Complementa esta capa física con [almacenamiento biométrico local cifrado](/seguridad-fisica-certificaciones-y-clima/donde-se-guardan-tus-huellas-almacenamiento-local-vs-nube-evaluando-modelos-teeho-eufy-y-schlage/) para mantener un control total de quién entra en casa."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca actives el modo privacidad desde dentro si saldrás por otra puerta de la casa y planeas volver usando tu código PIN en la entrada principal, a menos que lleves la llave física o acceso por app administrador.",
+      "title": "Evita auto-bloquearte si sales por el garaje o puerta trasera"
+    },
+    {
+      "type": "h2",
+      "text": "Pasos típicos para activar y desactivar el modo privacidad interior"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Asegura el pasador en posición cerrada",
+          "text": "Cierra la puerta y extiende completamente el cerrojo, ya sea girando la mariposa interior o pulsando el botón de bloqueo."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta análisis técnico de seguridad y resistencia: cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Mantén pulsado el botón interior de privacidad",
+          "text": "En la mayoría de modelos TEEHO y eufy, presiona el botón multifunción interior 2 a 3 segundos hasta oír la confirmación sonora o ver el LED rojo/azul fijo."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Desactiva girando la mariposa o desde la app",
+          "text": "Por la mañana, simplemente gira la mariposa para abrir la puerta o repite la pulsación prolongada del botón interior."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Buscas una cerradura con botón de privacidad interior de un toque para descansar tranquilo por la noche? Consulta al **Asesor IA** de puertasinllave.com o revisa los modelos TEEHO y eufy disponibles en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en puertas principales de casas si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Alguien con la llave física puede entrar si activé el modo privacidad interior?",
+      "a": "En la mayoría de cerraduras, la llave física exterior sigue abriendo la puerta porque actúa mecánicamente sobre el cilindro, saltándose la placa electrónica. Si buscas impedir también el acceso con llaves antiguas, asegúrate de cambiar la combinación del cilindro o no repartir copias físicas."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿El modo privacidad bloquea también el control desde la app del propietario?",
+      "a": "En modelos con Wi-Fi como la eufy Security Smart Lock C220, el modo privacidad suele bloquear códigos de usuario y huellas desde fuera, aunque la cuenta principal del propietario en la app puede consultar el estado y gestionar el desbloqueo remoto si es necesario."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Es peligroso activar el modo privacidad si ocurre una emergencia dentro de casa?",
+      "a": "No. El modo privacidad siempre permite abrir la puerta desde adentro girando la mariposa manual en menos de un segundo, cumpliendo con los estándares de evacuación rápida en caso de emergencia dentro de la vivienda."
     }
   ],
   "related": [
-    "/seguridad-fisica-certificaciones-y-clima/",
-    "/seguridad-fisica-certificaciones-y-clima/donde-se-guardan-tus-huellas-almacenamiento-local-vs-nube-mejorando-la-resistencia-del-marco/",
-    "/seguridad-fisica-certificaciones-y-clima/diferencia-entre-ip54-ip65-y-ip66-contra-lluvia-y-polvo-mejorando-la-resistencia-del-marco/",
-    "/seguridad-fisica-certificaciones-y-clima/como-evitar-que-la-condensacion-falle-en-el-teclado-mejorando-la-resistencia-del-marco/"
+    "/seguridad-fisica-certificaciones-y-clima/seguridad-en-casas-con-puerta-de-vidrio-junto-a-la-cerradura-en-puertas-al-aire-libre-sin-alero/",
+    "/seguridad-fisica-certificaciones-y-clima/donde-se-guardan-tus-huellas-almacenamiento-local-vs-nube-evaluando-modelos-teeho-eufy-y-schlage/",
+    "/seguridad-fisica-certificaciones-y-clima/modo-privacidad-interior-deadlock-como-funciona-evaluando-modelos-teeho-eufy-y-schlage/",
+    "/seguridad-fisica-certificaciones-y-clima/proteccion-contra-rayos-uv-en-teclados-orientados-al-sol-evaluando-modelos-teeho-eufy-y-schlage/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/modo-privacidad-interior-deadlock-como-funciona-en-puertas-principales-de-casa.webp"
 }

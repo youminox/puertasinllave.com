@@ -4,141 +4,126 @@
   "path": "/solucion-de-problemas-y-compra-en-amazon/como-recuperar-el-acceso-si-olvidaste-el-codigo-maestro-despues-de-una-instalacion-reciente/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como recuperar el acceso si olvidaste el codigo maestro despues de una instalacion reciente",
   "title": "Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez",
-  "seoTitle": "Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez: diagnóstico técnico y soluciones prácticas: pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez.",
-  "quickAnswer": "Para dominar Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez | puertasinllave.com",
+  "metaDescription": "Cómo recuperar el acceso administrativo si olvidaste el código maestro en tu cerradura TEEHO o eufy recién instalada: pasos de reset seguro y reprogramación.",
+  "excerpt": "Recupera el control administrativo si olvidaste el código maestro tras instalar tu cerradura: diferencias entre TEEHO y eufy, procedimiento de reset seguro y recalibración posterior.",
+  "quickAnswer": "Si olvidaste el código maestro en una cerradura autónoma como TEEHO TE001 o TE002 recién instalada, abre la puerta, retira la tapa trasera de pilas y mantén presionado el botón Reset durante 5 segundos hasta oír la confirmación. Luego sustituye de inmediato el código maestro de fábrica por uno nuevo en un gestor seguro.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1464, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): interior battery cover removed showing reset switch instructions in scenario despues de una instalacion reciente, at a bright Airbnb vacation rental entrance beside a travel suitcase, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez' (como recuperar el acceso si olvidaste el codigo maestro despues de una instalacion reciente) for puertasinllave.com, featuring equipment in warm sand beige with matte black hardware, on a light terrazzo surface in a contemporary living space, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **diagnóstico técnico y soluciones prácticas: pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Anotaste el nuevo **código maestro** en una nota rápida mientras probabas tu **TEEHO TE001** o **TE002** recién instalada, cerraste la puerta y, días después, al intentar agregar una huella o un código temporal para un familiar, la cerradura rechaza la clave administrativa con tres pitidos rojos. Perder el PIN maestro no te deja fuera si conservas tus códigos de usuario o la llave física, pero bloquea cualquier cambio futuro hasta recuperar el control."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez"
+      "text": "Diferencia entre código maestro, código de usuario y control por app"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **diagnóstico técnico y soluciones prácticas: pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "En cerraduras autónomas como la **TEEHO TE001**, **TE002** y **TE002H**, el **código maestro** (Master Code) es la única llave lógica para crear usuarios, activar el Auto-Lock o silenciar el teclado. De fábrica suele venir un código temporal (como **12345678** según la revisión del manual) que el sistema obliga a cambiar al iniciar. En cambio, en cerraduras conectadas como la **eufy Security Smart Lock C220** o **C210**, la administración vive en la cuenta principal de la app eufy Security: si olvidas un código de acceso, puedes regenerarlo o borrarlo desde el celular sin necesidad de recordar un PIN maestro en el teclado."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Tipo de cerradura",
+        "Dónde reside el control administrativo",
+        "Método de recuperación si olvidas el código"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "TEEHO TE001 / TE002 / TE002H",
+          "Memoria local (Master Code de 6 a 10 dígitos)",
+          "Restablecimiento físico mediante botón Reset en placa interior"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "TEEHO Smart Door Lock",
+          "App Bluetooth en teléfono administrador",
+          "Restablecer código desde Ajustes de la app o reset físico en puerta"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "eufy C210 / C220",
+          "Cuenta eufy Security en la nube y app",
+          "Gestión directa desde el celular sin perder configuración Wi-Fi"
         ]
-      ]
+      ],
+      "caption": "Opciones de recuperación administrativa según la arquitectura de la cerradura"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez"
+      "text": "Cómo recuperar el control administrativo paso a paso sin dañar la puerta"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Abre la puerta y asegura el acceso físico",
+          "text": "Antes de tocar ningún botón, abre la puerta físicamente y ten a mano una de las **2 llaves mecánicas** originales por precaución."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta diagnóstico técnico y soluciones prácticas: pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Retira la tapa trasera de baterías",
+          "text": "Desliza la cubierta del cuerpo interior para dejar a la vista el compartimento de las **4 pilas AA** y el pequeño orificio o botón **Reset**."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Ejecuta el reinicio con herramienta fina",
+          "text": "Con las pilas puestas, presiona el botón **Reset** durante **5 segundos** (en algunos modelos TEEHO debes retirar una pila, mantener el botón y reinsertarla) hasta oír dos pitidos largos."
+        },
+        {
+          "name": "Cambia el código maestro por defecto al instante",
+          "text": "Una vez restablecida la memoria, ingresa el código maestro de fábrica indicado en tu manual y sustitúyelo por una clave personal de **6 a 8 dígitos** fácil de recordar en tu gestor de contraseñas."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "El reinicio físico borra todos los códigos de invitados y huellas",
+      "title": "Ten listos los perfiles que volverás a grabar"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "p",
+      "text": "En cerraduras sin conexión a la nube, recuperar el acceso administrativo mediante el botón **Reset** devuelve la placa a cero: elimina todas las huellas y códigos secundarios guardados hasta ese momento, por lo que deberás volver a dar de alta a tu familia inmediatamente después."
+    },
+    {
+      "type": "h2",
+      "text": "Verificaciones mecánicas tras restablecer el código maestro"
+    },
+    {
+      "type": "p",
+      "text": "Al terminar el reinicio, comprueba que el sentido de giro del pasador coincida con tu marco; si notas que el cerrojo actúa invertido, revisa cómo ajustar [cuando el cerrojo cierra al revés](/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-cuando-cambia-la-humedad-de-la-madera/). Si tras reprogramar aparece un atascamiento al trancar, aplica la guía sobre [error Lock Jammed sin desarmar el pestillo](/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-paso-a-paso-sin-desarmar-el-pestillo/), o consulta todas las soluciones en el [hub de solución de problemas y compra en Amazon](/solucion-de-problemas-y-compra-en-amazon/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Prefieres una cerradura donde nunca dependas de memorizar un código maestro? Consulta al Asesor IA de puertasinllave.com o compara modelos con gestión desde el celular en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Pasos exactos para recuperar control administrativo tras olvidar el código maestro justo después de instalarla por primera vez si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Se puede recuperar el código maestro olvidado sin quitar la tapa de pilas?",
+      "a": "No. Ningún fabricante permite recuperar el código maestro desde afuera por seguridad. Debes estar en el interior con la puerta abierta para acceder al botón físico de reinicio bajo la tapa de baterías."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Al hacer reset para recuperar el código maestro dejo de poder abrir con llave física?",
+      "a": "No afecta a las llaves mecánicas; el cilindro físico sigue abriendo en todo momento. Sin embargo, sí borra los códigos PIN de usuario y las huellas biométricas registradas en la memoria electrónica."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Las cerraduras con app permiten cambiar códigos sin recordar el código maestro?",
+      "a": "Sí. Si estás dentro de los 5 metros de alcance Bluetooth en la TEEHO Smart Lock o conectado por Wi-Fi en una eufy C210/C220, el administrador principal puede crear o modificar códigos directamente desde la app."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-compra-en-amazon/",
-    "/solucion-de-problemas-y-compra-en-amazon/como-verificar-si-un-modelo-en-amazon-es-reacondicionado-o-nuevo-en-cerraduras-teeho-te001-y-te002/",
-    "/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-en-cerraduras-eufy-c210-c220-y-e330/",
-    "/solucion-de-problemas-y-compra-en-amazon/significado-de-pitidos-largos-y-luz-roja-al-programar-en-cerraduras-eufy-c210-c220-y-e330/"
+    "/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-cuando-cambia-la-humedad-de-la-madera/",
+    "/solucion-de-problemas-y-compra-en-amazon/como-comprar-cerraduras-digitales-en-amazon-estados-unidos-sin-errores-cuando-cambia-la-humedad-de-la-madera/",
+    "/solucion-de-problemas-y-compra-en-amazon/como-recuperar-el-acceso-si-olvidaste-el-codigo-maestro-cuando-cambia-la-humedad-de-la-madera/",
+    "/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-paso-a-paso-sin-desarmar-el-pestillo/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-recuperar-el-acceso-si-olvidaste-el-codigo-maestro-despues-de-una-instalacion-reciente.webp"
 }

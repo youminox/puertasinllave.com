@@ -4,141 +4,113 @@
   "path": "/seguridad-fisica-certificaciones-y-clima/diferencia-entre-ip54-ip65-y-ip66-contra-lluvia-y-polvo-en-departamentos-y-condominios/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "diferencia entre ip54 ip65 y ip66 contra lluvia y polvo en departamentos y condominios",
   "title": "Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios",
-  "seoTitle": "Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios: análisis técnico de seguridad y resistencia: qué protege realmente una certificación ip54 frente a ip65 en puertas exteriores en departamentos de edificios.",
-  "quickAnswer": "Para dominar Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios | puertasinllave.com",
+  "metaDescription": "Diferencia entre IP54, IP65 e IP66 en cerraduras digitales para departamentos: qué protege cada grado contra lluvia y polvo y cómo evitar filtraciones.",
+  "excerpt": "Aprende qué protegen realmente las certificaciones IP54, IP65 e IP66 frente a polvo y lluvia, y qué nivel elegir según si tu departamento da a un pasillo cerrado o exterior.",
+  "quickAnswer": "La diferencia clave radica en la estanqueidad: **IP54** (como **TEEHO TE002**) protege contra polvo común y salpicaduras, ideal para pasillos interiores; **IP65** (como **eufy C220** y **C210**) es **hermético al polvo y resiste chorros de lluvia con viento**, recomendado para corredores abiertos; **IP66** soporta chorros de agua muy potentes en intemperie severa.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1319, Split comparative studio tabletop shot with crisp metallic hardware textures: water droplets beading on IP65 rated matte black exterior keypad in scenario en departamentos y condominios, on a minimalist foyer oak bench next to installation tools and tape measure, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios' (diferencia entre ip54 ip65 y ip66 contra lluvia y polvo en departamentos y condominios) for puertasinllave.com, featuring equipment in terracotta copper accent with matte slate body, on a matte dark-gray technical mat with measuring tools nearby, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **análisis técnico de seguridad y resistencia: qué protege realmente una certificación ip54 frente a ip65 en puertas exteriores en departamentos de edificios** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "No todas las puertas de departamento enfrentan el mismo clima: una entrada dentro de un lobby cerrado apenas recibe polvo ambiental, mientras que un pasillo exterior abierto en un condominio soporta lluvia inclinada por viento y lavados a manguera. Ahí es donde distinguir entre **IP54, IP65 e IP66** evita cortocircuitos prematuros."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios"
+      "text": "Cómo leer el código IP: primer dígito para polvo y segundo para agua"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **análisis técnico de seguridad y resistencia: qué protege realmente una certificación ip54 frente a ip65 en puertas exteriores en departamentos de edificios** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
+      "text": "La norma internacional **IEC 60529** define el grado *Ingress Protection* (IP) mediante dos cifras. El primer número evalúa la protección frente a partículas sólidas: un **5** indica protección contra polvo (puede entrar una cantidad mínima sin afectar el funcionamiento), mientras un **6** garantiza **estanqueidad total al polvo**. El segundo dígito mide la resistencia al agua: **4** soporta salpicaduras desde cualquier ángulo, **5** resiste **chorros de agua a baja presión** (boquilla de `6,3 mm` a `12,5 L/min`), y **6** soporta **chorros potentes de agua** (boquilla de `12,5 mm` a `100 L/min`). Conocer esta escala resulta clave al comparar cerraduras de pasillo frente a unidades expuestas, junto con su [alarma de manipulación integrada](/seguridad-fisica-certificaciones-y-clima/que-es-la-alarma-de-manipulacion-integrada-tamper-alert-evaluando-modelos-teeho-eufy-y-schlage/)."
     },
     {
       "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Qué certificación necesitas según la ubicación de tu departamento"
+    },
+    {
+      "type": "p",
+      "text": "Si tu departamento abre hacia un corredor interior techado, una certificación **IP54** —como la presente en **TEEHO TE002** y **TEEHO TE001**— protege sobradamente contra humedad ambiental, limpieza con paño húmedo y salpicaduras accidentales. En cambio, si tu puerta da directamente a un patio, terraza, escalera abierta o pasillo costero donde la lluvia golpea lateralmente el teclado, conviene escalar a **IP65**, estándar de modelos sellados como **eufy Security Smart Lock C220** y **eufy Security Smart Lock C210**. Ninguna cerradura residencial está pensada para inmersión, y conviene validar también la resistencia mecánica revisando los [grados ANSI/BHMA 1, 2 y 3](/seguridad-fisica-certificaciones-y-clima/que-significa-certificacion-ansi-bhma-grado-1-2-y-3-en-propiedades-de-alquiler-temporal/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Grado IP",
+        "Protección contra sólidos/polvo",
+        "Protección contra agua",
+        "Escenario ideal en edificio o condominio"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "IP54 (ej. TEEHO TE002 / TE001)",
+          "5: Protegido contra polvo ambiental",
+          "4: Salpicaduras desde cualquier dirección",
+          "Pasillo interior cerrado o entrada bajo alero profundo"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "IP65 (ej. eufy C220 / C210)",
+          "6: Hermético al polvo fino y arena",
+          "5: Chorros directos de lluvia con viento",
+          "Corredor exterior abierto, lluvia lateral o zona costera"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "IP66 (Uso industrial / intemperie severa)",
+          "6: Hermético al polvo fino",
+          "6: Chorros potentes de agua a presión",
+          "Accesos sin techo expuestos a temporales intensos"
         ]
-      ]
+      ],
+      "caption": "Equivalencia práctica entre grados IP54, IP65 e IP66 para puertas de departamentos y condominios"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta análisis técnico de seguridad y resistencia: qué protege realmente una certificación ip54 frente a ip65 en puertas exteriores en departamentos de edificios: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Errores de instalación que anulan el sellado IP54 o IP65 de fábrica"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Omitir o pellizcar la junta de goma trasera:** el sello perimetral de neopreno o silicona del módulo exterior es lo que frena el agua; si queda doblado al apretar los tornillos, el agua se filtrará hacia el cable plano.",
+        "**Instalar sobre puertas con relieves profundos sin sellar:** si la moldura de la puerta deja huecos bajo la carcasa, la lluvia escurrirá por detrás del teclado hacia la perforación de **54 mm**.",
+        "**Lavar la puerta con hidrolavadora directa:** ni siquiera una cerradura **IP65** está diseñada para recibir un chorro de alta presión a centímetros de distancia."
       ]
     },
     {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "La certificación IP aplica únicamente al **ensamblaje exterior** de la cerradura. El módulo interior, donde van las baterías y la placa lógica, no está sellado contra lluvia porque se ubica dentro del departamento. Encuentra más detalles climáticos en el [hub de seguridad física y certificaciones](/seguridad-fisica-certificaciones-y-clima/).",
+      "title": "El módulo interior no lleva sello IP contra lluvia"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta qué modelos **TEEHO** (IP54) y **eufy** (IP65) se ajustan mejor a la exposición de tu departamento revisando las tarjetas de Amazon de esta página, o solicita una recomendación al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Qué protege realmente una certificación IP54 frente a IP65 en puertas exteriores en departamentos de edificios si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Es suficiente una cerradura IP54 para la puerta de mi departamento?",
+      "a": "Sí, siempre que la puerta esté en un pasillo interior techado o bajo un alero que evite lluvia directa impulsada por el viento. En entradas completamente a la intemperie, es preferible subir a IP65."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué ventaja concreta aporta IP65 frente a IP54?",
+      "a": "Significa que su carcasa bloquea por completo la entrada de polvo fino (6) y resiste chorros de agua equivalentes a lluvia intensa con viento (5), ofreciendo mayor durabilidad exterior que un sello IP54."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Existen cerraduras inteligentes con certificación IP66 para edificios?",
+      "a": "Por sí sola, la mayoría de las cerraduras digitales tienen resistencia IP en el módulo exterior; si necesitas mayor protección por salinidad o temporales severos, conviene combinar un modelo IP65 con un alero superior sobre el marco."
     }
   ],
   "related": [
-    "/seguridad-fisica-certificaciones-y-clima/",
-    "/seguridad-fisica-certificaciones-y-clima/que-significa-certificacion-ansi-bhma-grado-1-2-y-3-cumpliendo-polizas-de-seguro-de-hogar/",
-    "/seguridad-fisica-certificaciones-y-clima/proteccion-anti-fuerza-bruta-bloqueo-tras-5-intentos-cumpliendo-polizas-de-seguro-de-hogar/",
-    "/seguridad-fisica-certificaciones-y-clima/donde-se-guardan-tus-huellas-almacenamiento-local-vs-nube-cumpliendo-polizas-de-seguro-de-hogar/"
+    "/seguridad-fisica-certificaciones-y-clima/que-es-la-alarma-de-manipulacion-integrada-tamper-alert-evaluando-modelos-teeho-eufy-y-schlage/",
+    "/seguridad-fisica-certificaciones-y-clima/que-significa-certificacion-ansi-bhma-grado-1-2-y-3-en-propiedades-de-alquiler-temporal/",
+    "/seguridad-fisica-certificaciones-y-clima/diferencia-entre-ip54-ip65-y-ip66-contra-lluvia-y-polvo-en-propiedades-de-alquiler-temporal/",
+    "/seguridad-fisica-certificaciones-y-clima/seguridad-de-la-placa-electronica-si-arrancan-el-teclado-en-propiedades-de-alquiler-temporal/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/diferencia-entre-ip54-ip65-y-ip66-contra-lluvia-y-polvo-en-departamentos-y-condominios.webp"
 }

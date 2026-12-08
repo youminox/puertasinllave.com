@@ -4,141 +4,122 @@
   "path": "/codigos-temporales-y-gestion-de-huespedes/cuantos-codigos-de-usuario-almacena-cada-cerradura-sin-necesidad-de-descargar-aplicaciones/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuantos codigos de usuario almacena cada cerradura sin necesidad de descargar aplicaciones",
   "title": "Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones",
-  "seoTitle": "Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones: manual operativo de códigos temporales: cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones.",
-  "quickAnswer": "Para dominar Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones | puertasinllave.com",
+  "metaDescription": "Cuántos códigos de usuario almacena cada cerradura TEEHO y eufy en su memoria interna y cómo gestionarlos sin apps para el huésped.",
+  "excerpt": "Descubre cuántos códigos permanentes y temporales almacena la memoria interna de cerraduras TEEHO y eufy, y cómo organizar tus ranuras según el nivel de rotación.",
+  "quickAnswer": "Las cerraduras autónomas como TEEHO TE001 y TE002 almacenan hasta **20 códigos PIN** en su memoria interna, suficientes para hogares y baja rotación. En contraste, modelos con conectividad como eufy C210, eufy C220 y TEEHO Smart Lock gestionan **100 códigos o más**, ideales para alquileres temporales sin que el huésped use apps.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0744, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): smart lock memory diagram showing guest and family PIN slots in scenario sin necesidad de descargar aplicaciones, at a bright Airbnb vacation rental entrance beside a travel suitcase, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones' (cuantos codigos de usuario almacena cada cerradura sin necesidad de descargar aplicaciones) for puertasinllave.com, featuring equipment in warm sand beige with matte black hardware, on a solid oak workbench in a tidy modern home space, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual operativo de códigos temporales: cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Si administras un edificio con varios departamentos o una casa compartida donde entran familiares, personal de mantenimiento, limpieza y decenas de huéspedes al año, quedarte sin ranuras libres en la memoria de la cerradura puede obligarte a borrar accesos activos en el peor momento. Conocer cuántas claves soporta cada modelo te permite planificar sin que ningún visitante tenga que descargar aplicaciones. Consulta nuestra [guía principal de códigos temporales y gestión de huéspedes](/codigos-temporales-y-gestion-de-huespedes/) para elegir el sistema adecuado."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones"
+      "text": "Capacidad de memoria interna por categoría de cerradura digital"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual operativo de códigos temporales: cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Las cerraduras autónomas sin conectividad almacenan los códigos directamente en su chip EEPROM interno, con un límite fijo que suele ubicarse entre **20 y 50 códigos de usuario** (como ocurre en la **TEEHO TE002** y la **TEEHO TE001**, que además admiten hasta **20 huellas biométricas** en los modelos con sensor). Por el contrario, las cerraduras inteligentes gestionadas mediante plataformas en la nube y Bluetooth/Wi-Fi, como la **eufy Security Smart Lock C220**, la **eufy Security Smart Lock C210** o la **TEEHO Smart Door Lock**, amplían esa capacidad a **100 códigos locales o más** y permiten crear códigos algorítmicos prácticamente ilimitados sin saturar la memoria física. Si administras personal fijo, reserva siempre ranuras específicas para [códigos cíclicos semanales de limpieza](/codigos-temporales-y-gestion-de-huespedes/codigos-ciclicos-semanales-para-personal-de-limpieza-protegiendo-la-privacidad-y-seguridad/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Modelo / Familia",
+        "Códigos PIN en memoria",
+        "Huellas biométricas",
+        "Uso recomendado"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "TEEHO TE002 / TE002H",
+          "Hasta **20** códigos de usuario + 1 maestro",
+          "Hasta **20** huellas (0.3 s)",
+          "Casas, departamentos y baja rotación"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "TEEHO TE001",
+          "Hasta **20** códigos de usuario + códigos temporales de 1 uso",
+          "No aplica (solo teclado)",
+          "Puertas secundarias y hogar familiar"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "eufy Security Smart Lock C220",
+          "Hasta **100** códigos entre permanentes y temporales",
+          "Hasta **50** huellas biométricas",
+          "Alquiler temporal profesional en Airbnb"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "eufy Security Smart Lock C210",
+          "Hasta **100** códigos programables por Wi-Fi",
+          "No aplica (teclado táctil)",
+          "Anfitriones remotos orientados a PIN"
+        ],
+        [
+          "TEEHO Smart Lock (Bluetooth + G2)",
+          "Más de **150** códigos en tabla local + algorítmicos",
+          "Según versión con sensor",
+          "Edificios y gestión de múltiples usuarios"
         ]
-      ]
+      ],
+      "caption": "Capacidad estimada de códigos y credenciales según arquitectura del cerrojo"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual operativo de códigos temporales: cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Cómo distribuir las ranuras de memoria para no quedarte sin espacio"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Asigna bloques por tipo de usuario**: En un cerrojo de **20 espacios**, destina los primeros **5** a la familia o propietarios, **3** a limpieza y mantenimiento, y deja **12** rotativos para visitas.",
+        "**Prioriza códigos de un solo uso para entregas puntuales**: Plomeros o técnicos no deben ocupar una ranura permanente; dales un acceso que se autodestruya tras **1 apertura**.",
+        "**Audita la memoria cada mes**: Revisa el [historial de entradas y usuarios activos](/codigos-temporales-y-gestion-de-huespedes/auditoria-de-entradas-quien-entro-y-a-que-hora-protegiendo-la-privacidad-y-seguridad/) para detectar claves olvidadas de reservas canceladas.",
+        "**Evita duplicar códigos iguales**: La mayoría de firmwares rechazan guardar un PIN que ya esté asignado a otro usuario o que coincida con el Código Maestro."
       ]
     },
     {
+      "type": "h2",
+      "text": "Cuándo la memoria limitada obliga a cambiar de modelo"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Para una familia de **4 personas**, **20 códigos** sobran durante años. En cambio, en un alquiler de estancias cortas con **15 o 20 reservas mensuales**, un cerrojo autónomo te obligará a estar presente físicamente para borrar y regrabar claves cada semana. Si tu operación crece o necesitas ampliar horarios sobre la marcha, por ejemplo cuando [se retrasa el vuelo de un huésped](/codigos-temporales-y-gestion-de-huespedes/que-hacer-si-un-huesped-llega-antes-o-se-retrasa-el-vuelo-protegiendo-la-privacidad-y-seguridad/), dar el salto a una cerradura Wi-Fi de **100 códigos** como la **eufy C220** o **C210** elimina cualquier cuello de botella.",
+      "title": "Los códigos algorítmicos no consumen ranuras de memoria fija"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Necesitas confirmar qué capacidad de usuarios soporta la cerradura ideal para tu casa o Airbnb? Consulta al Asesor IA de puertasinllave.com o revisa las especificaciones y stock actual en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cuántos códigos permanentes y temporales guarda la memoria interna sin que el huésped descargue aplicaciones si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Qué sucede si intento agregar un código nuevo cuando la memoria está llena?",
+      "a": "El sistema emite un pitido de error o parpadea en rojo y no te permitirá grabar un nuevo PIN hasta que elimines al menos un código anterior para liberar una ranura."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Las huellas dactilares ocupan el mismo espacio de memoria que los códigos PIN?",
+      "a": "No. Las huellas biométricas se almacenan en una partición cifrada independiente dentro del chip de seguridad; por ejemplo, puedes tener 20 huellas y 20 códigos activos al mismo tiempo en una TEEHO TE002."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Se borran los códigos guardados si se agotan las pilas de la cerradura?",
+      "a": "No. Si retiras las 4 u 8 pilas para reemplazarlas, la memoria no volátil de la cerradura conserva todos los códigos y huellas guardados sin necesidad de reprogramarlos."
     }
   ],
   "related": [
-    "/codigos-temporales-y-gestion-de-huespedes/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-generar-codigos-algoritmicos-offline-sin-wifi-desde-otro-pais-o-ciudad-via-app/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-borrar-o-caducar-codigos-de-huespedes-anteriores-desde-otro-pais-o-ciudad-via-app/",
-    "/codigos-temporales-y-gestion-de-huespedes/cuantos-codigos-de-usuario-almacena-cada-cerradura-desde-otro-pais-o-ciudad-via-app/"
+    "/codigos-temporales-y-gestion-de-huespedes/codigos-ciclicos-semanales-para-personal-de-limpieza-protegiendo-la-privacidad-y-seguridad/",
+    "/codigos-temporales-y-gestion-de-huespedes/que-hacer-si-un-huesped-llega-antes-o-se-retrasa-el-vuelo-protegiendo-la-privacidad-y-seguridad/",
+    "/codigos-temporales-y-gestion-de-huespedes/auditoria-de-entradas-quien-entro-y-a-que-hora-protegiendo-la-privacidad-y-seguridad/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-funciona-el-codigo-virtual-anti-espia-en-departamentos-de-alquiler-por-temporada/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuantos-codigos-de-usuario-almacena-cada-cerradura-sin-necesidad-de-descargar-aplicaciones.webp"
 }

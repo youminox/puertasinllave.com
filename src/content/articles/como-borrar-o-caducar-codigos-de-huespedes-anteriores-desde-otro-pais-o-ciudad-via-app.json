@@ -4,141 +4,126 @@
   "path": "/codigos-temporales-y-gestion-de-huespedes/como-borrar-o-caducar-codigos-de-huespedes-anteriores-desde-otro-pais-o-ciudad-via-app/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como borrar o caducar codigos de huespedes anteriores desde otro pais o ciudad via app",
   "title": "Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto",
-  "seoTitle": "Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto: manual operativo de códigos temporales: cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto.",
-  "quickAnswer": "Para dominar Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto | puertasinllave.com",
+  "metaDescription": "Cómo eliminar y auditar códigos vencidos de huéspedes anteriores desde otro país vía app en cerraduras eufy C220, C210 y TEEHO con Gateway G2.",
+  "excerpt": "Aprende a eliminar, caducar y auditar códigos de huéspedes anteriores desde otra ciudad, diferenciando vencimiento automático y borrado manual en eufy y TEEHO.",
+  "quickAnswer": "Para evitar riesgos tras el check-out, utiliza códigos programados que caducan automáticamente o revócalos en segundos desde la app en modelos con Wi-Fi como eufy C220, C210 o TEEHO con Gateway G2. Conviene auditar mensualmente la lista para liberar ranuras y borrar huellas antiguas.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0756, Side-edge door profile photograph showing deadbolt latch and thickness: deleting expired guest code on smartphone app in scenario desde otro pais o ciudad via app, at a bright Airbnb vacation rental entrance beside a travel suitcase, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto' (como borrar o caducar codigos de huespedes anteriores desde otro pais o ciudad via app) for puertasinllave.com, featuring equipment in arctic white with warm stone-gray details, on a light terrazzo surface in a contemporary living space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual operativo de códigos temporales: cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Dejar activos los códigos de huéspedes anteriores es uno de los descuidos más frecuentes en propiedades de alquiler temporal. Aunque el viajero haya entregado el departamento en orden, conservar un PIN fijo en la memoria de la puerta obliga a confiar en la buena fe de desconocidos y termina saturando las ranuras disponibles. Borrar y auditar esos accesos desde otra ciudad toma menos de un minuto si el sistema está bien configurado."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto"
+      "text": "Caducidad automática frente a borrado manual desde la app"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual operativo de códigos temporales: cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
+      "text": "La forma más limpia de no acumular claves vencidas es evitar los códigos permanentes para reservas temporales. En cerraduras conectadas como **eufy Security Smart Lock C220**, **eufy Security Smart Lock C210** o **TEEHO Smart Door Lock (Bluetooth App) + Gateway Wi-Fi G2**, los códigos programados por fecha y hora dejan de abrir la puerta automáticamente al llegar el minuto de check-out. Sin embargo, dependiendo del firmware, un código expirado puede permanecer listado en la app como \"vencido\" hasta que lo elimines o sobrescribas, por lo que conviene hacer una limpieza mensual para mantener ordenada la lista y saber siempre [cuántos códigos almacena la memoria interna](/codigos-temporales-y-gestion-de-huespedes/cuantos-codigos-de-usuario-almacena-cada-cerradura-en-departamentos-de-alquiler-por-temporada/)."
     },
     {
       "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Cómo revocar un acceso al instante si surge un incidente"
+    },
+    {
+      "type": "p",
+      "text": "Si un huésped incumple las normas de la casa, excede la hora de salida o necesitas cortar el acceso de un proveedor de inmediato, el borrado manual remoto actúa en segundos. En **eufy C210** y **eufy C220**, al pulsar eliminar usuario en la app, el servidor envía la orden vía **Wi-Fi 2.4 GHz** directamente al cerrojo; si la puerta tiene **TEEHO Bluetooth + Gateway G2**, el puente ejecuta el borrado en la memoria local. Si administras propiedades con internet intermitente, te será útil repasar también cómo [programar códigos por fecha y hora en casas sin internet estable](/codigos-temporales-y-gestion-de-huespedes/como-programar-codigos-por-fecha-y-hora-de-check-in-en-casas-vacacionales-sin-internet-estable/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Tipo de cerradura",
+        "Borrado automático al check-out",
+        "Revocación inmediata a distancia",
+        "Limpieza masiva de ranuras"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "eufy C220 / C210 (Wi-Fi integrado)",
+          "Sí, en códigos programados y Airbnb",
+          "Sí, en segundos vía app",
+          "Sí, gestión visual por usuario"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "TEEHO Bluetooth + Gateway Wi-Fi G2",
+          "Sí, en códigos con fecha de fin",
+          "Sí, a través del puente G2",
+          "Sí, desde la lista de eKeys/PINs"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "TEEHO TE001 / TE002 estándar",
+          "No (requiere borrado en teclado)",
+          "No (sin conexión remota)",
+          "Reset de fábrica o borrado por ID"
         ]
-      ]
+      ],
+      "caption": "Métodos de eliminación de códigos anteriores según el hardware instalado"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto"
+      "text": "Rutina de auditoría mensual tras el check-out"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Filtra usuarios permanentes vs temporales",
+          "text": "Revisa que solo tú, familiares de confianza y personal fijo tengan códigos sin fecha de vencimiento."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual operativo de códigos temporales: cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Depura registros expirados en la app",
+          "text": "Elimina manualmente los perfiles vencidos de meses anteriores para liberar espacio y evitar confusiones al buscar un nombre en el historial."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Verifica las huellas biométricas guardadas",
+          "text": "Si algún huésped o exinquilino registró su huella en una **eufy C220** o **TEEHO TE002**, bórrala de forma explícita, ya que las huellas suelen guardarse como perfiles permanentes si no se les asigna fecha de fin."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "p",
+      "text": "Descubre más procedimientos para mantener tu propiedad segura entre reservas en nuestro [hub de códigos temporales y gestión de huéspedes](/codigos-temporales-y-gestion-de-huespedes/)."
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Crear un solo código fijo llamado \"Huéspedes\" y dárselo a todas las reservas anula la auditoría y expone tu propiedad. Cada reserva debe tener su propio PIN único y fecha de caducidad.",
+      "title": "Nunca compartas un código genérico \"para Airbnb\""
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Encuentra cerraduras que automatizan el vencimiento y borrado remoto de códigos en las tarjetas de Amazon de esta página, o pide orientación al Asesor IA del sitio."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo eliminar y auditar códigos vencidos al terminar cada reserva desde otra ciudad por control remoto si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Si el código tenía fecha de caducidad igual tengo que borrarlo manualmente?",
+      "a": "Sí. Cuando programas un código con fecha y hora de salida en eufy C220, C210 o TEEHO con Gateway G2, el microcontrolador de la cerradura lo invalida automáticamente al llegar esa hora, sin que tengas que entrar a borrarlo en ese instante."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Puedo borrar un código a distancia en una cerradura sin Wi-Fi?",
+      "a": "No. En modelos autónomos sin Wi-Fi ni Bluetooth (como TEEHO TE001 o TE002 estándar), la única forma de borrar un código es ingresando el Código Maestro directamente en el teclado físico de la puerta."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿También se pueden borrar huellas digitales de antiguos ocupantes desde la app?",
+      "a": "En eufy C220 o TEEHO con Gateway G2, puedes eliminar tanto códigos PIN como huellas biométricas de forma remota desde la lista de usuarios de la aplicación en tu celular."
     }
   ],
   "related": [
-    "/codigos-temporales-y-gestion-de-huespedes/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-funciona-el-codigo-virtual-anti-espia-protegiendo-la-privacidad-y-seguridad/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-generar-codigos-algoritmicos-offline-sin-wifi-protegiendo-la-privacidad-y-seguridad/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-borrar-o-caducar-codigos-de-huespedes-anteriores-protegiendo-la-privacidad-y-seguridad/"
+    "/codigos-temporales-y-gestion-de-huespedes/cuantos-codigos-de-usuario-almacena-cada-cerradura-en-departamentos-de-alquiler-por-temporada/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-enviar-instrucciones-de-acceso-claras-al-huesped-en-departamentos-de-alquiler-por-temporada/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-activar-el-modo-paso-libre-o-vacaciones-en-departamentos-de-alquiler-por-temporada/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-programar-codigos-por-fecha-y-hora-de-check-in-en-casas-vacacionales-sin-internet-estable/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-borrar-o-caducar-codigos-de-huespedes-anteriores-desde-otro-pais-o-ciudad-via-app.webp"
 }

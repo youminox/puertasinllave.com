@@ -4,141 +4,122 @@
   "path": "/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-en-cerraduras-eufy-c210-c220-y-e330/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que el cerrojo cierra al reves cuando pulsas bloquear en cerraduras eufy c210 c220 y e330",
   "title": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330",
-  "seoTitle": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330 | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330: diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy c210, c220 y e330.",
-  "quickAnswer": "Para dominar Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330 | puertasinllave.com",
+  "metaDescription": "Soluciona cuando tu cerradura eufy C210, C220 o E330 cierra al revés al pulsar bloquear revisando la leva interna y recalibrando el sentido de giro.",
+  "excerpt": "Descubre por qué tu cerradura eufy C210, C220 o E330 cierra al revés al pulsar bloquear y sigue los pasos exactos para corregir la leva y recalibrar el sentido de giro.",
+  "quickAnswer": "Cuando una eufy C210, C220 o E330 abre al pulsar bloquear, la calibración inicial grabó invertido el sentido de la puerta (izquierda/derecha) o la leva plana quedó desfasada. Para corregirlo, verifica que el pomo gire libre con el pasador retraído y ejecuta Lock Calibration desde los ajustes de la app eufy Security.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1434, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): re-running door handing detection so bolt throws in correct direction in scenario en cerraduras eufy c210 c220 y e330, on a freshly painted slate blue residential front door with brass house hardware, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330' (por que el cerrojo cierra al reves cuando pulsas bloquear en cerraduras eufy c210 c220 y e330) for puertasinllave.com, featuring equipment in arctic white with warm stone-gray details, on a clean stone countertop with neatly arranged accessories, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy c210, c220 y e330** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Pulsas el botón de bloqueo en tu **eufy C210**, **C220** o **E330** y, en lugar de trancar la puerta, el pasador se retrae hacia adentro mientras la app marca \"Locked\". Esta inversión ocurre porque la cerradura detectó de forma errónea si las bisagras están a la izquierda o a la derecha durante el primer encendido, o porque la placa trasera se montó con una ligera torsión mecánica."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330"
+      "text": "Por qué la eufy confunde el sentido de giro (Left vs Right Handed)"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy c210, c220 y e330** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Todas las cerraduras inteligentes motorizadas como la **eufy C210**, **C220** y **E330** utilizan el mismo cuerpo exterior e interior para puertas que abren hacia la izquierda o hacia la derecha. Al recibir energía por primera vez, el motor realiza un giro exploratorio de **90 a 180 grados** para identificar en qué dirección se extiende el cerrojo de **25 mm**. Si ejecutaste esa calibración con el pomo manual girado a medias o con la puerta cerrada tocando el marco, el sensor óptico interior graba el sentido inverso. Revisa también cómo evitar que el pasador golpee el marco en nuestra guía del error [Lock Jammed cuando el pestillo patina o choca](/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-cuando-compras-desde-peru-mexico-o-colombia/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Elemento físico",
+        "Instalación correcta",
+        "Síntoma si está mal armado"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Leva plana (tailpiece) al insertar el panel interior",
+          "Vertical u horizontal según indique la etiqueta del modelo con pasador retraído",
+          "El pomo queda duro o el motor gira en sentido contrario al botón Lock"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Estado del pasador al iniciar Lock Calibration",
+          "Totalmente retraído dentro de la puerta cerrada",
+          "La app invierte los estados Locked y Unlocked"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Tornillos pasantes de la placa de montaje",
+          "Apretados de forma pareja sin aplastar el cable de datos",
+          "Fricción interna que engaña al sensor de tope del motor"
         ]
-      ]
+      ],
+      "caption": "Comprobación de posición correcta de la leva y sentido de apertura en eufy"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330"
+      "text": "Cómo recalibrar el sentido de apertura paso a paso"
+    },
+    {
+      "type": "p",
+      "text": "No necesitas desarmar toda la cerradura para corregir el giro invertido, salvo que hayas insertado la leva metálica en el ángulo equivocado. Abre la puerta, asegúrate de que el pomo interior gire libremente **90 grados** sin rozar y ejecuta la recalibración asistida desde **eufy Security**. En nuestro [hub de solución de problemas y compra en Amazon](/solucion-de-problemas-y-compra-en-amazon/) puedes consultar otras verificaciones previas al montaje."
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Verifica la posición mecánica con puerta abierta",
+          "text": "Gira el pomo interior manualmente: al llevarlo hacia el borde del marco debe salir el cerrojo completo; si se traba, reacomoda la leva trasera según el manual."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy c210, c220 y e330: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Inicia Lock Calibration en la app eufy Security",
+          "text": "Entra en la configuración de tu C210, C220 o E330, selecciona Lock Calibration y sigue la instrucción en pantalla manteniendo la puerta cerrada pero sin empujarla."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Prueba bloqueo y desbloqueo desde el teclado exterior",
+          "text": "Mantén presionado el ícono de candado en el teclado durante 2 segundos y confirma que el pasador salga hacia el marco y la app muestre Locked."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Qué hacer si la app sigue invirtiendo el estado tras calibrar"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "p",
+      "text": "Si después de calibrar dos veces la **eufy C210**, **C220** o **E330** sigue abriendo al pulsar bloquear, retira las dos tapas interiores, afloja los tornillos de la placa metálica y comprueba que el **tailpiece** (la barra metálica plana que atraviesa el pestillo) no esté girado **180 grados** respecto a la ranura del pomo. Un montaje forzado obliga al motor a partir desde el extremo opuesto. Y si en medio de estas pruebas necesitas confirmar las versiones exactas antes de comprar otra unidad de repuesto, revisa nuestra guía sobre [cómo leer acabados y versiones en Amazon EE. UU.](/solucion-de-problemas-y-compra-en-amazon/como-comprar-cerraduras-digitales-en-amazon-estados-unidos-sin-errores-cuando-compras-desde-peru-mexico-o-colombia/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Nunca cambies el lado de apertura manualmente desde el tornillo del pestillo sin repetir Lock Calibration en la app; el firmware seguirá recordando la dirección antigua hasta que completes el ciclo automático.",
+      "title": "Sincroniza mecánica y firmware siempre juntos"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta las especificaciones de compatibilidad para puertas derechas e izquierdas en las tarjetas de Amazon integradas o resuelve dudas técnicas con nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en cerraduras eufy C210, C220 y E330 si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Por qué mi cerradura eufy abre la puerta cuando pulso el botón de bloquear?",
+      "a": "Ocurre cuando la cerradura realizó su calibración inicial con el pasador extendido o en una puerta con roce, grabando el sentido izquierdo/derecho invertido, o cuando la leva plana (tailpiece) se insertó girada durante el montaje."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Las cerraduras eufy vienen en versión izquierda y derecha por separado?",
+      "a": "Sí, todas las eufy C210, C220 y E330 son reversibles y compatibles tanto con puertas de apertura izquierda como derecha; solo requieren alinear la leva según el manual y correr Lock Calibration en la app."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Cómo corrijo si la app dice Locked pero el cerrojo está abierto?",
+      "a": "Si la app muestra Locked cuando el pasador está retraído, entra en Settings > Lock Calibration dentro de eufy Security, repite el proceso con la puerta cerrada sin tensión y verifica el estado final."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-compra-en-amazon/",
-    "/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-paso-a-paso-sin-desarmar-el-pestillo/",
-    "/solucion-de-problemas-y-compra-en-amazon/significado-de-pitidos-largos-y-luz-roja-al-programar-paso-a-paso-sin-desarmar-el-pestillo/",
-    "/solucion-de-problemas-y-compra-en-amazon/como-hacer-factory-reset-restablecer-de-fabrica-sin-perder-llaves-paso-a-paso-sin-desarmar-el-pestillo/"
+    "/solucion-de-problemas-y-compra-en-amazon/como-recuperar-el-acceso-si-olvidaste-el-codigo-maestro-tras-un-cambio-de-pilas-o-corte-de-luz/",
+    "/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-cuando-compras-desde-peru-mexico-o-colombia/",
+    "/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-cuando-compras-desde-peru-mexico-o-colombia/",
+    "/solucion-de-problemas-y-compra-en-amazon/como-comprar-cerraduras-digitales-en-amazon-estados-unidos-sin-errores-cuando-compras-desde-peru-mexico-o-colombia/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-en-cerraduras-eufy-c210-c220-y-e330.webp"
 }

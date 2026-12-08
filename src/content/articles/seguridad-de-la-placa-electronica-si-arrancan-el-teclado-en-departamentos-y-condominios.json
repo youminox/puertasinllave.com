@@ -4,141 +4,114 @@
   "path": "/seguridad-fisica-certificaciones-y-clima/seguridad-de-la-placa-electronica-si-arrancan-el-teclado-en-departamentos-y-condominios/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "seguridad de la placa electronica si arrancan el teclado en departamentos y condominios",
   "title": "Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios",
-  "seoTitle": "Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios: análisis técnico de seguridad y resistencia: por qué arrancar el panel exterior no abre la puerta (la placa lógica está adentro) en departamentos de edificios.",
-  "quickAnswer": "Para dominar Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios | puertasinllave.com",
+  "metaDescription": "Descubre por qué arrancar el teclado exterior de una cerradura digital no abre la puerta: la placa lógica y el motor están protegidos adentro.",
+  "excerpt": "Explicación técnica de por qué arrancar o romper el panel exterior de una cerradura digital no abre la puerta en departamentos y condominios.",
+  "quickAnswer": "Arrancar el panel exterior no abre una cerradura digital porque el teclado solo envía señales de datos; la **placa lógica**, el motor y las baterías están alojados dentro del departamento detrás de una placa metálica. Cortar o puentear el cable plano no energiza el pasador, que permanece trabado mecánicamente.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1322, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): diagram showing exterior keypad only sends encrypted signal to interior controller in scenario en departamentos y condominios, on a coastal beach house painted wood door under a shaded veranda, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios' (seguridad de la placa electronica si arrancan el teclado en departamentos y condominios) for puertasinllave.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a warm walnut table beside a sunlit window, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **análisis técnico de seguridad y resistencia: por qué arrancar el panel exterior no abre la puerta (la placa lógica está adentro) en departamentos de edificios** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Uno de los temores más frecuentes al instalar un cerrojo electrónico en la puerta de entrada de un edificio es pensar que, si un intruso arranca o destroza el teclado exterior con una herramienta, podrá puentear dos cables y liberar el pestillo. La arquitectura de las cerraduras digitales modernas divide el hardware en dos mitades precisamente para hacer imposible ese ataque."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios"
+      "text": "Arquitectura dividida: teclado pasivo afuera, cerebro lógico adentro"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **análisis técnico de seguridad y resistencia: por qué arrancar el panel exterior no abre la puerta (la placa lógica está adentro) en departamentos de edificios** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "En modelos como la **TEEHO TE002**, la **TEEHO TE002H** o la **eufy Security Smart Lock C220**, el módulo exterior solo aloja la matriz táctil o de botones, el lector de huellas y el cilindro mecánico. Toda la **placa lógica (PCB)**, el puente H que alimenta el motor de corriente continua, el relé de apertura y el banco de pilas residen en el chasis interior, protegidos por una placa de montaje metálica atornillada desde el lado seguro de la vivienda. Si deseas explorar más detalles sobre resistencia estructural, visita el [hub de seguridad física, certificaciones y clima](/seguridad-fisica-certificaciones-y-clima/) y revisa qué evalúan los estándares [ANSI/BHMA grado 1, 2 y 3](/seguridad-fisica-certificaciones-y-clima/que-significa-certificacion-ansi-bhma-grado-1-2-y-3-en-propiedades-de-alquiler-temporal/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Componente",
+        "Ubicación física",
+        "Qué pasa si arrancan el teclado exterior"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Panel numérico / sensor biométrico",
+          "Escudo exterior",
+          "Se pierde la interfaz de entrada; la puerta sigue cerrada"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "**Placa lógica (PCB)** y microcontrolador",
+          "Chasis interior",
+          "Permanece intacta y sin recibir orden válida de apertura"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Motor y engranaje del pestillo",
+          "Chasis interior",
+          "El pasador de acero queda trabado en posición extendida"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Cable plano de datos (4 a 6 hilos)",
+          "Pasa por el orificio de **54 mm**",
+          "Cortarlo o juntar hilos no energiza el motor"
         ]
-      ]
+      ],
+      "caption": "Distribución de componentes críticos entre el lado exterior e interior de la puerta"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios"
+      "text": "Por qué puentear los cables del teclado no acciona el motor"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta análisis técnico de seguridad y resistencia: por qué arrancar el panel exterior no abre la puerta (la placa lógica está adentro) en departamentos de edificios: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
+      "type": "p",
+      "text": "El cable plano que atraviesa la puerta transmite únicamente señales digitales cifradas de bajo voltaje entre el lector exterior y el microcontrolador interior, no corriente directa hacia el motor. Aunque alguien corte ese arnés y junte los conductores entre sí o aplique una batería externa de **9 V** en los pines de datos, el motor del pasador jamás recibirá energía; como máximo quemará las líneas de entrada del panel roto. Además, modelos avanzados activan protocolos de aviso inmediato, tema que detallamos en la guía sobre [alarma de manipulación integrada (Tamper Alert)](/seguridad-fisica-certificaciones-y-clima/que-es-la-alarma-de-manipulacion-integrada-tamper-alert-en-propiedades-de-alquiler-temporal/)."
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Puntos clave de montaje para evitar puntos débiles en la puerta"
     },
     {
-      "type": "ul",
+      "type": "ol",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Aprieta los dos tornillos pasantes de montaje** entre la placa trasera interior y los postes roscados del escudo exterior sin dejar holgura.",
+        "**Verifica que el pestillo tenga al menos 25 mm (1 pulgada) de recorrido** y entre libremente en el recibidor del marco.",
+        "**Comprueba el estado de la placa metálica de anclaje** en puertas huecas o de madera blanda para que el chasis no cabecee bajo presión lateral."
       ]
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En la **eufy C220** y la **C210**, el diseño del pasador incorpora además un mecanismo de embrague que desacopla el giro libre cuando no hay autorización electrónica válida, reforzando la defensa ante golpes frontales.",
+      "title": "Nota técnica sobre el embrague del cerrojo"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Compara las especificaciones de chasis y disponibilidad actual de los modelos TEEHO y eufy en las tarjetas de Amazon integradas, o consulta con nuestro Asesor IA si tienes dudas sobre el grosor de tu puerta."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Por qué arrancar el panel exterior NO abre la puerta (la placa lógica está adentro) en departamentos de edificios si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Si rompen el teclado exterior, la puerta queda abierta por defecto?",
+      "a": "No. Al romperse o desconectarse el cable plano exterior, el cerrojo conserva su última posición mecánica (cerrado). Desde adentro podrás abrir girando la mariposa manual, y desde afuera necesitarás la llave mecánica si el cilindro sigue intacto o asistencia de cerrajería."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Pueden usar el puerto de emergencia inferior de 9 V o USB-C para abrir sin código?",
+      "a": "No. La batería externa de 9 V o el puerto USB-C inferior solo alimentan temporalmente la electrónica para que puedas ingresar tu código o huella válida; jamás accionan el motor de forma directa sin autenticación."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Cómo se sujeta el panel exterior para que no sea fácil arrancarlo?",
+      "a": "La mayoría de los modelos residenciales como TEEHO TE002 y eufy C220 emplean dos tornillos largos de acero pasantes que atraviesan la hoja de 35 mm a 50 mm, fijando ambos escudos contra una placa trasera metálica interior."
     }
   ],
   "related": [
-    "/seguridad-fisica-certificaciones-y-clima/",
-    "/seguridad-fisica-certificaciones-y-clima/diferencia-entre-ip54-ip65-y-ip66-contra-lluvia-y-polvo-cumpliendo-polizas-de-seguro-de-hogar/",
-    "/seguridad-fisica-certificaciones-y-clima/como-evitar-que-la-condensacion-falle-en-el-teclado-cumpliendo-polizas-de-seguro-de-hogar/",
-    "/seguridad-fisica-certificaciones-y-clima/modo-privacidad-interior-deadlock-como-funciona-cumpliendo-polizas-de-seguro-de-hogar/"
+    "/seguridad-fisica-certificaciones-y-clima/que-significa-certificacion-ansi-bhma-grado-1-2-y-3-en-propiedades-de-alquiler-temporal/",
+    "/seguridad-fisica-certificaciones-y-clima/diferencia-entre-ip54-ip65-y-ip66-contra-lluvia-y-polvo-en-propiedades-de-alquiler-temporal/",
+    "/seguridad-fisica-certificaciones-y-clima/seguridad-de-la-placa-electronica-si-arrancan-el-teclado-en-propiedades-de-alquiler-temporal/",
+    "/seguridad-fisica-certificaciones-y-clima/que-es-la-alarma-de-manipulacion-integrada-tamper-alert-en-propiedades-de-alquiler-temporal/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/seguridad-de-la-placa-electronica-si-arrancan-el-teclado-en-departamentos-y-condominios.webp"
 }

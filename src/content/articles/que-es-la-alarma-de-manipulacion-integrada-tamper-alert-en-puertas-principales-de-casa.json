@@ -4,141 +4,109 @@
   "path": "/seguridad-fisica-certificaciones-y-clima/que-es-la-alarma-de-manipulacion-integrada-tamper-alert-en-puertas-principales-de-casa/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que es la alarma de manipulacion integrada tamper alert en puertas principales de casa",
   "title": "Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas",
-  "seoTitle": "Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas: análisis técnico de seguridad y resistencia: cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas.",
-  "quickAnswer": "Para dominar Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas | puertasinllave.com",
+  "metaDescription": "Alarma de manipulación (Tamper Alert) en cerraduras inteligentes: cómo detecta golpes o palancas, cuánto suena la sirena y cómo avisa al celular.",
+  "excerpt": "Entiende cómo funciona la alarma de manipulación (Tamper Alert) en cerraduras inteligentes, qué sensores la activan ante golpes y cuándo envía alertas al celular.",
+  "quickAnswer": "La **alarma de manipulación integrada (Tamper Alert)** utiliza un acelerómetro o microinterruptor interno para detectar golpes fuertes o intentos de desmontar el panel exterior. Al activarse, dispara una **sirena local de 85 dB a 90 dB** y, en modelos con Wi-Fi como **eufy C220** o con **Gateway G2**, envía una notificación *push* inmediata a tu celular.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1313, Three-quarter architectural entryway photograph (50mm lens): tamper alarm sensor triggered inside digital deadbolt housing in scenario en puertas principales de casa, on a sleek matte white modern apartment hallway door, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas' (que es la alarma de manipulacion integrada tamper alert en puertas principales de casa) for puertasinllave.com, featuring equipment in terracotta copper accent with matte slate body, on a clean stone countertop with neatly arranged accessories, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **análisis técnico de seguridad y resistencia: cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Un golpe seco con una herramienta contra la carcasa exterior suele ser la primera señal de un intento de intrusión. Antes de que el intruso logre dañar el cilindro o apalancar el marco, la **alarma de manipulación integrada (Tamper Alert)** detecta la vibración anómala y dispara una sirena local de **85 dB a 90 dB** mientras envía una alerta inmediata al teléfono."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas"
+      "text": "Cómo detecta la cerradura un golpe o intento de desmontaje"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **análisis técnico de seguridad y resistencia: cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
+      "text": "Los sistemas *Tamper Alert* emplean dos mecanismos complementarios según la gama del equipo. El primero es un **acelerómetro triaxial** interno capaz de distinguir entre el cierre normal de la puerta y los impactos repetidos o sacudidas violentas sobre el cuerpo del cerrojo. El segundo es un **microinterruptor de presión** ubicado entre el ensamblaje exterior y la superficie de la puerta: si alguien intenta deslizar una espátula o arrancar el teclado, el interruptor se libera y activa el protocolo de alarma. En la práctica, esta función trabaja en equipo con la arquitectura interna descrita en [por qué arrancar el panel exterior no abre la puerta](/seguridad-fisica-certificaciones-y-clima/seguridad-de-la-placa-electronica-si-arrancan-el-teclado-evaluando-modelos-teeho-eufy-y-schlage/)."
+    },
+    {
+      "type": "h2",
+      "text": "Sirena local frente a notificaciones en tiempo real al celular"
+    },
+    {
+      "type": "p",
+      "text": "Que suene una alarma en el porche disuade al instante, pero si estás en el trabajo o de viaje necesitas enterarte al segundo. Los modelos autónomos sin conectividad emiten únicamente pitidos locales cuando detectan códigos erróneos o manipulación básica; en cambio, cerraduras con Wi-Fi integrado como **eufy Security Smart Lock C220** y **eufy Security Smart Lock C210** envían notificaciones *push* instantáneas con registro de hora. Si optas por una cerradura Bluetooth como la **TEEHO Smart Door Lock (Bluetooth App)**, necesitarás añadir el **Gateway Wi-Fi G2** enchufado cerca de la entrada para recibir avisos remotos fuera de casa. Para entender qué resistencia ambiental acompaña a estas carcasas, revisa la comparativa entre [IP54, IP65 e IP66 contra lluvia y polvo](/seguridad-fisica-certificaciones-y-clima/diferencia-entre-ip54-ip65-y-ip66-contra-lluvia-y-polvo-evaluando-modelos-teeho-eufy-y-schlage/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Tipo de evento detectado",
+        "Cerradura offline (ej. TEEHO TE002)",
+        "Cerradura Wi-Fi o con Gateway (ej. eufy C220 / G2)"
+      ],
+      "rows": [
+        [
+          "5 códigos PIN erróneos seguidos",
+          "Bloqueo temporal del teclado + pitido local",
+          "Bloqueo temporal + notificación inmediata al celular"
+        ],
+        [
+          "Golpe fuerte o vibración continua",
+          "Depende del sensor de modelo; alerta sonora local",
+          "Sirena integrada (85-90 dB) + aviso push en la app"
+        ],
+        [
+          "Pestillo atascado al cerrar (Jam Alert)",
+          "Pitido de advertencia y parpadeo LED rojo",
+          "Aviso en app indicando que la puerta quedó sin trabar"
+        ]
+      ],
+      "caption": "Diferencias entre alertas locales y alertas conectadas ante manipulación física en puerta principal"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo configurar la sensibilidad para evitar falsas alarmas cotidianas"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Ajusta el umbral desde la app del fabricante:** en modelos compatibles, selecciona sensibilidad media si tu puerta principal da a una calle con tráfico pesado o portazos frecuentes de viento.",
+        "**Corrige holguras en el marco antes de activar alertas:** una puerta que vibra con cada corriente de aire puede disparar lecturas falsas si el pestillo golpea el recibidor.",
+        "**Diferencia entre bloqueo por fuerza bruta y tamper físico:** verifica en el manual cómo silenciar la sirena con tu huella, PIN maestro o desde la app si se activa accidentalmente durante tareas de mantenimiento."
+      ]
     },
     {
       "type": "callout",
       "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
-    },
-    {
-      "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas",
-      "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
-      ],
-      "rows": [
-        [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
-        ],
-        [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
-        ],
-        [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Procedimiento recomendado: Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta análisis técnico de seguridad y resistencia: cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "text": "No confundas el *Tamper Alert* con la alarma de puerta entreabierta (*Door Ajar*). La primera responde a golpes o desmontaje violento; la segunda te avisa mediante un sensor magnético si dejaste la puerta mal cerrada más de unos minutos. Explora más protecciones en el [hub de seguridad física y certificaciones](/seguridad-fisica-certificaciones-y-clima/).",
+      "title": "Tamper Alert vs. sensor de puerta abierta"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Verifica qué modelos **eufy** y **TEEHO** incorporan sirena de manipulación y alertas móviles revisando las tarjetas de Amazon integradas en esta página, o pide ayuda a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo suena la sirena y envía alerta si alguien golpea o fuerza el cerrojo en puertas principales de casas si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Qué tan fuerte suena la alarma de manipulación integrada?",
+      "a": "La mayoría de las sirenas integradas en cerraduras principales emiten entre 85 dB y 90 dB, un volumen similar al de un detector de humo doméstico, suficiente para alertar a los ocupantes y llamar la atención de vecinos cercanos."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Suena la alarma si alguien toca la puerta con la mano normalmente?",
+      "a": "Normalmente no, porque los acelerómetros están calibrados para ignorar toques suaves con los nudillos y activarse únicamente ante impactos repetidos, vibración sostenida de herramientas o apertura forzada de la carcasa."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Recibiré la alerta en mi celular si la cerradura solo tiene Bluetooth?",
+      "a": "No. Si la cerradura no tiene Wi-Fi integrado ni está enlazada a un puente como el Gateway Wi-Fi G2, solo emitirá la sirena local; para recibir alertas a distancia es indispensable la conexión a internet."
     }
   ],
   "related": [
-    "/seguridad-fisica-certificaciones-y-clima/",
-    "/seguridad-fisica-certificaciones-y-clima/seguridad-de-la-placa-electronica-si-arrancan-el-teclado-mejorando-la-resistencia-del-marco/",
-    "/seguridad-fisica-certificaciones-y-clima/cilindro-anti-ganzua-y-refuerzo-del-marco-con-tornillos-largos-mejorando-la-resistencia-del-marco/",
-    "/seguridad-fisica-certificaciones-y-clima/proteccion-contra-rayos-uv-en-teclados-orientados-al-sol-mejorando-la-resistencia-del-marco/"
+    "/seguridad-fisica-certificaciones-y-clima/diferencia-entre-ip54-ip65-y-ip66-contra-lluvia-y-polvo-evaluando-modelos-teeho-eufy-y-schlage/",
+    "/seguridad-fisica-certificaciones-y-clima/seguridad-de-la-placa-electronica-si-arrancan-el-teclado-evaluando-modelos-teeho-eufy-y-schlage/",
+    "/seguridad-fisica-certificaciones-y-clima/que-es-la-alarma-de-manipulacion-integrada-tamper-alert-evaluando-modelos-teeho-eufy-y-schlage/",
+    "/seguridad-fisica-certificaciones-y-clima/que-significa-certificacion-ansi-bhma-grado-1-2-y-3-en-propiedades-de-alquiler-temporal/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-es-la-alarma-de-manipulacion-integrada-tamper-alert-en-puertas-principales-de-casa.webp"
 }

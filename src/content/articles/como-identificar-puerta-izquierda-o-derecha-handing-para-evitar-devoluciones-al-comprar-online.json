@@ -3,142 +3,129 @@
   "pillar": "como-medir-tu-puerta-y-compatibilidad",
   "path": "/como-medir-tu-puerta-y-compatibilidad/como-identificar-puerta-izquierda-o-derecha-handing-para-evitar-devoluciones-al-comprar-online/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como identificar puerta izquierda o derecha handing para evitar devoluciones al comprar online",
   "title": "Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online",
-  "seoTitle": "Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online: guía dimensional paso a paso: cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online.",
-  "quickAnswer": "Para dominar Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online | puertasinllave.com",
+  "metaDescription": "Identifica si tu puerta es izquierda o derecha (handing) para configurar el motor de tu cerradura digital sin errores antes de pedir en Amazon EE. UU.",
+  "excerpt": "Aprende a identificar si tu puerta es izquierda o derecha (handing) desde el exterior y calibra correctamente el motor de tu cerradura TEEHO o eufy.",
+  "quickAnswer": "Párate en el exterior mirando la puerta cerrada: si las bisagras están a tu izquierda es **puerta izquierda (LH)**; si están a tu derecha es **puerta derecha (RH)**. Los cerrojos **TEEHO** y **eufy** son reversibles, pero requieren ejecutar la calibración de lado con la puerta abierta.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0653, Over-the-shoulder perspective holding a smartphone beside the entry keypad: door hinge orientation check for left hand or right hand smart lock in scenario para evitar devoluciones al comprar online, on a sleek matte white modern apartment hallway door, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online' (como identificar puerta izquierda o derecha handing para evitar devoluciones al comprar online) for puertasinllave.com, featuring equipment in warm sand beige with matte black hardware, in a clean modern garage or studio corner with slate flooring, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía dimensional paso a paso: cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Es muy común confundir el sentido de apertura (*handing*) de una puerta al configurar por primera vez una cerradura motorizada, lo que provoca que al pulsar el botón de bloqueo el pasador se retraiga en lugar de salir, o que la app muestre \"abierta\" cuando está cerrada con llave. Aunque casi todos los modelos actuales se adaptan a ambos lados, saber identificar tu puerta izquierda o derecha antes de comprar te asegura que la manija exterior (en kits combinados) y la orientación del motor sean compatibles. Puedes consultar el resto de verificaciones en nuestra [guía de compatibilidad de puertas](/como-medir-tu-puerta-y-compatibilidad/)."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online"
-    },
-    {
-      "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía dimensional paso a paso: cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Regla estándar para determinar si tu puerta es izquierda o derecha"
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Posición de las bisagras (vista exterior)",
+        "Clasificación estándar EE. UU.",
+        "Hacia dónde sale el pasador",
+        "Configuración en TEEHO / eufy"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Bisagras a la izquierda",
+          "Puerta Izquierda (Left Hand - LH)",
+          "El pasador sale hacia la derecha (mirando desde afuera)",
+          "Interruptor o calibración en posición L / automática"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Bisagras a la derecha",
+          "Puerta Derecha (Right Hand - RH)",
+          "El pasador sale hacia la izquierda (mirando desde afuera)",
+          "Interruptor o calibración en posición R / automática"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Abre hacia afuera, bisagras a la izquierda",
+          "Izquierda Reversa (LHR)",
+          "El pasador sale hacia la derecha",
+          "Requiere verificar holgura del marco exterior"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Abre hacia afuera, bisagras a la derecha",
+          "Derecha Reversa (RHR)",
+          "El pasador sale hacia la izquierda",
+          "Requiere verificar holgura del marco exterior"
         ]
-      ]
+      ],
+      "caption": "Método oficial desde el exterior (lado de la calle o pasillo) mirando hacia la puerta cerrada"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online"
+      "text": "Cómo calibrar el sentido de giro en modelos TEEHO y eufy sin dañar el motor"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Párate siempre en el exterior de la vivienda",
+          "text": "Mira la puerta cerrada desde el lado por donde introduces el código o la huella. Localiza de qué lado están las bisagras o hacia qué lado está el marco donde entra el pestillo."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía dimensional paso a paso: cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Deja el pasador retraído durante el montaje",
+          "text": "Al instalar el **TEEHO TE001**, el **TEEHO TE002** o el **eufy C220**, asegúrate de que la pieza trasera del pestillo esté en posición vertical u horizontal según el manual y con el pasador guardado."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Ejecuta la autocalibración inicial (Door Handing)",
+          "text": "En **TEEHO** debes mantener la puerta abierta e ingresar la secuencia de detección automática de lado (o mover el selector L/R en modelos con interruptor); en **eufy C220 / C210** la app realiza la calibración sola."
+        },
+        {
+          "name": "Prueba el bloqueo con la puerta abierta",
+          "text": "Antes de cerrar la puerta, pulsa el botón de candado en el teclado para verificar que el pasador avanza hacia el lado del marco y no golpea en sentido contrario."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Los cerrojos **TEEHO TE002**, **TEEHO TE001**, **eufy C220** y **eufy C210** son **universales (reversibles)**: funcionan tanto en puertas derechas como izquierdas. El único momento donde el lado importa físicamente es si compras una manija asimétrica o si tu [orificio frontal mide 38 mm en lugar de 54 mm](/como-medir-tu-puerta-y-compatibilidad/como-medir-el-orificio-transversal-54-mm-vs-38-mm-con-regla-escolar-o-cinta-metrica-casera/).",
+      "title": "¿Existen cerraduras digitales exclusivas para puerta izquierda o derecha?"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "h2",
+      "text": "Errores frecuentes de calibración y qué revisar antes de comprar"
+    },
+    {
+      "type": "p",
+      "text": "El fallo más repetido ocurre cuando el usuario instala el eje plano (*tailpiece*) girado **90 grados** respecto a la ranura del pestillo o deja la puerta cerrada durante la primera calibración automática. Si el motor detecta resistencia prematura en el marco, guardará un recorrido incompleto. Antes de pedir online, confirma únicamente que tu puerta no sea de tipo [embutido (mortise)](/como-medir-tu-puerta-y-compatibilidad/diferencia-entre-cerrojo-deadbolt-y-cerradura-mortise-con-regla-escolar-o-cinta-metrica-casera/) y que el marco tenga espacio para el pasador. Tanto la línea **TEEHO** (con huella de **0.3 s** o Bluetooth + Gateway G2) como los modelos **eufy** con Wi-Fi integrado detectan automáticamente si la puerta es izquierda o derecha en segundos."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Verifica el stock actual de los modelos reversibles **TEEHO** y **eufy** en las tarjetas de Amazon de esta página, o consulta a nuestro Asesor IA si tu puerta abre hacia afuera."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo saber si tu puerta abre hacia la izquierda o derecha al configurar el motor para evitar errores antes de pedir online si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Tengo que elegir versión izquierda o derecha al comprar en Amazon?",
+      "a": "No, tanto **TEEHO TE002 / TE001** como **eufy C220 / C210** son reversibles y sirven para ambos lados. Solo debes ejecutar el proceso de detección automática de lado (*handing*) tras colocar las pilas."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué pasa si configuro mal el sentido de la puerta en el teclado?",
+      "a": "Si inviertes el ajuste, al pulsar el botón de cerrar la cerradura intentará abrir, y el bloqueo automático (*Auto-Lock*) dejará la puerta destrabada en lugar de asegurada. Basta con reiniciar y recalibrar con la puerta abierta."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Funciona igual si mi puerta abre hacia afuera en lugar de hacia adentro?",
+      "a": "Sí. Las puertas que abren hacia afuera (*outswing*) se clasifican como LHR o RHR, pero el cerrojo tubular funciona exactamente igual siempre que el teclado exterior no choque con el marco o reja exterior."
     }
   ],
   "related": [
-    "/como-medir-tu-puerta-y-compatibilidad/",
-    "/como-medir-tu-puerta-y-compatibilidad/compatibilidad-con-puertas-con-reja-o-mosquitero-exterior-para-evitar-devoluciones-al-comprar-online/",
-    "/como-medir-tu-puerta-y-compatibilidad/como-comprobar-el-marco-y-profundidad-del-recibidor-para-evitar-devoluciones-al-comprar-online/",
-    "/como-medir-tu-puerta-y-compatibilidad/que-hacer-si-tu-puerta-tiene-cerradura-de-sobreponer-para-evitar-devoluciones-al-comprar-online/"
+    "/como-medir-tu-puerta-y-compatibilidad/como-adaptar-una-puerta-delgada-menor-a-35-mm-en-puertas-interiores-de-dormitorio-y-oficina/",
+    "/como-medir-tu-puerta-y-compatibilidad/como-medir-puertas-nuevas-sin-perforaciones-previas-en-puertas-interiores-de-dormitorio-y-oficina/",
+    "/como-medir-tu-puerta-y-compatibilidad/como-medir-el-orificio-transversal-54-mm-vs-38-mm-con-regla-escolar-o-cinta-metrica-casera/",
+    "/como-medir-tu-puerta-y-compatibilidad/diferencia-entre-cerrojo-deadbolt-y-cerradura-mortise-con-regla-escolar-o-cinta-metrica-casera/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-identificar-puerta-izquierda-o-derecha-handing-para-evitar-devoluciones-al-comprar-online.webp"
 }

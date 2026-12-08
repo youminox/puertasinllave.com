@@ -4,141 +4,100 @@
   "path": "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-pasar-el-cable-plano-sin-pellizcarlo-al-montar-en-puertas-con-doble-cerradura/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como pasar el cable plano sin pellizcarlo al montar en puertas con doble cerradura",
   "title": "Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior",
-  "seoTitle": "Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior: manual técnico de montaje e instalación: cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior.",
-  "quickAnswer": "Para dominar Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior | puertasinllave.com",
+  "metaDescription": "Guía el cable plano de datos por debajo del pestillo sin morderlo con los tornillos al instalar cerraduras digitales en puertas con cerradura superior e…",
+  "excerpt": "Evita que los tornillos de montaje corten o pellizquen el cable plano de datos en puertas con doble cerradura: aprende la ruta inferior segura bajo el pestillo y cómo conectar sin dañar pines.",
+  "quickAnswer": "Para evitar pellizcar o cortar el cable plano al montar una cerradura digital en puertas con doble herraje, pásalo siempre por el canal inferior debajo del pestillo y a través de la ventana dedicada de la placa de montaje. Tira suavemente 1 cm para confirmar holgura antes de apretar los tornillos manualmente.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1165, Over-the-shoulder perspective holding a smartphone beside the entry keypad: carefully routing flat ribbon connector cable under deadbolt body in scenario en puertas con doble cerradura, on a sunlit mudroom entry door leading from a residential garage, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior' (como pasar el cable plano sin pellizcarlo al montar en puertas con doble cerradura) for puertasinllave.com, featuring equipment in sleek titanium silver with carbon-gray texture, beside a neat storage shelf in a sunlit modern room, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual técnico de montaje e instalación: cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Todo parece terminado en tu puerta con doble cerradura: montaste el manillón inferior, atornillaste la placa de tu **eufy C220** o **TEEHO TE002** arriba, pero al colocar las pilas el teclado ni enciende ni responde al tacto. Nueve de cada diez veces no es una unidad defectuosa de fábrica: al apretar los dos pernos largos de la placa interior, el borde metálico mordió o seccionó el cable plano de datos que cruza por el hueco de **54 mm**."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior"
+      "text": "La ruta segura debajo del pestillo: por dónde debe cruzar el cable"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual técnico de montaje e instalación: cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
-    },
-    {
-      "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior",
-      "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
-      ],
-      "rows": [
-        [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
-        ],
-        [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
-        ],
-        [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Procedimiento recomendado: Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior"
+      "text": "El cuerpo del pestillo dentro del orificio de **54 mm** divide el espacio en dos túneles: un paso superior estrecho (por donde cruza el perno pasante o queda muy cerca del pasador) y un canal inferior más despejado justo por debajo de la carcasa del pestillo. El cable plano (**ribbon cable**) del teclado exterior debe pasar siempre por ese canal inferior, bien pegado al borde bajo del orificio, nunca por encima ni enrollado alrededor de la varilla plana (**tailpiece**). Si estás perforando desde cero, asegúrate de que el hueco quede limpio siguiendo la guía de [instalación en puerta virgen con plantilla](/instalacion-paso-a-paso-y-ajustes-de-puerta/instalacion-en-puerta-virgen-con-plantilla-y-sierra-copa-en-modelos-eufy-c210-c220-y-e330/)."
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Alinea el cable por el canal inferior",
+          "text": "Al presentar el teclado exterior en la puerta, guía el cable plano por debajo del cuerpo del pestillo antes de apoyar la junta contra la madera."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual técnico de montaje e instalación: cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Usa la ranura dedicada de la placa metálica",
+          "text": "Pasa el conector por la ventana inferior de la placa de montaje interior, evitando que quede pisado entre la chapa y la madera."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Comprueba la holgura antes de atornillar",
+          "text": "Tira suavemente **1 cm** del cable desde adentro para confirmar que corre libre y no queda atrapado bajo ningún perno pasante."
+        },
+        {
+          "name": "Conecta en la placa electrónica sin forzar pines",
+          "text": "Introduce la ficha blanca en el zócalo respetando la muesca guía hasta que haga tope suave y acomoda el sobrante dentro del hueco."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Señales de cable pellizcado y cómo evitarlo en puertas con manillón inferior"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "p",
+      "text": "En puertas con cerradura superior e inferior, como al combinar un cerrojo digital con un [manillón inferior sin volver a taladrar](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-instalar-el-manillon-inferior-sin-volver-a-taladrar-en-modelos-eufy-c210-c220-y-e330/), el usuario suele trabajar incómodo apoyando la placa interior mientras mira el conjunto de abajo. Ese descuido hace que el cable caiga justo frente al tornillo izquierdo o derecho. Si notas resistencia elástica al acercar la placa interior a la puerta, detente de inmediato: estás aplastando el cable o doblando un pin. Una vez conectado correctamente, ejecuta la [calibración automática de orientación (door handing)](/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-en-modelos-eufy-c210-c220-y-e330/)."
+    },
+    {
+      "type": "h2",
+      "text": "Acomodo del sobrante y prueba final antes de cerrar la tapa"
+    },
+    {
+      "type": "p",
+      "text": "Cuando conectes el cable a la placa trasera del cuerpo interior, no dobles el sobrante en ángulos rectos ni lo empujes con fuerza hacia los engranajes del motor. Guárdalo haciendo una curva suave dentro de la cavidad destinada al conector y verifica que el recibidor del marco tenga espacio suficiente siguiendo la guía de [ajuste de la caja guardapolvo a 25 mm](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-la-caja-guardapolvo-detras-del-recibidor-en-modelos-eufy-c210-c220-y-e330/). Para más detalles mecánicos, visita el [hub de instalación paso a paso](/instalacion-paso-a-paso-y-ajustes-de-puerta/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Jamás tires de los hilos finos del cable para desenchufar la placa electrónica si necesitas reajustar la cerradura: sujeta siempre el cuerpo plástico blanco del conector con las yemas de los dedos y extráelo en línea recta.",
+      "title": "Cómo desconectar sin arrancar los hilos"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Vas a montar tu cerradura digital en una puerta con doble cerrojo? Consulta al Asesor IA cualquier duda de compatibilidad entre modelos TEEHO y eufy y revisa la disponibilidad actual en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo guiar el cable plano de datos por debajo del pestillo sin morderlo con los tornillos en puertas con cerradura superior e inferior si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Tiene reparación un cable plano pellizcado por un tornillo?",
+      "a": "Si el recubrimiento solo se marcó superficialmente sin cortar ningún hilo interno, puedes aislarlo con una vuelta fina de cinta eléctrica. Pero si algún hilo de cobre quedó cortado o aplastado y el teclado parpadea o no enciende, necesitarás reemplazar el teclado o contactar al fabricante."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Por qué debe pasar siempre por debajo del pestillo y no por arriba?",
+      "a": "Todas las marcas diseñan la ventana inferior de la placa metálica precisamente para que el cable pase por debajo del cuerpo del pestillo. Ese trayecto lo mantiene alejado de los dos pernos pasantes horizontales y del movimiento giratorio de la varilla plana."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Cómo sé en qué orientación se enchufa el conector del cable plano?",
+      "a": "El conector tiene una guía plástica asimétrica (muesca) en un solo lado. Nunca lo fuerces: si no entra suave al primer intento, gíralo 180 grados y alinea el borde rojo o marcado hacia donde indica el manual del modelo."
     }
   ],
   "related": [
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/orden-de-ensamble-con-la-puerta-siempre-abierta-en-puertas-estandar-de-madera/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-en-puertas-estandar-de-madera/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-instalar-el-manillon-inferior-sin-volver-a-taladrar-en-puertas-estandar-de-madera/"
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-en-modelos-eufy-c210-c220-y-e330/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-la-caja-guardapolvo-detras-del-recibidor-en-modelos-eufy-c210-c220-y-e330/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-instalar-el-manillon-inferior-sin-volver-a-taladrar-en-modelos-eufy-c210-c220-y-e330/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/instalacion-en-puerta-virgen-con-plantilla-y-sierra-copa-en-modelos-eufy-c210-c220-y-e330/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-pasar-el-cable-plano-sin-pellizcarlo-al-montar-en-puertas-con-doble-cerradura.webp"
 }

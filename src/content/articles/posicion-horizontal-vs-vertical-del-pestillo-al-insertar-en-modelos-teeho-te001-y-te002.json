@@ -3,142 +3,123 @@
   "pillar": "instalacion-paso-a-paso-y-ajustes-de-puerta",
   "path": "/instalacion-paso-a-paso-y-ajustes-de-puerta/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-en-modelos-teeho-te001-y-te002/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "posicion horizontal vs vertical del pestillo al insertar en modelos teeho te001 y te002",
   "title": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002",
-  "seoTitle": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002 | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002: manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras teeho te001 y te002.",
-  "quickAnswer": "Para dominar En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002 | puertasinllave.com",
+  "metaDescription": "Posición exacta de la varilla plana (horizontal vs vertical) al instalar cerraduras TEEHO TE001 y TE002 para evitar atascos del pestillo.",
+  "excerpt": "Aprende la posición exacta (horizontal vs. vertical) de la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002 sin trabar el motor.",
+  "quickAnswer": "En las cerraduras **TEEHO TE001** y **TE002**, debes mantener el pasador del pestillo **completamente retraído** e insertar la varilla plana (**tailpiece**) en posición **horizontal** al unir la cara exterior con la placa interior. Insertarla en vertical con el pestillo cerrado descoordina el giro de 90° y bloquea el motor durante la calibración.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1093, Over-the-shoulder perspective holding a smartphone beside the entry keypad: horizontal flat metal tailpiece sliding cleanly through latch hub in scenario en modelos teeho te001 y te002, on a sunlit mudroom entry door leading from a residential garage, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002' (posicion horizontal vs vertical del pestillo al insertar en modelos teeho te001 y te002) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, on a light terrazzo surface in a contemporary living space, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras teeho te001 y te002** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Has atornillado el teclado exterior de tu **TEEHO TE001** o **TEEHO TE002**, conectaste el cable plano y pusiste las pilas, pero al girar la perilla interior el pasador no se mueve o queda trabado a mitad de camino. En nueve de cada diez casos, el problema está oculto entre ambas caras de la puerta: la **varilla plana (tailpiece)** entró girada **90 grados** respecto al estado del pestillo."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002"
+      "text": "Regla mecánica de la varilla plana: horizontal frente a vertical"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras teeho te001 y te002** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "La varilla plana metálica que sobresale por la parte posterior del teclado exterior atraviesa la leva cuadrada del pestillo y se acopla en la ranura receptora de la placa interior. En los modelos **TEEHO TE001** y **TEEHO TE002**, la regla de montaje de fábrica exige que **el pasador del pestillo esté completamente retraído (desbloqueado)** al momento de insertar el teclado exterior. Con el pestillo retraído, la ranura de la leva queda orientada de forma **horizontal**, de modo que la varilla plana debe cruzar exactamente en posición **horizontal** para que el giro posterior de **90 grados** extienda y retraiga el cerrojo sin forzar los topes internos. Puedes revisar otras tolerancias de montaje en nuestro [hub de instalación paso a paso](/instalacion-paso-a-paso-y-ajustes-de-puerta/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Estado del pestillo al ensamblar",
+        "Posición de la varilla (tailpiece)",
+        "Resultado tras el montaje"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Pasador retraído (Correcto)",
+          "Horizontal al suelo",
+          "Giro limpio de 90° entre abierto y cerrado"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Pasador extendido (Incorrecto)",
+          "Vertical al suelo",
+          "La perilla gira al revés o choca contra el tope interno"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Pasador a medio recorrido",
+          "Diagonal / forzada",
+          "El motor pita por sobrecarga y no completa la calibración"
         ]
-      ]
+      ],
+      "caption": "Relación entre estado del pestillo y orientación de la varilla plana en TEEHO TE001 y TE002"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002"
+      "text": "Cómo verificar el encaje antes de apretar los pernos largos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Retrae el pestillo por completo",
+          "text": "Antes de presentar el teclado exterior, gira la ranura del pestillo con un destornillador plano hasta que el pasador quede al ras del borde metálico y verifica el ajuste del backset si necesitas [ajustar el pestillo telescópico de 60 a 70 mm](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-en-puertas-con-doble-cerradura/)."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras teeho te001 y te002: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Orienta la varilla plana en horizontal",
+          "text": "Coloca el tailpiece paralelo al suelo y deslízalo suavemente a través del eje central del pestillo sin empujar con fuerza, asegurándote además de [colocar el collar adaptador correctamente](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-manteniendo-el-teclado-recto-a-nivel/) si el hueco es de 54 mm."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Alinea la perilla interior según el manual",
+          "text": "Coloca el pomo interior en posición de desbloqueo (vertical hacia arriba en la mayoría de lotes TEEHO) para que reciba la varilla plana sin torsión."
+        },
+        {
+          "name": "Prueba la llave física y la perilla",
+          "text": "Antes de colocar las baterías, gira la perilla interior: el pasador debe salir y entrar suavemente en todo su recorrido."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Por qué elegir TEEHO TE001 o TE002 según tu puerta"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "p",
+      "text": "Tanto la **TEEHO TE001** (ideal si buscas teclado retroiluminado sencillo y Auto-Lock) como la **TEEHO TE002** (con lector biométrico de **0.3 segundos** y códigos anti-espía) comparten exactamente la misma arquitectura de varilla plana reforzada y pestillo ajustable. Elegir una u otra depende de si prefieres desbloquear solo con PIN o sumar acceso instantáneo por huella dactilar sin depender de Wi-Fi ni aplicaciones móviles."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Si al insertar la varilla plana notas que la placa interior no pega al ras de la puerta, no aprietes los tornillos para forzarla: significa que el tailpiece está girado 90° respecto a la ranura de la perilla interior. Retira la placa y alinea la perilla antes de reintentar.",
+      "title": "Señal física de varilla mal alineada"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Listo para comparar la TEEHO TE001 y la TE002? Consulta disponibilidad actual y características en las tarjetas de Amazon integradas en esta página o pide recomendación a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en cerraduras TEEHO TE001 y TE002 si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿La varilla plana (tailpiece) va horizontal o vertical al insertar la TEEHO?",
+      "a": "Debe ir en posición horizontal (paralela al suelo) con el pasador del pestillo completamente retraído antes de unir el teclado exterior con la placa interior de montaje."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué pasa si meto la varilla plana en posición vertical?",
+      "a": "Si la varilla entra en vertical con el pestillo retraído, el giro de 90 grados queda invertido respecto al tope interno de la perilla y el motor se bloqueará emitiendo alertas sonoras al calibrar."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿La orientación de la varilla cambia si mi puerta abre a la izquierda o a la derecha?",
+      "a": "No necesariamente; en TEEHO TE001 y TE002 siempre debes partir con el pasador retraído y la varilla horizontal. Después, la calibración automática detecta si tu puerta es izquierda o derecha."
     }
   ],
   "related": [
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-en-sistemas-retrofit-sin-perforar/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-instalar-el-manillon-inferior-sin-volver-a-taladrar-en-sistemas-retrofit-sin-perforar/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-desinstalar-cerradura-anterior-sin-danar-la-pintura-en-sistemas-retrofit-sin-perforar/"
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-manteniendo-el-teclado-recto-a-nivel/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-manteniendo-el-teclado-recto-a-nivel/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-burletes-de-goma-si-exigen-empujar-la-puerta-manteniendo-el-teclado-recto-a-nivel/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-en-puertas-con-doble-cerradura/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-en-modelos-teeho-te001-y-te002.webp"
 }

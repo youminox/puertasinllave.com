@@ -4,141 +4,120 @@
   "path": "/control-desde-el-celular-wifi-y-puentes/donde-enchufar-el-puente-gateway-g2-para-senal-estable-en-cerraduras-con-puente-gateway-g2/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "donde enchufar el puente gateway g2 para senal estable en cerraduras con puente gateway g2",
   "title": "A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2",
-  "seoTitle": "A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2 | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2: guía técnica de conectividad remota y puentes: a qué distancia y sin qué obstáculos enchufar un puente gateway wi-fi en cerraduras bluetooth con puente g2.",
-  "quickAnswer": "Para dominar A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2 | puertasinllave.com",
+  "metaDescription": "Dónde enchufar tu puente Gateway Wi-Fi G2: distancia exacta en metros, altura recomendada y obstáculos (espejos, concreto) que debes evitar.",
+  "excerpt": "Aprende a qué distancia exacta y sin qué obstáculos enchufar tu puente Gateway Wi-Fi G2 para lograr señal estable y apertura remota rápida en cerraduras Bluetooth.",
+  "quickAnswer": "Para una conexión estable, enchufa el puente Gateway Wi-Fi G2 a una distancia de 2 a 5 metros de la cerradura, a altura media (40–120 cm) y con línea de vista directa. Evita ocultarlo tras televisores, espejos grandes o muros de concreto, y verifica que la señal en la app supere los -70 dBm.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0819, Eye-level realistic lifestyle entry shot with authentic natural framing: plugging Wi-Fi bridge into wall outlet 3 meters from apartment door in scenario en cerraduras con puente gateway g2, on a timber studio doorframe with crisp recessed strike plate, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Over-the-shoulder hands-on demonstration perspective in natural light: realistic scene illustrating 'A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2' (donde enchufar el puente gateway g2 para senal estable en cerraduras con puente gateway g2) for puertasinllave.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a well-organized domestic utility area with natural plants nearby, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía técnica de conectividad remota y puentes: a qué distancia y sin qué obstáculos enchufar un puente gateway wi-fi en cerraduras bluetooth con puente g2** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Instalar un puente **Gateway Wi-Fi G2** detrás del televisor o en un cuarto lejano es la causa número uno de aperturas remotas lentas y errores de sincronización. Como el puente enlaza dos mundos —el **Bluetooth** hacia la puerta y el **Wi-Fi 2.4 GHz** hacia el router—, su ubicación física determina la estabilidad de todo el sistema."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2"
+      "text": "Distancias ideales y regla de oro entre puerta, Gateway G2 y router"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía técnica de conectividad remota y puentes: a qué distancia y sin qué obstáculos enchufar un puente gateway wi-fi en cerraduras bluetooth con puente g2** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "El enlace Bluetooth entre el **Gateway G2** y la cerradura es mucho más sensible a paredes y muebles metálicos que la señal Wi-Fi del router. Por eso, el puente debe quedar siempre más cerca de la puerta que del router: lo ideal es enchufarlo entre **2 y 5 metros** de la cerradura, preferiblemente con línea de vista directa en el recibidor o pasillo. Si el router está en otra habitación, asegúrate de que la [banda 2.4 GHz en departamentos con concreto](/control-desde-el-celular-wifi-y-puentes/por-que-las-cerraduras-wifi-exigen-red-2-4-ghz-en-departamentos-con-paredes-de-concreto/) llegue con al menos dos barras estables al tomacorriente elegido; revisa más guías en nuestro [hub de control Wi-Fi y puentes](/control-desde-el-celular-wifi-y-puentes/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Ubicación del Gateway G2",
+        "Distancia a la puerta",
+        "Calidad de enlace esperada",
+        "Recomendación"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Tomacorriente en el recibidor (vista directa)",
+          "2 a 4 metros",
+          "Excelente (< 2 s de respuesta)",
+          "Ubicación óptima recomendada"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Pasillo detrás de 1 muro de tablaroca/yeso",
+          "4 a 6 metros",
+          "Buena (2 a 4 s de respuesta)",
+          "Aceptable si no hay espejos o metal en medio"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Dentro de mueble de madera o tras TV",
+          "5 a 8 metros",
+          "Inestable / desconexiones periódicas",
+          "Evitar; usar extensión corta si es necesario"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Habitación tras muro de concreto o puerta metálica",
+          "> 8 metros o con blindaje",
+          "Falla frecuente / fuera de línea",
+          "Mover el puente al recibidor o usar repetidor Wi-Fi"
         ]
-      ]
+      ],
+      "caption": "Guía de ubicación del puente Gateway Wi-Fi G2 según obstáculos del hogar"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía técnica de conectividad remota y puentes: a qué distancia y sin qué obstáculos enchufar un puente gateway wi-fi en cerraduras bluetooth con puente g2: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Obstáculos invisibles que debes evitar al enchufar tu puente G2"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Espejos grandes en el recibidor:** La lámina metálica trasera de los espejos refleja y bloquea casi por completo la señal Bluetooth de 2.4 GHz.",
+        "**Microondas y bases de teléfonos inalámbricos:** Generan ruido electromagnético en la misma frecuencia; mantén el Gateway G2 alejado al menos 2 metros de la cocina.",
+        "**Regletas en el suelo tras sofás:** Enchufar el puente a ras de piso rodeado de cables y espuma reduce el alcance efectivo a la mitad; busca una toma a altura media (entre 40 cm y 1.2 m).",
+        "**Puertas blindadas:** Si la entrada es de acero, revisa cómo [mejorar la señal cuando la puerta metálica atenúa la conexión](/control-desde-el-celular-wifi-y-puentes/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-en-departamentos-con-paredes-de-concreto/)."
       ]
     },
     {
+      "type": "h2",
+      "text": "Cómo comprobar la intensidad de señal desde la app antes de fijarlo"
+    },
+    {
+      "type": "p",
+      "text": "Tras vincular el Gateway G2 en tu app (TTLock o Tuya), entra al menú de ajustes del puente y revisa el indicador de señal de la cerradura vinculada: busca lecturas entre **-40 dBm y -70 dBm** (\"Fuerte\" o \"Normal\"). Si marca por debajo de **-80 dBm** (\"Débil\"), acércalo un tomacorriente hacia la entrada; recuerda también verificar el [consumo de ancho de banda de la red](/control-desde-el-celular-wifi-y-puentes/cuanto-ancho-de-banda-y-datos-consume-una-cerradura-wifi-en-departamentos-con-paredes-de-concreto/) si compartes conexión."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Aunque el Gateway G2 sea pequeño y pase desapercibido, nunca lo conectes en un enchufe controlado por un interruptor de pared. Si alguien apaga la luz del pasillo al salir, dejará sin corriente el puente y perderás el control remoto hasta volver a encenderlo.",
+      "title": "Evita enchufes ligados al interruptor de luz del pasillo"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta la disponibilidad actual de los puentes Gateway Wi-Fi G2 y cerraduras Bluetooth compatibles en las tarjetas de Amazon de esta página, o pide consejo al Asesor IA para ubicarlo en tu plano."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico A qué distancia y sin qué obstáculos enchufar un Puente Gateway Wi-Fi en cerraduras Bluetooth con puente G2 si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿A cuántos metros máximo de la cerradura funciona bien el Gateway G2?",
+      "a": "La distancia ideal es de 2 a 5 metros de la cerradura, preferiblemente en el mismo ambiente o pasillo sin muros de concreto ni espejos metálicos bloqueando el paso entre el puente y la puerta."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Puedo conectar el Gateway G2 con un cable USB más largo para colocarlo en alto?",
+      "a": "Sí, el Gateway G2 suele alimentarse mediante cable USB-C a un adaptador de 5V. Puedes usar un cable de 1.5 o 2 metros para elevarlo sobre una repisa del recibidor y mejorar la línea de vista hacia la puerta."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué importa más: que el Gateway G2 esté cerca del router o cerca de la cerradura?",
+      "a": "Si no hay línea de vista directa por concreto, prioriza siempre que el Gateway G2 quede cerca de la puerta por Bluetooth y acerca la señal Wi-Fi hacia ese punto mediante un nodo Mesh en 2.4 GHz."
     }
   ],
   "related": [
-    "/control-desde-el-celular-wifi-y-puentes/",
-    "/control-desde-el-celular-wifi-y-puentes/apertura-remota-de-emergencia-para-entregas-y-visitas-en-cerraduras-con-puente-gateway-g2/",
-    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-bluetooth-local-y-wifi-a-distancia-en-routers-de-fibra-optica-y-redes-mesh/",
-    "/control-desde-el-celular-wifi-y-puentes/donde-enchufar-el-puente-gateway-g2-para-senal-estable-en-routers-de-fibra-optica-y-redes-mesh/"
+    "/control-desde-el-celular-wifi-y-puentes/por-que-las-cerraduras-wifi-exigen-red-2-4-ghz-en-departamentos-con-paredes-de-concreto/",
+    "/control-desde-el-celular-wifi-y-puentes/que-pasa-si-se-corta-el-internet-o-la-luz-en-casa-en-departamentos-con-paredes-de-concreto/",
+    "/control-desde-el-celular-wifi-y-puentes/cuanto-ancho-de-banda-y-datos-consume-una-cerradura-wifi-en-departamentos-con-paredes-de-concreto/",
+    "/control-desde-el-celular-wifi-y-puentes/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-en-departamentos-con-paredes-de-concreto/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/donde-enchufar-el-puente-gateway-g2-para-senal-estable-en-cerraduras-con-puente-gateway-g2.webp"
 }

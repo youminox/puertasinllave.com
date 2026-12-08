@@ -4,141 +4,122 @@
   "path": "/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-cuando-cambia-la-humedad-de-la-madera/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que el cerrojo cierra al reves cuando pulsas bloquear cuando cambia la humedad de la madera",
   "title": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia",
-  "seoTitle": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia: diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia.",
-  "quickAnswer": "Para dominar Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia | puertasinllave.com",
+  "metaDescription": "Descubre por qué tu cerradura digital cierra al revés tras días de lluvia y cómo recalibrar el giro correcto en modelos TEEHO y eufy en 3 minutos.",
+  "excerpt": "Corrige en minutos una cerradura TEEHO o eufy que cierra al revés tras lluvias o cambios de humedad recalibrando la detección de puerta izquierda o derecha.",
+  "quickAnswer": "Una cerradura digital cierra al revés cuando un roce en el marco de madera húmeda engaña al motor durante la detección automática de mano (**Door Handing**). Para corregirlo, libera la fricción del marco, deja el pasador retraído y ejecuta **Lock Calibration** en la app **eufy** o la secuencia de calibración con código maestro en **TEEHO**.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1506, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): re-running door handing detection so bolt throws in correct direction in scenario cuando cambia la humedad de la madera, on a freshly painted slate blue residential front door with brass house hardware, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia' (por que el cerrojo cierra al reves cuando pulsas bloquear cuando cambia la humedad de la madera) for puertasinllave.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a bright family home interior with clean architectural lines, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Imagina pulsar el botón de bloqueo al salir bajo la lluvia y ver que el pasador se retrae en lugar de trancar la puerta, dejando tu casa abierta mientras crees haberla asegurado. Este fallo de **dirección invertida** aparece con frecuencia cuando la puerta de madera se hincha, frena el primer ciclo de calibración automática o tras cambiar baterías en modelos como **TEEHO TE002**, **eufy C210** y **eufy C220**."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia"
+      "text": "Por qué el motor confunde abrir con cerrar tras un episodio de humedad"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Las cerraduras inteligentes no traen un interruptor físico fijo para puerta izquierda o derecha; detectan automáticamente la orientación midiendo hacia qué lado encuentra tope el pasador durante la **calibración inicial**. Si la madera húmeda rozó el marco o la placa recibidora bloqueó el pasador a mitad de camino durante un reinicio, la placa electrónica registra el lado equivocado como posición de cierre y ejecuta todas las órdenes al revés."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Acción del usuario",
+        "Comportamiento normal",
+        "Comportamiento con giro invertido"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Pulsar botón de candado exterior",
+          "Extiende el pasador y bloquea la puerta",
+          "Retrae el pasador y deja la puerta abierta"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Ingresar PIN o huella válida",
+          "Retrae el pasador y libera el acceso",
+          "Intenta extender el pasador y pita en rojo"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Auto-Lock tras 30 segundos",
+          "Asegura la puerta automáticamente",
+          "Destraba el cerrojo justo al cerrarse el tiempo"
         ]
-      ]
+      ],
+      "caption": "Diferencia entre funcionamiento normal y cerradura descalibrada por humedad"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia"
+      "text": "Cómo recalibrar la orientación de la puerta en 3 minutos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Libera cualquier roce previo en el marco",
+          "text": "Con la puerta cerrada, gira manualmente la perilla interior para confirmar que el pasador entra libremente en la chapa del marco sin empujar la hoja."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Abre la puerta y retrae el pasador por completo",
+          "text": "Deja la hoja abierta a **90 grados** y gira la mariposa interior hasta que el cilindro quede totalmente oculto dentro de la puerta."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Lanza la detección automática de mano (Door Handing)",
+          "text": "En **eufy C210/C220**, entra a la app > *Settings > Lock Calibration* y sigue los pasos en pantalla. En **TEEHO TE001/TE002**, ingresa el código maestro + botón candado + **0** + botón candado (o tras un reset, pulsa cualquier tecla para autocalibrar)."
+        },
+        {
+          "name": "Valida bloqueo y desbloqueo con puerta cerrada",
+          "text": "Cierra la puerta y pulsa el ícono de candado: el pasador debe extenderse hacia el marco y trancar firmemente sin pitidos de error."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si la cerradura vuelve a invertir el giro días después, revisa si el resbalón inferior deja la puerta floja o si el teclado no responde por condensación consultando qué revisar cuando [el teclado táctil no enciende al tocarlo](/solucion-de-problemas-y-compra-en-amazon/el-teclado-tactil-no-enciende-al-tocarlo-diagnostico-en-cerraduras-eufy-c210-c220-y-e330/). También puedes verificar si la placa del marco requiere ajuste en nuestra guía sobre [resbalón tenso por burlete](/solucion-de-problemas-y-compra-en-amazon/solucion-si-la-puerta-se-abre-sola-por-peso-del-burlete-en-cerraduras-eufy-c210-c220-y-e330/).",
+      "title": "Comprueba la calibración tras cada cambio de pilas"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "h2",
+      "text": "Relación con alertas sonoras y mantenimiento de la puerta"
+    },
+    {
+      "type": "p",
+      "text": "Una orientación mal memorizada no solo invierte el candado: también genera alertas constantes porque el sensor de estado cree que el cerrojo está atascado. Si además escuchas secuencias de advertencia al intentar corregir la orientación, revisa el [significado de pitidos largos y luz roja](/solucion-de-problemas-y-compra-en-amazon/significado-de-pitidos-largos-y-luz-roja-al-programar-en-cerraduras-eufy-c210-c220-y-e330/) o explora otras soluciones en el [portal técnico de cerraduras digitales](/solucion-de-problemas-y-compra-en-amazon/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Buscas una cerradura con autocalibración asistida desde el celular y alertas de estado en tiempo real? Consulta disponibilidad actual en las tarjetas de Amazon integradas o consulta al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar cuando la puerta de madera se hincha por lluvia si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Si la cerradura cierra al revés, el Auto-Lock abre la puerta solo?",
+      "a": "Sí. El Auto-Lock ejecuta la orden de bloqueo; si la cerradura memorizó la orientación invertida por un roce durante la humedad, el temporizador retraerá el pasador y dejará la puerta destrabada automáticamente."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Necesito hacer un Factory Reset completo para corregir el giro invertido?",
+      "a": "No. Las cerraduras TEEHO y eufy permiten ejecutar el proceso de calibración (Door Handing) desde el menú de configuración o mediante el código maestro sin necesidad de borrar huellas ni códigos de usuario guardados."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Por qué ocurre este error justo después de días de lluvia?",
+      "a": "Se debe a que el pasador encontró un obstáculo en el marco húmedo durante la prueba automática y el motor interpretó ese tope prematuro como el final de carrera opuesto. Aliviar el roce del marco evita que vuelva a ocurrir."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-compra-en-amazon/",
-    "/solucion-de-problemas-y-compra-en-amazon/la-app-no-encuentra-la-cerradura-en-emparejamiento-tras-un-cambio-de-pilas-o-corte-de-luz/",
-    "/solucion-de-problemas-y-compra-en-amazon/como-comprar-cerraduras-digitales-en-amazon-estados-unidos-sin-errores-tras-un-cambio-de-pilas-o-corte-de-luz/",
-    "/solucion-de-problemas-y-compra-en-amazon/envios-amazonglobal-y-limites-aduaneros-a-latinoamerica-tras-un-cambio-de-pilas-o-corte-de-luz/"
+    "/solucion-de-problemas-y-compra-en-amazon/significado-de-pitidos-largos-y-luz-roja-al-programar-en-cerraduras-eufy-c210-c220-y-e330/",
+    "/solucion-de-problemas-y-compra-en-amazon/el-teclado-tactil-no-enciende-al-tocarlo-diagnostico-en-cerraduras-eufy-c210-c220-y-e330/",
+    "/solucion-de-problemas-y-compra-en-amazon/envios-amazonglobal-y-limites-aduaneros-a-latinoamerica-en-cerraduras-eufy-c210-c220-y-e330/",
+    "/solucion-de-problemas-y-compra-en-amazon/solucion-si-la-puerta-se-abre-sola-por-peso-del-burlete-en-cerraduras-eufy-c210-c220-y-e330/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-cuando-cambia-la-humedad-de-la-madera.webp"
 }

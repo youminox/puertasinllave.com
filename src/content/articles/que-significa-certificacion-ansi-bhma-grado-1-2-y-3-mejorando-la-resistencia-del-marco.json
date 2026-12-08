@@ -3,142 +3,107 @@
   "pillar": "seguridad-fisica-certificaciones-y-clima",
   "path": "/seguridad-fisica-certificaciones-y-clima/que-significa-certificacion-ansi-bhma-grado-1-2-y-3-mejorando-la-resistencia-del-marco/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "que significa certificacion ansi bhma grado 1 2 y 3 mejorando la resistencia del marco",
   "title": "Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco",
-  "seoTitle": "Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco: análisis técnico de seguridad y resistencia: qué evalúan los grados ansi/bhma 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco.",
-  "quickAnswer": "Para dominar Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco | puertasinllave.com",
+  "metaDescription": "Qué significan los grados ANSI/BHMA 1, 2 y 3 en cerraduras digitales: ciclos, resistencia a golpes y cómo reforzar la estructura del marco para tu puerta.",
+  "excerpt": "Descubre qué evalúan los grados ANSI/BHMA 1, 2 y 3 en ciclos de uso e impactos, y cómo reforzar el marco de tu puerta para aprovechar su resistencia física real.",
+  "quickAnswer": "Los grados ANSI/BHMA 1, 2 y 3 clasifican la resistencia física, tolerancia al impacto y durabilidad en ciclos de apertura de una cerradura. El Grado 1 corresponde a uso comercial pesado, el Grado 2 es el estándar residencial de alta resistencia y el Grado 3 cubre accesos ligeros; su eficacia real exige un marco reforzado con tornillos largos.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1388, Side-edge door profile photograph showing deadbolt latch and thickness: certified ANSI BHMA deadbolt latch durability test in scenario mejorando la resistencia del marco, on a modern apartment door featuring a frosted glass sidelight panel, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco' (que significa certificacion ansi bhma grado 1 2 y 3 mejorando la resistencia del marco) for puertasinllave.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a light terrazzo surface in a contemporary living space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **análisis técnico de seguridad y resistencia: qué evalúan los grados ansi/bhma 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Al comparar especificaciones en Amazon, verás siglas como **ANSI/BHMA Grado 1, Grado 2 o Grado 3** junto a términos como cerrojo motorizado o pestillo reforzado. Esos grados no miden qué tan rápida es la huella ni cuántas funciones tiene la app: evalúan la resistencia mecánica real del conjunto frente a golpes, torsión y cientos de miles de ciclos de apertura, un pilar clave del [hub de seguridad física, certificaciones y clima](/seguridad-fisica-certificaciones-y-clima/)."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco"
+      "text": "Qué exige cada grado ANSI/BHMA en pruebas de laboratorio y uso diario"
     },
     {
-      "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **análisis técnico de seguridad y resistencia: qué evalúan los grados ansi/bhma 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
+      "type": "table",
+      "headers": [
+        "Certificación ANSI/BHMA",
+        "Ciclos de apertura probados",
+        "Resistencia a impactos y uso ideal"
+      ],
+      "rows": [
+        [
+          "Grado 1 (Comercial pesado)",
+          "Hasta 250,000 a 1,000,000 ciclos según categoría",
+          "Soporta hasta 10 golpes de 75 lb-pie; máxima exigencia en fachadas principales"
+        ],
+        [
+          "Grado 2 (Residencial premium)",
+          "Alrededor de 150,000 a 400,000 ciclos",
+          "Soporta múltiples impactos de 75 lb-pie; ideal para casas y Airbnb activos"
+        ],
+        [
+          "Grado 3 (Residencial estándar)",
+          "Entre 100,000 y 200,000 ciclos",
+          "Resistencia básica para puertas interiores o accesos secundarios protegidos"
+        ]
+      ],
+      "caption": "Comparativa técnica entre los grados ANSI/BHMA para cerrojos residenciales y comerciales"
     },
     {
       "type": "callout",
       "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
+      "text": "Una cerradura con certificación **ANSI/BHMA Grado 2** como la **eufy Security Smart Lock C220** o conjuntos de entrada robusta como **TEEHO TE002H** ofrecen un equilibrio excelente para puertas principales residenciales; sin embargo, esa certificación asume que el marco y la placa recibidora están bien instalados para absorber el impacto sin ceder.",
+      "title": "La certificación del cerrojo no compensa un marco débil"
     },
     {
       "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
-    },
-    {
-      "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco",
-      "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
-      ],
-      "rows": [
-        [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
-        ],
-        [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
-        ],
-        [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Procedimiento recomendado: Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta análisis técnico de seguridad y resistencia: qué evalúan los grados ansi/bhma 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Cómo reforzar la estructura del marco para aprovechar el grado ANSI/BHMA"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Reemplaza la placa recibidora delgada** por una caja de refuerzo metálica de acero grueso que envuelva el hueco del pestillo.",
+        "**Fija el marco al montante estructural** utilizando tornillos de **3 pulgadas** en lugar de los tornillos cortos de fábrica que solo sujetan la moldura.",
+        "**Comprueba el grosor de la puerta** (estándar estadounidense de **1-3/8 a 2 pulgadas**) y el **backset de 2-3/8 o 2-3/4 pulgadas** para que el cerrojo trabaje sin tensión lateral.",
+        "**Asegura el cierre completo de 1 pulgada**: un pestillo que choca contra la madera por desalineación pierde gran parte de su resistencia frente a palancas."
       ]
     },
     {
+      "type": "h2",
+      "text": "Cómo integrar resistencia física con seguridad inalámbrica y antimanipulación"
+    },
+    {
+      "type": "p",
+      "text": "Para llevar tu entrada a un nivel superior de protección, combina un cerrojo de grado residencial alto con el [refuerzo del marco con tornillos largos y cilindro anti-ganzúa](/seguridad-fisica-certificaciones-y-clima/cilindro-anti-ganzua-y-refuerzo-del-marco-con-tornillos-largos-en-departamentos-y-condominios/). Además, en modelos conectados por red o Bluetooth, la resistencia física se complementa con [cifrado AES-128 y AES-256 contra interceptaciones](/seguridad-fisica-certificaciones-y-clima/cifrado-aes-128-y-aes-256-en-cerraduras-wifi-y-bluetooth-en-puertas-principales-de-casa/) y con el [bloqueo anti-fuerza bruta tras 5 códigos erróneos](/seguridad-fisica-certificaciones-y-clima/proteccion-anti-fuerza-bruta-bloqueo-tras-5-intentos-en-departamentos-y-condominios/) para frenar tanto ataques de palanca como intentos de adivinación en el teclado. Consulta las tarjetas de Amazon integradas para comparar qué grado incorpora cada modelo disponible."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Buscas una cerradura con certificación ANSI/BHMA verificada para tu entrada principal? Revisa disponibilidad y precios vigentes en las tarjetas de Amazon integradas o consulta al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Qué evalúan los grados ANSI/BHMA 1, 2 y 3 en resistencia física y ciclos reforzando la estructura del marco si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Necesito obligatoriamente Grado 1 para la puerta principal de mi casa?",
+      "a": "En una casa unifamiliar o departamento habitual, Grado 2 ofrece durabilidad y resistencia física más que suficientes durante años. Grado 1 suele reservarse para edificios comerciales, oficinas o puertas de tráfico muy intenso."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿La certificación ANSI/BHMA también garantiza resistencia al agua?",
+      "a": "No. ANSI/BHMA evalúa resistencia mecánica, durabilidad de ciclos, tracción e impacto físico; el sellado contra lluvia o polvo se mide aparte mediante el código IP (como IP54 o IP65)."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿El marco de la puerta puede fallar antes que una cerradura Grado 2?",
+      "a": "Sí. Un marco de madera blanda sujeto con tornillos cortos puede astillarse antes que un cerrojo Grado 2, por lo que reforzar el recibidor con tornillos largos resulta indispensable."
     }
   ],
   "related": [
-    "/seguridad-fisica-certificaciones-y-clima/",
-    "/seguridad-fisica-certificaciones-y-clima/donde-se-guardan-tus-huellas-almacenamiento-local-vs-nube-evaluando-modelos-teeho-eufy-y-schlage/",
-    "/seguridad-fisica-certificaciones-y-clima/diferencia-entre-ip54-ip65-y-ip66-contra-lluvia-y-polvo-evaluando-modelos-teeho-eufy-y-schlage/",
-    "/seguridad-fisica-certificaciones-y-clima/como-evitar-que-la-condensacion-falle-en-el-teclado-evaluando-modelos-teeho-eufy-y-schlage/"
+    "/seguridad-fisica-certificaciones-y-clima/cifrado-aes-128-y-aes-256-en-cerraduras-wifi-y-bluetooth-en-puertas-principales-de-casa/",
+    "/seguridad-fisica-certificaciones-y-clima/proteccion-anti-fuerza-bruta-bloqueo-tras-5-intentos-en-departamentos-y-condominios/",
+    "/seguridad-fisica-certificaciones-y-clima/como-evitar-que-la-condensacion-falle-en-el-teclado-en-departamentos-y-condominios/",
+    "/seguridad-fisica-certificaciones-y-clima/cilindro-anti-ganzua-y-refuerzo-del-marco-con-tornillos-largos-en-departamentos-y-condominios/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-significa-certificacion-ansi-bhma-grado-1-2-y-3-mejorando-la-resistencia-del-marco.webp"
 }

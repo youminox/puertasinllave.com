@@ -3,142 +3,119 @@
   "pillar": "como-medir-tu-puerta-y-compatibilidad",
   "path": "/como-medir-tu-puerta-y-compatibilidad/como-medir-el-backset-entrada-60-mm-vs-70-mm-en-puertas-metalicas-y-de-seguridad/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como medir el backset entrada 60 mm vs 70 mm en puertas metalicas y de seguridad",
   "title": "Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas",
-  "seoTitle": "Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas: guía dimensional paso a paso: cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas.",
-  "quickAnswer": "Para dominar Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas | puertasinllave.com",
+  "metaDescription": "Cómo medir el backset (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas y blindadas para instalar cerraduras digitales TEEHO o eufy sin errores.",
+  "excerpt": "Aprende a medir con exactitud el backset de 60 mm (2-3/8\") o 70 mm (2-3/4\") en puertas metálicas o blindadas sin dejarte engañar por biseles o burletes.",
+  "quickAnswer": "En puertas metálicas y blindadas, mide el backset desde el borde plano del canto (sin contar burletes ni traslapos) hasta el centro exacto del agujero de 54 mm. Las medidas compatibles con TEEHO y eufy son 60 mm (2-3/8\") y 70 mm (2-3/4\"); si mide 45–50 mm, no es estándar americano.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0577, Three-quarter architectural entryway photograph (50mm lens): measuring door backset distance from edge to center in scenario en puertas metalicas y de seguridad, on a sunlit mudroom entry door leading from a residential garage, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Over-the-shoulder hands-on demonstration perspective in natural light: realistic scene illustrating 'Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas' (como medir el backset entrada 60 mm vs 70 mm en puertas metalicas y de seguridad) for puertasinllave.com, featuring equipment in olive sage green with anodized silver accents, inside a bright contemporary apartment with minimalist decor, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía dimensional paso a paso: cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Medir el backset —la distancia entre el borde de la puerta y el centro del orificio de la cerradura— en una puerta metálica o blindada tiene una trampa habitual: el reborde plegado de la chapa, la pintura gruesa o el burlete perimetral pueden añadir entre **3 mm y 6 mm** visuales y hacerte confundir un backset de **60 mm (2-3/8\")** con uno de **70 mm (2-3/4\")**."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas"
+      "text": "Cómo tomar la medida real en puertas metálicas y blindadas"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía dimensional paso a paso: cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Abre la puerta y apoya el cero de la cinta métrica directamente sobre la cara plana del canto metálico donde asoma la placa del pestillo viejo, ignorando cualquier pestaña que cubra el marco. Mide en línea recta hasta el centro geométrico exacto del agujero transversal de **54 mm** (o **38 mm**). Si la cerradura anterior sigue puesta, mide desde el canto hasta el centro exacto del cilindro de la llave o de la mariposa interior. Esta medición es igual de crítica tanto si vas a instalar una **eufy C210** como una **TEEHO TE002**."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Medida medida al centro",
+        "Equivalente en Amazon EE. UU.",
+        "Ajuste en pestillo TEEHO / eufy",
+        "Particularidad en puerta metálica"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "60 mm (59–61 mm)",
+          "2-3/8\"",
+          "Posición corta de fábrica",
+          "Estándar en puertas residenciales de acero estampado"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "70 mm (69–71 mm)",
+          "2-3/4\"",
+          "Girar o deslizar cuerpo del pestillo a posición larga",
+          "Común en puertas blindadas anchas o comerciales"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "50 mm o menos / 45 mm",
+          "No estándar ANSI",
+          "Incompatible con pestillo tubular estándar",
+          "Propio de cerraduras multipunto o perfiles europeos estrechos"
         ]
-      ]
+      ],
+      "caption": "Comparativa de backset en puertas metálicas y blindadas para cerraduras digitales"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas"
+      "text": "Obstáculos internos dentro de la hoja metálica"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía dimensional paso a paso: cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "p",
+      "text": "A diferencia de la madera, una puerta metálica puede tener refuerzos internos de acero soldados alrededor de la caja original. Antes de cambiar el pestillo de **60 mm** a **70 mm** (por ejemplo, si estás instalando un kit en una hoja nueva), ilumina el interior del orificio con una linterna para confirmar que el canal está despejado y que el pestillo telescópico gira libremente sin rozar chapa doblada. Si necesitas ampliar el hueco o hacer [perforaciones desde cero en la puerta](/como-medir-tu-puerta-y-compatibilidad/como-medir-puertas-nuevas-sin-perforaciones-previas-para-cerraduras-eufy-c210-c220-y-e330/), necesitarás sierra copa bimetálica específica para acero. También conviene comprobar [el espacio libre si cuentas con reja exterior](/como-medir-tu-puerta-y-compatibilidad/compatibilidad-con-puertas-con-reja-o-mosquitero-exterior-para-cerraduras-eufy-c210-c220-y-e330/), ya que un backset de **60 mm** acerca el teclado al marco de la reja."
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "Coloca la punta de la cinta en el canto metálico plano, nunca sobre el burlete de goma ni sobre el traslapo exterior.",
+        "Si hay un cerrojo y una manija inferior, mide ambos backsets por separado porque a veces no coinciden.",
+        "Comprueba que la distancia vertical entre el cerrojo superior y la manija inferior respete el mínimo para que las placas no choquen.",
+        "Ajusta el pestillo de la cerradura digital (60 mm o 70 mm) antes de atornillarlo en el canto metálico."
       ]
     },
     {
+      "type": "h2",
+      "text": "Qué hacer si el backset no es ni 60 mm ni 70 mm"
+    },
+    {
+      "type": "p",
+      "text": "Si al medir obtienes **45 mm** o **50 mm**, tu puerta metálica utiliza un mecanismo embutido europeo o multipunto y no un cerrojo tubular estadounidense. En ese caso, un cerrojo como el **eufy C220** o el **TEEHO TE001** no encajará en la perforación actual. Antes de forzar la chapa, verifica [la distancia mínima entre cerrojo y manija](/como-medir-tu-puerta-y-compatibilidad/distancia-minima-entre-cerrojo-superior-y-manija-para-cerraduras-eufy-c210-c220-y-e330/) y evalúa si conviene perforar un cerrojo auxiliar independiente arriba o buscar una cerradura adaptada a perfil estrecho."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "En puertas metálicas con canto biselado (ligeramente inclinado), toma la medida desde el punto medio del canto donde apoya la placa del pestillo para evitar lecturas falsas de 2 mm a 3 mm.",
+      "title": "Truco en cantos metálicos biselados"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Verifica la compatibilidad de backset y la disponibilidad actual de cerrojos TEEHO y eufy en las tarjetas de Amazon de esta página, o valida tu medida con nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo medir el backset o entrada (60 mm / 2-3/8\" vs 70 mm / 2-3/4\") en puertas metálicas o blindadas si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo instalar un cerrojo de 60 mm si mi puerta metálica tiene backset de 70 mm?",
+      "a": "No. El ajuste correcto del pestillo telescópico (60 mm o 70 mm) garantiza que la cruz central del vástago quede alineada con el orificio de 54 mm. Si queda descentrado aunque sea 4 mm, el motor se trabará al intentar cerrar."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Necesito comprar un pestillo aparte según el backset de mi puerta?",
+      "a": "Todas las cerraduras tubulares estándar de TEEHO (TE001, TE002) y eufy (C210, C220) incluyen un pestillo ajustable que cambia entre 60 mm y 70 mm con un simple giro o deslizamiento del cuerpo metálico."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Cuál es el backset más común en puertas blindadas?",
+      "a": "En puertas metálicas estándar suele medir 60 mm, aunque las puertas blindadas o de acero comercial frecuentemente usan 70 mm. Siempre mide hasta el centro del bombín actual antes de pedir en Amazon."
     }
   ],
   "related": [
-    "/como-medir-tu-puerta-y-compatibilidad/",
-    "/como-medir-tu-puerta-y-compatibilidad/como-medir-el-grosor-de-la-puerta-35-a-55-mm-en-puertas-metalicas-y-de-seguridad/",
-    "/como-medir-tu-puerta-y-compatibilidad/como-medir-el-orificio-transversal-54-mm-vs-38-mm-en-puertas-metalicas-y-de-seguridad/",
-    "/como-medir-tu-puerta-y-compatibilidad/como-medir-el-agujero-del-canto-25-mm-y-cajetin-en-puertas-metalicas-y-de-seguridad/"
+    "/como-medir-tu-puerta-y-compatibilidad/distancia-minima-entre-cerrojo-superior-y-manija-para-cerraduras-eufy-c210-c220-y-e330/",
+    "/como-medir-tu-puerta-y-compatibilidad/compatibilidad-con-puertas-con-reja-o-mosquitero-exterior-para-cerraduras-eufy-c210-c220-y-e330/",
+    "/como-medir-tu-puerta-y-compatibilidad/como-adaptar-una-puerta-delgada-menor-a-35-mm-para-cerraduras-eufy-c210-c220-y-e330/",
+    "/como-medir-tu-puerta-y-compatibilidad/como-medir-puertas-nuevas-sin-perforaciones-previas-para-cerraduras-eufy-c210-c220-y-e330/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-medir-el-backset-entrada-60-mm-vs-70-mm-en-puertas-metalicas-y-de-seguridad.webp"
 }

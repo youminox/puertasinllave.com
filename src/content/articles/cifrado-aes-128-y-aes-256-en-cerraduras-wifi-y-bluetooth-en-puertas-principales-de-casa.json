@@ -4,141 +4,115 @@
   "path": "/seguridad-fisica-certificaciones-y-clima/cifrado-aes-128-y-aes-256-en-cerraduras-wifi-y-bluetooth-en-puertas-principales-de-casa/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cifrado aes 128 y aes 256 en cerraduras wifi y bluetooth en puertas principales de casa",
   "title": "Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas",
-  "seoTitle": "Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas: análisis técnico de seguridad y resistencia: cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas.",
-  "quickAnswer": "Para dominar Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas | puertasinllave.com",
+  "metaDescription": "Cifrado AES-128 y AES-256 en cerraduras Wi-Fi y Bluetooth: cómo evitan la interceptación inalámbrica y qué ajustes hacer en tu router doméstico.",
+  "excerpt": "Descubre cómo el cifrado AES-128 y AES-256, los códigos rotativos y TLS protegen las cerraduras Wi-Fi y Bluetooth frente a interceptación, y cómo asegurar tu red en casa.",
+  "quickAnswer": "Las cerraduras inteligentes modernas protegen sus señales Bluetooth y Wi-Fi mediante **cifrado AES-128 o AES-256**, túneles **TLS** y **códigos rotativos de sesión** que invalidan cualquier paquete capturado al instante. Modelos como **eufy C220** o **TEEHO con Gateway G2** bloquean ataques de repetición, mientras que opciones offline como **TEEHO TE002** eliminan toda exposición inalámbrica.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1314, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): encrypted AES wireless signal padlock diagram between phone and smart lock in scenario en puertas principales de casa, on a freshly painted slate blue residential front door with brass house hardware, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas' (cifrado aes 128 y aes 256 en cerraduras wifi y bluetooth en puertas principales de casa) for puertasinllave.com, featuring equipment in warm sand beige with matte black hardware, on a light terrazzo surface in a contemporary living space, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **análisis técnico de seguridad y resistencia: cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Cada vez que abres la puerta principal desde el celular o creas un código temporal a distancia, la cerradura intercambia paquetes de datos por Bluetooth o Wi-Fi. Para evitar que un atacante capture esa señal en el aire y la retransmita después, los fabricantes serios protegen cada sesión con **cifrado AES-128 o AES-256**."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas"
+      "text": "Cómo funciona el cifrado AES y los códigos rotativos en Bluetooth y Wi-Fi"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **análisis técnico de seguridad y resistencia: cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
+      "text": "El estándar **AES (Advanced Encryption Standard)** cifra la comunicación con claves de **128 o 256 bits**, matemáticamente inviables de descifrar por fuerza bruta con hardware actual. Sin embargo, el cifrado por sí solo no basta: las cerraduras modernas como la **eufy Security Smart Lock C220**, la **eufy Security Smart Lock C210** o la **TEEHO Smart Door Lock** vinculada al **Gateway Wi-Fi G2** añaden *nonces* o **códigos rotativos de sesión**. Esto significa que, incluso si alguien graba la señal Bluetooth BLE 5.0 de tu apertura de hoy, ese paquete queda invalidado al instante y no sirve para abrir mañana (*ataque de repetición*). Si buscas reforzar también el lado físico, combina esto con un buen [refuerzo del marco con tornillos de 3 pulgadas](/seguridad-fisica-certificaciones-y-clima/cilindro-anti-ganzua-y-refuerzo-del-marco-con-tornillos-largos-evaluando-modelos-teeho-eufy-y-schlage/)."
     },
     {
       "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Cerraduras conectadas frente a modelos 100 % offline sin señal inalámbrica"
+    },
+    {
+      "type": "p",
+      "text": "Quienes priorizan reducir a cero la superficie digital suelen preguntarse si conviene desconectar el acceso remoto. Una cerradura completamente autónoma como la **TEEHO TE002** no posee radio Wi-Fi ni Bluetooth: funciona únicamente con huella local, PIN en teclado y llave física, eliminando cualquier vector inalámbrico. En contraste, los modelos Wi-Fi permiten revocar accesos al instante y recibir alertas desde otra ciudad usando túneles **TLS 1.2/1.3** hacia el servidor del fabricante. Para evitar fallos electrónicos por clima en el módulo exterior, revisa también cómo [prevenir la condensación en el teclado](/seguridad-fisica-certificaciones-y-clima/como-evitar-que-la-condensacion-falle-en-el-teclado-evaluando-modelos-teeho-eufy-y-schlage/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Canal de comunicación",
+        "Protocolo de cifrado habitual",
+        "Protección frente a interceptación"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Bluetooth Low Energy (BLE 5.0)",
+          "AES-128 / AES-256 + clave de sesión única",
+          "Bloquea ataques de repetición dentro del rango de 5-10 m"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Wi-Fi integrado (2,4 GHz)",
+          "WPA2 / WPA3 local + TLS en tránsito a la nube",
+          "Impide lectura del tráfico entre router y cerradura"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Puente Bluetooth-Wi-Fi (ej. Gateway G2)",
+          "BLE cifrado hacia la puerta + TLS hacia internet",
+          "Mantiene la cerradura con bajo consumo y enlace cifrado"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Modelo offline (ej. TEEHO TE002)",
+          "Sin radiofrecuencia activa",
+          "Superficie de ataque inalámbrico nula"
         ]
-      ]
+      ],
+      "caption": "Capas de protección inalámbrica según el tipo de conectividad de la cerradura digital"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta análisis técnico de seguridad y resistencia: cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Buenas prácticas en tu red doméstica para blindar el acceso remoto"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Usa WPA2-AES o WPA3 en tu router:** desactiva protocolos obsoletos como WEP o WPS, que son los puntos débiles reales de muchas redes domésticas.",
+        "**Crea una red Wi-Fi de 2,4 GHz separada para IoT:** aislar dispositivos inteligentes en una subred de invitados impide que un fallo en otro aparato alcance tu red principal.",
+        "**Activa verificación en dos pasos (2FA) en la app:** protege la cuenta de **eufy** o **TEEHO** con autenticación de dos factores y contraseña única, ya que el robo de credenciales es mucho más común que romper el cifrado AES.",
+        "**Mantén el firmware actualizado:** las actualizaciones corrigen vulnerabilidades de pila Bluetooth o certificados TLS antes de que puedan explotarse."
       ]
     },
     {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "El cifrado AES-256 protege el túnel inalámbrico, pero la puerta de entrada real suele ser la contraseña de tu cuenta en la app. Activa siempre 2FA y consulta más medidas preventivas en el [hub de seguridad física y certificaciones](/seguridad-fisica-certificaciones-y-clima/).",
+      "title": "Tu cuenta móvil también es una llave"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Explora las fichas técnicas y disponibilidad actual de las cerraduras **eufy** y **TEEHO** en las tarjetas de Amazon integradas en esta página, o pregúntale a nuestro Asesor IA cuál se adapta mejor a tu red."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo protegen la señal inalámbrica las cerraduras modernas frente a interceptación en puertas principales de casas si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Un atacante puede clonar la señal Bluetooth de mi cerradura con un escáner?",
+      "a": "No en condiciones prácticas. Tanto AES-128 como AES-256 utilizan claves con combinaciones astronómicas y se combinan con tokens dinámicos de sesión. El riesgo real no está en romper el cifrado en el aire, sino en contraseñas débiles del Wi-Fi o de la app."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué diferencia práctica hay entre cifrado AES-128 y AES-256?",
+      "a": "Aunque ambos algoritmos son extremadamente seguros para uso residencial, AES-256 emplea claves más largas (256 bits frente a 128 bits), ofreciendo un margen criptográfico superior a largo plazo sin consumir demasiada batería en chips modernos."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Si se cae mi Wi-Fi quedo encerrado afuera con una cerradura conectada?",
+      "a": "No. El cerrojo sigue abriendo normalmente mediante huella, código PIN o llave física almacenados de forma local; únicamente pierdes el control remoto y las notificaciones hasta que regrese la conexión."
     }
   ],
   "related": [
-    "/seguridad-fisica-certificaciones-y-clima/",
-    "/seguridad-fisica-certificaciones-y-clima/cilindro-anti-ganzua-y-refuerzo-del-marco-con-tornillos-largos-mejorando-la-resistencia-del-marco/",
-    "/seguridad-fisica-certificaciones-y-clima/proteccion-contra-rayos-uv-en-teclados-orientados-al-sol-mejorando-la-resistencia-del-marco/",
-    "/seguridad-fisica-certificaciones-y-clima/que-es-la-alarma-de-manipulacion-integrada-tamper-alert-mejorando-la-resistencia-del-marco/"
+    "/seguridad-fisica-certificaciones-y-clima/como-evitar-que-la-condensacion-falle-en-el-teclado-evaluando-modelos-teeho-eufy-y-schlage/",
+    "/seguridad-fisica-certificaciones-y-clima/cilindro-anti-ganzua-y-refuerzo-del-marco-con-tornillos-largos-evaluando-modelos-teeho-eufy-y-schlage/",
+    "/seguridad-fisica-certificaciones-y-clima/cifrado-aes-128-y-aes-256-en-cerraduras-wifi-y-bluetooth-evaluando-modelos-teeho-eufy-y-schlage/",
+    "/seguridad-fisica-certificaciones-y-clima/proteccion-anti-fuerza-bruta-bloqueo-tras-5-intentos-en-propiedades-de-alquiler-temporal/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cifrado-aes-128-y-aes-256-en-cerraduras-wifi-y-bluetooth-en-puertas-principales-de-casa.webp"
 }

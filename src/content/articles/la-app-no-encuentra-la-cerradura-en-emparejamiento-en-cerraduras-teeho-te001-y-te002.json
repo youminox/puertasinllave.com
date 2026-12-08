@@ -4,141 +4,115 @@
   "path": "/solucion-de-problemas-y-compra-en-amazon/la-app-no-encuentra-la-cerradura-en-emparejamiento-en-cerraduras-teeho-te001-y-te002/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "la app no encuentra la cerradura en emparejamiento en cerraduras teeho te001 y te002",
   "title": "Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002",
-  "seoTitle": "Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002 | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002: diagnóstico técnico y soluciones prácticas: cómo solucionar fallos de emparejamiento bluetooth o wi-fi al vincular la app en cerraduras teeho te001 y te002.",
-  "quickAnswer": "Para dominar Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002 | puertasinllave.com",
+  "metaDescription": "¿La app no encuentra tu cerradura TEEHO? Descubre qué modelos tienen Bluetooth o Wi-Fi, cómo configurar el Gateway G2 y por qué TE001/TE002 son autónomos.",
+  "excerpt": "Aprende por qué la app no detecta tu cerradura TEEHO: diferencia los modelos autónomos TE001 y TE002 de la versión Bluetooth App + Gateway Wi-Fi G2 y resuelve errores de emparejamiento.",
+  "quickAnswer": "Los modelos estándar TEEHO TE001 y TE002 son cerraduras autónomas sin Bluetooth ni Wi-Fi, por lo que nunca aparecerán en una app. Si tienes la versión TEEHO Smart Door Lock (Bluetooth App) con Gateway Wi-Fi G2, activa GPS y Bluetooth, acércate a menos de 2 metros, despierta el teclado y usa Wi-Fi de 2.4 GHz.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1424, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): pairing smartphone next to door lock on 2.4 GHz network in scenario en cerraduras teeho te001 y te002, on a modern apartment door featuring a frosted glass sidelight panel, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002' (la app no encuentra la cerradura en emparejamiento en cerraduras teeho te001 y te002) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, in a bright family home interior with clean architectural lines, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **diagnóstico técnico y soluciones prácticas: cómo solucionar fallos de emparejamiento bluetooth o wi-fi al vincular la app en cerraduras teeho te001 y te002** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Intentas vincular tu cerradura desde el celular y la aplicación se queda girando en \"Buscando dispositivo\" sin detectar nada. Antes de seguir reiniciando el teléfono, hay un dato técnico clave que aclara casi todos los casos: los modelos base **TEEHO TE001** y **TEEHO TE002** son cerraduras **autónomas sin Bluetooth ni Wi-Fi**, mientras que la gestión por app corresponde únicamente a la variante **TEEHO Smart Door Lock (Bluetooth App)** y al **Gateway Wi-Fi G2**."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002"
+      "text": "Primero verifica si tu modelo tiene radio Bluetooth o es 100 % autónomo"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **diagnóstico técnico y soluciones prácticas: cómo solucionar fallos de emparejamiento bluetooth o wi-fi al vincular la app en cerraduras teeho te001 y te002** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
+      "text": "Muchos compradores adquieren el **TEEHO TE001** (teclado PIN) o el **TEEHO TE002** (huella biométrica **0.3 s** + PIN) creyendo que toda la línea se controla desde el smartphone. Esos dos modelos operan de forma local sin depender de internet ni apps, lo cual evita hackeos remotos y ahorra batería, pero impide cualquier emparejamiento por teléfono. En cambio, si compraste la versión **TEEHO Smart Door Lock (Bluetooth App)** —sola o junto al puente **Gateway Wi-Fi G2**— y la app no la encuentra, el bloqueo suele estar en permisos del sistema operativo, distancia Bluetooth o banda de **2.4 GHz** del router. Si el problema apareció luego de una falla eléctrica, consulta esta guía de [emparejamiento tras cambio de pilas o corte de luz](/solucion-de-problemas-y-compra-en-amazon/la-app-no-encuentra-la-cerradura-en-emparejamiento-tras-un-cambio-de-pilas-o-corte-de-luz/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Modelo TEEHO",
+        "Conectividad nativa",
+        "Por qué no aparece en la app"
+      ],
+      "rows": [
+        [
+          "TEEHO TE001 (Teclado PIN)",
+          "Ninguna (programación 100 % local)",
+          "No posee chip Bluetooth ni Wi-Fi integrado"
+        ],
+        [
+          "TEEHO TE002 (Huella + PIN)",
+          "Ninguna (programación 100 % local)",
+          "No es compatible con apps móviles ni Gateway G2"
+        ],
+        [
+          "TEEHO Smart Door Lock (Bluetooth App)",
+          "Bluetooth local + Wi-Fi vía Gateway G2",
+          "Permisos de ubicación apagados, distancia >3 m o vínculo previo activo"
+        ],
+        [
+          "Gateway Wi-Fi G2 (puente enchufado)",
+          "Wi-Fi 2.4 GHz hacia la cerradura Bluetooth",
+          "Router configurado solo en 5 GHz o pared gruesa >10 m"
+        ]
+      ],
+      "caption": "Compatibilidad real de conectividad en la gama TEEHO y causas de fallo en app"
+    },
+    {
+      "type": "h2",
+      "text": "Checklist para destrabar el emparejamiento en modelos TEEHO con App y Gateway G2"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Activa Ubicación (GPS) y Bluetooth** en tu Android o iPhone: sin permiso de ubicación preciso, el sistema bloquea el escaneo de dispositivos Bluetooth de baja energía (BLE).",
+        "**Despierta el teclado tocando cualquier número** justo antes de pulsar \"Agregar dispositivo\" en la app y mantente a menos de **2 metros** de la puerta.",
+        "**Usa red Wi-Fi de 2.4 GHz** al vincular el **Gateway Wi-Fi G2**: los puentes inteligentes no reconocen redes **5 GHz** ni nombres de red con caracteres especiales complejos.",
+        "**Ejecuta un Factory Reset** si la cerradura ya estuvo vinculada a otra cuenta: revisa cómo [restablecer de fábrica de forma segura](/solucion-de-problemas-y-compra-en-amazon/como-hacer-factory-reset-restablecer-de-fabrica-sin-perder-llaves-tras-un-cambio-de-pilas-o-corte-de-luz/) para liberar el emparejamiento anterior."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar confusiones al revisar tu compra en Amazon"
+    },
+    {
+      "type": "p",
+      "text": "Si descubriste que recibiste un **TE001** o **TE002** estándar cuando en realidad necesitabas códigos remotos para alquileres temporales o control desde el celular, revisa si el paquete corresponde a la publicación correcta o a una unidad devuelta siguiendo nuestra guía para [verificar vendedor oficial y devoluciones en Amazon](/solucion-de-problemas-y-compra-en-amazon/como-verificar-si-un-modelo-en-amazon-es-reacondicionado-o-nuevo-despues-de-una-instalacion-reciente/). Para comparar alternativas con Wi-Fi integrado como **eufy C210** o **C220**, visita el [hub de solución de problemas y compra en Amazon](/solucion-de-problemas-y-compra-en-amazon/)."
     },
     {
       "type": "callout",
       "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
-    },
-    {
-      "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002",
-      "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
-      ],
-      "rows": [
-        [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
-        ],
-        [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
-        ],
-        [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Procedimiento recomendado: Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta diagnóstico técnico y soluciones prácticas: cómo solucionar fallos de emparejamiento bluetooth o wi-fi al vincular la app en cerraduras teeho te001 y te002: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "text": "Para control remoto desde otra ciudad sin cables ni puentes adicionales, evalúa modelos con Wi-Fi integrado nativo como eufy Security C220 (con huella) o C210 (con teclado), o asegúrate de elegir explícitamente el pack TEEHO Smart Door Lock (Bluetooth App) + Gateway Wi-Fi G2.",
+      "title": "No confundas TE002 estándar con la versión Bluetooth App"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Quieres confirmar qué modelo TEEHO o eufy te permite gestionar códigos desde tu celular? Consulta al Asesor IA del sitio o revisa la disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo solucionar fallos de emparejamiento Bluetooth o Wi-Fi al vincular la app en cerraduras TEEHO TE001 y TE002 si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo conectar una TEEHO TE001 o TE002 estándar al Gateway Wi-Fi G2?",
+      "a": "No. Tanto la TEEHO TE001 como la TEEHO TE002 funcionan de manera 100 % autónoma mediante teclado PIN y huella en el caso del TE002. No incluyen chip Bluetooth ni se pueden conectar al Gateway Wi-Fi G2."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Por qué mi celular no ve la TEEHO Bluetooth App aunque el Bluetooth esté encendido?",
+      "a": "Android e iOS exigen el permiso de Ubicación activado para escanear señales Bluetooth Low Energy (BLE) cercanas. Si ese permiso está desactivado o en modo restringido, la app nunca listará la cerradura."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué requisitos de red necesita el Gateway Wi-Fi G2 para vincularse sin cortes?",
+      "a": "El puente Gateway Wi-Fi G2 solo trabaja en banda de 2.4 GHz y debe enchufarse en un tomacorriente a menos de 10 metros de la cerradura para mantener estable el enlace Bluetooth con el router."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-compra-en-amazon/",
-    "/solucion-de-problemas-y-compra-en-amazon/como-hacer-factory-reset-restablecer-de-fabrica-sin-perder-llaves-cuando-cambia-la-humedad-de-la-madera/",
-    "/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-cuando-cambia-la-humedad-de-la-madera/",
-    "/solucion-de-problemas-y-compra-en-amazon/el-teclado-tactil-no-enciende-al-tocarlo-diagnostico-cuando-cambia-la-humedad-de-la-madera/"
+    "/solucion-de-problemas-y-compra-en-amazon/como-verificar-si-un-modelo-en-amazon-es-reacondicionado-o-nuevo-despues-de-una-instalacion-reciente/",
+    "/solucion-de-problemas-y-compra-en-amazon/como-hacer-factory-reset-restablecer-de-fabrica-sin-perder-llaves-tras-un-cambio-de-pilas-o-corte-de-luz/",
+    "/solucion-de-problemas-y-compra-en-amazon/la-app-no-encuentra-la-cerradura-en-emparejamiento-tras-un-cambio-de-pilas-o-corte-de-luz/",
+    "/solucion-de-problemas-y-compra-en-amazon/por-que-la-huella-tarda-en-responder-o-solo-abre-al-segundo-intento-tras-un-cambio-de-pilas-o-corte-de-luz/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/la-app-no-encuentra-la-cerradura-en-emparejamiento-en-cerraduras-teeho-te001-y-te002.webp"
 }

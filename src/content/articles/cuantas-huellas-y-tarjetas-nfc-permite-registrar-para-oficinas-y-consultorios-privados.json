@@ -4,141 +4,110 @@
   "path": "/formas-de-acceso-codigo-huella-y-llave/cuantas-huellas-y-tarjetas-nfc-permite-registrar-para-oficinas-y-consultorios-privados/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuantas huellas y tarjetas nfc permite registrar para oficinas y consultorios privados",
   "title": "Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos",
-  "seoTitle": "Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos: guía operativa sobre métodos de apertura: cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos.",
-  "quickAnswer": "Para dominar Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos | puertasinllave.com",
+  "metaDescription": "Cuántas huellas y tarjetas NFC admite una cerradura digital de TEEHO o eufy y qué dedos grabar por usuario en oficinas y consultorios compartidos.",
+  "excerpt": "Aprende cuántas huellas y códigos conviene asignar por usuario en oficinas compartidas, qué capacidad ofrecen TEEHO y eufy, y cuándo usar tarjetas NFC para personal rotativo.",
+  "quickAnswer": "En oficinas y consultorios conviene grabar **3 huellas por persona** (pulgar e índice de la mano dominante más el índice contrario) para abrir con cualquier mano ocupada. **TEEHO TE002** almacena hasta **20 huellas** (ideal para despachos pequeños), mientras **eufy C220** alcanza **50 huellas** y **100 códigos** con gestión remota.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1018, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): family members scanning thumbprints on front door biometric lock in scenario para oficinas y consultorios privados, on a warm natural oak house front door with dark stone trim, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos' (cuantas huellas y tarjetas nfc permite registrar para oficinas y consultorios privados) for puertasinllave.com, featuring equipment in warm sand beige with matte black hardware, on a solid oak workbench in a tidy modern home space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía operativa sobre métodos de apertura: cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Cuando cuatro socios, dos asistentes y el personal de apoyo comparten un mismo consultorio, la memoria biométrica y los espacios para credenciales se llenan más rápido de lo previsto si no hay orden desde el primer día. Grabar un solo dedo por persona parece suficiente hasta que alguien llega con una curita en el índice derecho o con la mano ocupada cargando expedientes. Planificar la capacidad de tu [sistema de acceso sin llave](/formas-de-acceso-codigo-huella-y-llave/) evita tener que borrar perfiles antiguos cada vez que se suma un nuevo colaborador."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos"
+      "text": "Capacidad real de huellas, PIN y tarjetas NFC en cerraduras de oficina"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía operativa sobre métodos de apertura: cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "La capacidad varía notablemente según la gama del equipo: un cerrojo autónomo como **TEEHO TE002** admite hasta **20 huellas** y **20 códigos PIN**, cifra ideal para un despacho pequeño de hasta seis personas con varios dedos registrados. Si tu clínica maneja mayor rotación, una cerradura conectada como **eufy Security Smart Lock C220** amplía el registro hasta **50 huellas** y **100 códigos** administrables desde el celular, permitiendo saber exactamente cuándo entró cada usuario y asegurar el cierre con [bloqueo automático por temporizador o sensor](/formas-de-acceso-codigo-huella-y-llave/diferencia-entre-bloqueo-automatico-por-tiempo-y-sensor-para-familias-con-ninos-y-mayores/). En modelos Bluetooth compatibles con TTLock o Tuya más **Gateway Wi-Fi G2**, además de huellas puedes emitir tarjetas NFC de **13.56 MHz**, prácticas para mensajeros internos o personal temporal que prefiera evitar el [sensor biométrico en climas adversos](/formas-de-acceso-codigo-huella-y-llave/como-funciona-el-sensor-biometrico-de-huella-3d-en-climas-humedos-o-muy-frios/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Modelo de referencia",
+        "Huellas máximas",
+        "Códigos PIN / Temporales",
+        "Tarjetas NFC / Gestión remota"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "TEEHO TE002 (Autónoma)",
+          "Hasta 20 huellas",
+          "20 códigos (incluye temporales locales)",
+          "Sin NFC ni app; programación en teclado"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "TEEHO Bluetooth + Gateway G2",
+          "Según versión Bluetooth (habitual 50–100)",
+          "Ilimitados por tiempo o uso vía app",
+          "Admisión de tarjetas IC en modelos compatibles"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "eufy Security Smart Lock C220",
+          "Hasta 50 huellas",
+          "Hasta 100 códigos con horario",
+          "Wi-Fi integrado sin puente externo"
         ]
-      ]
+      ],
+      "caption": "Capacidad de credenciales según modelo y tamaño de oficina o consultorio"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía operativa sobre métodos de apertura: cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Regla práctica: qué dedos grabar por cada integrante del equipo"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Índice y pulgar de la mano dominante:** cubre el 90 % de las entradas habituales sin importar si sostienes la puerta o llevas carpetas bajo el brazo.",
+        "**Índice de la mano contraria como respaldo:** indispensable cuando entras sosteniendo un café, el celular o bolsas con la mano principal.",
+        "**Límite de 3 huellas por usuario fijo:** en un equipo de 6 personas ocuparás 18 ranuras, dejando espacio libre en **TEEHO TE002** o amplio margen en **eufy C220** para futuros reemplazos.",
+        "**Nomenclatura ordenada en la libreta o app:** anota siempre el nombre y número de ranura (ej. `04-Dra-Lopez-Indice`) para borrar solo a esa persona si deja el consultorio."
       ]
     },
     {
+      "type": "h2",
+      "text": "Por qué las tarjetas NFC superan a la huella en personal rotativo"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Para practicantes, técnicos de mantenimiento o personal de limpieza por horas, entregar un llavero NFC vinculado a un horario laboral (lunes a viernes de 7:00 a 10:00) evita registrar huellas innecesarias y permite anular la tarjeta en un clic si se extravía.",
+      "title": "Gestiona accesos temporales sin saturar el lector biométrico"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Compara las capacidades de usuarios, huellas y códigos en tiempo real de **TEEHO TE002**, **TEEHO Smart + Gateway G2** y **eufy C220** en las tarjetas de Amazon de esta página, o pide al Asesor IA una recomendación según el tamaño de tu equipo."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cuántas huellas familiares conviene grabar por usuario (pulgar e índice) en oficinas y consultorios compartidos si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Tengo que reiniciar toda la cerradura si un empleado deja la oficina?",
+      "a": "Depende de la cerradura. En **TEEHO TE002** puedes eliminar un ID de huella concreto mediante el Código Maestro sin tocar los demás. En **eufy C220** simplemente entras a la app, seleccionas el perfil del excolaborador y pulsas eliminar."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Cualquier tarjeta NFC de transporte público sirve como llave de la cerradura?",
+      "a": "No. Las tarjetas de transporte o acceso de edificios suelen operar bajo cifrados propios o frecuencias incompatibles. Debes utilizar tarjetas o llaveros **Mifare Classic de 13.56 MHz** compatibles con el estándar de la cerradura."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Cuál es el número ideal de huellas por persona en un consultorio de cinco socios?",
+      "a": "Registrar **3 huellas** por usuario fijo (índice y pulgar dominantes más índice contrario) ofrece el mejor equilibrio entre comodidad diaria y ahorro de memoria disponible."
     }
   ],
   "related": [
-    "/formas-de-acceso-codigo-huella-y-llave/",
-    "/formas-de-acceso-codigo-huella-y-llave/cuantas-huellas-y-tarjetas-nfc-permite-registrar-combinando-doble-metodo-por-seguridad/",
-    "/formas-de-acceso-codigo-huella-y-llave/diferencia-entre-bloqueo-automatico-por-tiempo-y-sensor-combinando-doble-metodo-por-seguridad/",
-    "/formas-de-acceso-codigo-huella-y-llave/como-abrir-con-un-toque-desde-el-teclado-al-salir-combinando-doble-metodo-por-seguridad/"
+    "/formas-de-acceso-codigo-huella-y-llave/diferencia-entre-bloqueo-automatico-por-tiempo-y-sensor-para-familias-con-ninos-y-mayores/",
+    "/formas-de-acceso-codigo-huella-y-llave/accesibilidad-sin-llaves-para-ninos-y-adultos-mayores-para-familias-con-ninos-y-mayores/",
+    "/formas-de-acceso-codigo-huella-y-llave/como-funciona-el-sensor-biometrico-de-huella-3d-en-climas-humedos-o-muy-frios/",
+    "/formas-de-acceso-codigo-huella-y-llave/como-usar-la-llave-fisica-de-respaldo-oculto-en-climas-humedos-o-muy-frios/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuantas-huellas-y-tarjetas-nfc-permite-registrar-para-oficinas-y-consultorios-privados.webp"
 }

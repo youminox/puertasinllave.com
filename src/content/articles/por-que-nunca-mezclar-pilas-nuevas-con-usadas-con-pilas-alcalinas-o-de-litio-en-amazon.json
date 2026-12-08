@@ -3,142 +3,111 @@
   "pillar": "baterias-autonomia-y-emergencias-sin-energia",
   "path": "/baterias-autonomia-y-emergencias-sin-energia/por-que-nunca-mezclar-pilas-nuevas-con-usadas-con-pilas-alcalinas-o-de-litio-en-amazon/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "por que nunca mezclar pilas nuevas con usadas con pilas alcalinas o de litio en amazon",
   "title": "Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon",
-  "seoTitle": "Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon: guía energética de baterías y emergencias: riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en amazon.",
-  "quickAnswer": "Para dominar Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon | puertasinllave.com",
+  "metaDescription": "Evita sulfatación y fugas ácidas que dañan tu cerradura digital. Aprende por qué nunca mezclar pilas nuevas con usadas y elige paquetes iguales en Amazon.",
+  "excerpt": "Descubre por qué mezclar pilas nuevas con usadas o de distintas marcas provoca inversión de polaridad, fugas alcalinas y daños graves en tu cerradura TEEHO o eufy.",
+  "quickAnswer": "Mezclar pilas nuevas con usadas o de distintas marcas provoca que las celdas fuertes fuercen corriente inversa sobre la pila débil, rompiendo su sello y liberando líquido corrosivo que daña los resortes y la placa electrónica. Cambia siempre las 4 u 8 pilas por un lote idéntico.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1288, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): clean intact battery compartment springs with fresh matched AA cells in scenario con pilas alcalinas o de litio en amazon, on a contemporary Scandinavian home office interior wood door, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon' (por que nunca mezclar pilas nuevas con usadas con pilas alcalinas o de litio en amazon) for puertasinllave.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a clean modern garage or studio corner with slate flooring, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía energética de baterías y emergencias: riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en amazon** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Cuando una cerradura digital empieza a pitar por batería baja y solo tienes dos pilas **AA** nuevas en el cajón, resulta muy tentador reemplazar únicamente las dos celdas más gastadas en un banco de cuatro u ocho. Ese atajo es la causa directa de la mayoría de portapilas sulfatados y placas electrónicas corroídas que inutilizan cerrojos como el **TEEHO TE002** o la **eufy Security Smart Lock C220**."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon"
+      "text": "Qué ocurre químicamente al mezclar pilas nuevas, usadas o de distinta marca"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía energética de baterías y emergencias: riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en amazon** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "En un compartimento en serie, todas las pilas soportan la misma corriente eléctrica que exige el motor al mover el pasador. Cuando las celdas nuevas mantienen **1.5 V** y una pila vieja cae a **0.9 V** o menos, las pilas fuertes terminan forzando el paso de corriente a través de la celda agotada en sentido inverso (carga inversa). Esa sobrecarga genera gas hidrógeno y eleva la presión interna hasta romper el sello de la pila débil, liberando hidróxido de potasio alcalino que oxida los resortes de acero y destruye las pistas de cobre. Si sospechas que las celdas se están agotando antes de tiempo, revisa [las 5 causas de descarga rápida](/baterias-autonomia-y-emergencias-sin-energia/por-que-se-descargan-rapido-las-pilas-en-cerraduras-digitales-antes-de-que-el-codigo-deje-de-responder/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Combinación en el portapilas",
+        "Efecto eléctrico inmediato",
+        "Riesgo físico para la cerradura"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Pilas nuevas + pilas usadas",
+          "Inversión de polaridad en la celda débil",
+          "Fuga ácida/alcalina y sulfatación de resortes"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Alcalinas + litio 1.5 V mezcladas",
+          "Desbalance de resistencia interna",
+          "Agotamiento desigual y fuga en la alcalina"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Marcas distintas de distinta fecha",
+          "Diferente capacidad en mAh real",
+          "Falsos avisos de batería baja y corte súbito"
         ]
-      ]
+      ],
+      "caption": "Riesgos de combinar celdas distintas en un portapilas de cerradura digital"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon"
+      "text": "Cómo actuar si ya encontraste polvo blanco o líquido en el compartimento"
     },
     {
-      "type": "steps",
+      "type": "ol",
       "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía energética de baterías y emergencias: riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en amazon: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
+        "Retira de inmediato todas las pilas usando guantes desechables y desecha el juego completo.",
+        "Limpia los resortes metálicos con un hisopo ligeramente humedecido en vinagre blanco o alcohol isopropílico para neutralizar el residuo alcalino.",
+        "Seca completamente el compartimento con un paño limpio antes de insertar celdas nuevas.",
+        "Si la corrosión alcanzó la tarjeta interna, verifica si conviene renovar el equipo o consultar el hub de [baterías y emergencias sin energía](/baterias-autonomia-y-emergencias-sin-energia/)."
       ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Nunca combines una pila alcalina con una de litio 1.5 V ni con una recargable NiMH 1.2 V en el mismo banco: cada química tiene una impedancia y curva de descarga incompatible. Consulta la comparativa completa entre [alcalinas, litio 1.5 V y NiMH 1.2 V](/baterias-autonomia-y-emergencias-sin-energia/pilas-alcalinas-vs-litio-1-5v-vs-recargables-nimh-1-2v-con-pilas-alcalinas-o-de-litio-en-amazon/).",
+      "title": "Prohibido mezclar químicas diferentes"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Compra el paquete completo en Amazon para cambiar todas las celdas a la vez"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "p",
+      "text": "Adquiere en Amazon cajas de **8, 12 o 24 pilas AA** de un mismo fabricante y lote (ya sean **alcalinas premium** o **litio de 1.5 V** resistentes al frío, como explicamos en el análisis de [comportamiento bajo cero](/baterias-autonomia-y-emergencias-sin-energia/comportamiento-de-las-pilas-en-temperaturas-bajo-cero-antes-de-que-el-codigo-deje-de-responder/)). Así garantizas que los **4 compartimentos** de tu **TEEHO TE001** o los **8 de tu eufy C220** trabajen en equilibrio perfecto; y si alguna vez te sorprende el agotamiento total, siempre puedes [apoyar una pila de 9 V en modelos clásicos](/baterias-autonomia-y-emergencias-sin-energia/como-usar-bateria-cuadrada-de-9v-en-contactos-inferiores-con-pilas-alcalinas-o-de-litio-en-amazon/) o usar el puerto USB-C."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Elige paquetes sellados de pilas alcalinas o de litio 1.5 V del mismo lote en las tarjetas de Amazon de esta página, o consulta al Asesor IA si notas residuos en el portapilas de tu cerradura."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Riesgo real de sulfatación y fugas ácidas al mezclar marcas o cargas distintas eligiendo las pilas correctas en Amazon si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo mezclar pilas de la misma marca si unas tienen solo un mes de uso?",
+      "a": "Sí, aunque parezcan funcionar bien, tienen distinta capacidad residual. Al mezclarse con celdas nuevas, las usadas llegarán antes a 0 V y sufrirán fuga química dentro del portapilas."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Se puede salvar una cerradura que ya tiene sulfatación en los contactos?",
+      "a": "Si el sulfato quedó solo en los resortes exteriores del portapilas, limpiarlo con vinagre blanco o alcohol isopropílico suele recuperar el contacto. Si penetró en la placa electrónica, la cerradura puede fallar de forma intermitente."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué tipo de pila AA tiene menor riesgo de fugas en cerraduras?",
+      "a": "Las pilas de litio de 1.5 V (como Energizer Ultimate Lithium) ofrecen garantía antifugas y no contienen electrolito alcalino líquido que corroa los resortes ante descargas profundas."
     }
   ],
   "related": [
-    "/baterias-autonomia-y-emergencias-sin-energia/",
-    "/baterias-autonomia-y-emergencias-sin-energia/que-hacer-si-el-motor-suena-lento-pero-aun-responde-el-teclado-en-videocerraduras-eufy-e330-y-s330/",
-    "/baterias-autonomia-y-emergencias-sin-energia/pilas-alcalinas-vs-litio-1-5v-vs-recargables-nimh-1-2v-en-casas-con-uso-familiar-diario/",
-    "/baterias-autonomia-y-emergencias-sin-energia/como-usar-el-puerto-usb-c-de-emergencia-con-powerbank-en-casas-con-uso-familiar-diario/"
+    "/baterias-autonomia-y-emergencias-sin-energia/por-que-se-descargan-rapido-las-pilas-en-cerraduras-digitales-antes-de-que-el-codigo-deje-de-responder/",
+    "/baterias-autonomia-y-emergencias-sin-energia/comportamiento-de-las-pilas-en-temperaturas-bajo-cero-antes-de-que-el-codigo-deje-de-responder/",
+    "/baterias-autonomia-y-emergencias-sin-energia/pilas-alcalinas-vs-litio-1-5v-vs-recargables-nimh-1-2v-con-pilas-alcalinas-o-de-litio-en-amazon/",
+    "/baterias-autonomia-y-emergencias-sin-energia/como-usar-bateria-cuadrada-de-9v-en-contactos-inferiores-con-pilas-alcalinas-o-de-litio-en-amazon/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/por-que-nunca-mezclar-pilas-nuevas-con-usadas-con-pilas-alcalinas-o-de-litio-en-amazon.webp"
 }

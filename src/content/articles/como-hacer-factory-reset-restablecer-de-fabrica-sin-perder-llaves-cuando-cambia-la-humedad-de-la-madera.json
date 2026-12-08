@@ -4,141 +4,126 @@
   "path": "/solucion-de-problemas-y-compra-en-amazon/como-hacer-factory-reset-restablecer-de-fabrica-sin-perder-llaves-cuando-cambia-la-humedad-de-la-madera/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como hacer factory reset restablecer de fabrica sin perder llaves cuando cambia la humedad de la madera",
   "title": "Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia",
-  "seoTitle": "Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia: diagnóstico técnico y soluciones prácticas: cómo ejecutar un factory reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia.",
-  "quickAnswer": "Para dominar Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia | puertasinllave.com",
+  "metaDescription": "Aprende a hacer un Factory Reset seguro en cerraduras TEEHO y eufy sin perder acceso por llaves físicas y cambia el código maestro de fábrica al instante.",
+  "excerpt": "Ejecuta un Factory Reset seguro en cerraduras TEEHO y eufy tras lluvias o desajustes, conserva tus llaves operativas y reemplaza el código maestro de fábrica al instante.",
+  "quickAnswer": "Para hacer un **Factory Reset** seguro cuando la puerta de madera sufrió cambios por humedad, mantén la puerta abierta con las **2 llaves físicas** a mano, retira la tapa trasera y sostén el botón **Reset/Sync durante 5 segundos** hasta oír la confirmación. Luego recalibra el giro del pasador y reemplaza de inmediato el código maestro por defecto (**12345678** en TEEHO o configuración en app eufy).",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1505, Three-quarter architectural entryway photograph (50mm lens): pressing recessed reset pinhole button inside battery compartment in scenario cuando cambia la humedad de la madera, on a sleek matte white modern apartment hallway door, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia' (como hacer factory reset restablecer de fabrica sin perder llaves cuando cambia la humedad de la madera) for puertasinllave.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a well-organized domestic utility area with natural plants nearby, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **diagnóstico técnico y soluciones prácticas: cómo ejecutar un factory reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Cuando la madera de una puerta exterior se dilata por lluvias continuas, muchos propietarios prueban ajustes sucesivos hasta desconfigurar la dirección de giro o acumular códigos fantasma en la memoria. Ejecutar un **Factory Reset** (restablecimiento de fábrica) devuelve la placa electrónica a cero, pero hacerlo sin un orden claro puede dejarte bloqueado fuera si no tomas precauciones previas."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia"
+      "text": "Preparativos indispensables antes de reiniciar la cerradura"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **diagnóstico técnico y soluciones prácticas: cómo ejecutar un factory reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Nunca inicies un borrado de fábrica con la puerta cerrada ni sin tener las **2 llaves mecánicas** a mano. En días de humedad, la dilatación del marco puede impedir que el cerrojo recalibre su recorrido automáticamente tras el reinicio. Verifica primero que el pasador entre y salga suave con la hoja cerrada; si notas roce, resuelve antes el [atasco por Lock Jammed](/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-en-cerraduras-eufy-c210-c220-y-e330/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Modelo de cerradura",
+        "Ubicación del botón Reset",
+        "Tiempo de pulsación",
+        "Código maestro de fábrica posterior"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "TEEHO TE001 / TE002",
+          "Orificio bajo la tapa interior de baterías",
+          "5 segundos (hasta 2 pitidos largos)",
+          "12345678 (cambiar inmediatamente)"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "TEEHO Smart + Gateway G2",
+          "Botón interior tras deslizar cubierta trasera",
+          "5 segundos o desvincular desde la app",
+          "Requiere nuevo emparejamiento en app"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "eufy C210 / C220 Wi-Fi",
+          "Botón Sync/Reset junto al compartimento AA",
+          "5 segundos hasta aviso de voz/pitido",
+          "Se configura nuevo PIN en app eufy Security"
         ]
-      ]
+      ],
+      "caption": "Procedimiento de Factory Reset y código maestro inicial por modelo"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia"
+      "text": "Paso a paso para restablecer y cambiar el código maestro por defecto"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Abre la puerta y retira la tapa trasera",
+          "text": "Deja la hoja completamente abierta y desliza la cubierta interior para acceder a las pilas AA y al botón Reset."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta diagnóstico técnico y soluciones prácticas: cómo ejecutar un factory reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Ejecuta el reinicio físico de 5 segundos",
+          "text": "Presiona el botón Reset con un clip o la herramienta incluida durante **5 segundos** continuos hasta escuchar la señal sonora de confirmación."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Calibra el sentido de apertura antes de programar",
+          "text": "Permite que el cerrojo extienda y retraiga el pasador para detectar si tu puerta abre hacia la izquierda o derecha. Si tranca invertido, revisa cómo corregir cuando [el cerrojo cierra al revés](/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-en-cerraduras-eufy-c210-c220-y-e330/)."
+        },
+        {
+          "name": "Sustituye el PIN maestro de fábrica al instante",
+          "text": "En **TEEHO TE002**, marca **12345678** + botón de candado y sigue la secuencia para grabar tu nuevo código maestro de 6 a 8 dígitos. En **eufy C220**, vincula de nuevo el equipo en la app y define el Admin PIN."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Dejar el código **12345678** activo tras un reinicio es el error más común de seguridad: cualquiera que conozca el manual del fabricante podría abrir o reprogramar tu puerta. Cámbialo antes de volver a cerrar la hoja, y si alguna vez olvidas la nueva clave, consulta cómo [recuperar el acceso tras olvidar el código maestro](/solucion-de-problemas-y-compra-en-amazon/como-recuperar-el-acceso-si-olvidaste-el-codigo-maestro-en-cerraduras-eufy-c210-c220-y-e330/).",
+      "title": "Seguridad inmediata tras el borrado de fábrica"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "h2",
+      "text": "Verificación final tras el reinicio en puerta de madera húmeda"
+    },
+    {
+      "type": "p",
+      "text": "Con el nuevo código maestro activo y dos usuarios de prueba grabados, cierra la puerta y prueba el bloqueo tanto desde el teclado exterior como con la llave mecánica. Si planeas ampliar funciones remotas o revisar más modelos compatibles con tu puerta, explora el [hub de guías técnicas y compra en Amazon](/solucion-de-problemas-y-compra-en-amazon/) para mantener tu instalación estable todo el año."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Necesitas una cerradura con gestión de códigos desde el celular para no depender de reinicios físicos? Consulta disponibilidad actual en las tarjetas de Amazon integradas o pregunta al Asesor IA del sitio."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo ejecutar un Factory Reset seguro y cambiar el código maestro por defecto cuando la puerta de madera se hincha por lluvia si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Al hacer Factory Reset se desconfiguran también las llaves físicas?",
+      "a": "No. Las llaves físicas mecánicas actúan sobre los pernos del cilindro exterior y funcionan de forma totalmente independiente de la memoria electrónica, por lo que seguirás abriendo la puerta igual antes, durante y después del reinicio."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Se borran las huellas y códigos de familiares al restablecer de fábrica?",
+      "a": "Sí. El restablecimiento de fábrica borra absolutamente todos los códigos de usuario, huellas digitales, registros de actividad local y vínculos con la aplicación móvil, dejando únicamente el código maestro por defecto hasta que configures uno nuevo."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿El Factory Reset borra la calibración del marco si luego cambio la cerradura?",
+      "a": "No es obligatorio, pero si vas a cambiar de marca o modelo tras un daño por humedad, puedes verificar primero versiones compatibles en Amazon EE. UU. para aprovechar los mismos orificios de 54 mm de la puerta."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-compra-en-amazon/",
-    "/solucion-de-problemas-y-compra-en-amazon/el-teclado-tactil-no-enciende-al-tocarlo-diagnostico-tras-un-cambio-de-pilas-o-corte-de-luz/",
-    "/solucion-de-problemas-y-compra-en-amazon/la-app-no-encuentra-la-cerradura-en-emparejamiento-tras-un-cambio-de-pilas-o-corte-de-luz/",
-    "/solucion-de-problemas-y-compra-en-amazon/como-comprar-cerraduras-digitales-en-amazon-estados-unidos-sin-errores-tras-un-cambio-de-pilas-o-corte-de-luz/"
+    "/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-en-cerraduras-eufy-c210-c220-y-e330/",
+    "/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-en-cerraduras-eufy-c210-c220-y-e330/",
+    "/solucion-de-problemas-y-compra-en-amazon/como-comprar-cerraduras-digitales-en-amazon-estados-unidos-sin-errores-en-cerraduras-eufy-c210-c220-y-e330/",
+    "/solucion-de-problemas-y-compra-en-amazon/como-recuperar-el-acceso-si-olvidaste-el-codigo-maestro-en-cerraduras-eufy-c210-c220-y-e330/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-hacer-factory-reset-restablecer-de-fabrica-sin-perder-llaves-cuando-cambia-la-humedad-de-la-madera.webp"
 }

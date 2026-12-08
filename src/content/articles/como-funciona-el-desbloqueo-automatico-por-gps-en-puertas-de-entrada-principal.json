@@ -4,141 +4,114 @@
   "path": "/formas-de-acceso-codigo-huella-y-llave/como-funciona-el-desbloqueo-automatico-por-gps-en-puertas-de-entrada-principal/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como funciona el desbloqueo automatico por gps en puertas de entrada principal",
   "title": "Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal",
-  "seoTitle": "Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal: guía operativa sobre métodos de apertura: cómo funciona el auto-unlock por geofencing al llegar con compras en las manos en puertas de entrada principal.",
-  "quickAnswer": "Para dominar Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal | puertasinllave.com",
+  "metaDescription": "Cómo funciona el desbloqueo automático por GPS (Auto-Unlock y geofencing) en puertas de entrada principal sin falsas aperturas. Guía técnica.",
+  "excerpt": "Aprende cómo funciona el Auto-Unlock por geofencing GPS y Bluetooth paso a paso, por qué no abre la puerta si ya estás dentro y qué ajustes exige tu celular.",
+  "quickAnswer": "El Auto-Unlock combina dos capas: una geocerca GPS de 100 a 200 metros que detecta cuando sales y regresas a casa, y un apretón de manos Bluetooth Low Energy a menos de 2 a 5 metros de la puerta. Así evita abrirse mientras estás dentro y destraba el cerrojo automáticamente cuando llegas con las manos ocupadas.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0938, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): person holding grocery bags while smart door unlocks via pocket phone in scenario en puertas de entrada principal, on a coastal beach house painted wood door under a shaded veranda, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal' (como funciona el desbloqueo automatico por gps en puertas de entrada principal) for puertasinllave.com, featuring equipment in arctic white with warm stone-gray details, on a matte dark-gray technical mat with measuring tools nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía operativa sobre métodos de apertura: cómo funciona el auto-unlock por geofencing al llegar con compras en las manos en puertas de entrada principal** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Llegar a la puerta principal cargando bolsas del mercado en ambas manos o sujetando la correa de una mascota hace incómodo incluso apoyar el dedo en el lector biométrico. Para resolver ese escenario nació el **Auto-Unlock** o desbloqueo automático por **geofencing** (perímetro GPS), una función presente en ecosistemas con app conectada que destraba el cerrojo justo cuando te acercas a la entrada sin tocar el teléfono ni el teclado; conoce todas las tecnologías sin llaves en nuestra guía de [formas de acceso: código, huella y llave](/formas-de-acceso-codigo-huella-y-llave/)."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal"
+      "text": "Cómo evita el geofencing que la puerta se abra sola mientras estás dentro"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía operativa sobre métodos de apertura: cómo funciona el auto-unlock por geofencing al llegar con compras en las manos en puertas de entrada principal** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "El miedo habitual es que el GPS se desvíe unos metros y destrabe la puerta mientras duermes en el sofá. Para impedirlo, el **Auto-Unlock** no abre por simple cercanía GPS: exige una secuencia de **doble validación**. Primero, tu celular debe detectar que saliste físicamente de una geocerca de **100 a 200 metros** alrededor de tu vivienda y regresaste a ella; recién entonces la app activa la búsqueda de proximidad por **Bluetooth Low Energy (BLE)**. Solo cuando el teléfono establece el apretón de manos cifrado a menos de **2 a 5 metros** de la puerta, envía la orden de apertura. Además, para evitar que la puerta quede abierta si luego no entras, conviene configurar correctamente el cierre posterior revisando la [diferencia entre bloqueo automático por tiempo y por sensor](/formas-de-acceso-codigo-huella-y-llave/diferencia-entre-bloqueo-automatico-por-tiempo-y-sensor-cuando-llegas-con-bolsas-o-mascotas/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Fase del trayecto",
+        "Tecnología que actúa",
+        "Estado de la cerradura"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Salida del hogar (> 150 m)",
+          "GPS / Wi-Fi de ubicación en segundo plano",
+          "Armado en modo Away; espera tu regreso"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Regreso al perímetro (< 150 m)",
+          "Geofencing despierta el escáner BLE de la app",
+          "Sigue cerrada; buscando señal Bluetooth cercana"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Frente a la puerta (2 a 5 m)",
+          "Apretón de manos Bluetooth cifrado con el cerrojo",
+          "Se desbloquea el pestillo automáticamente al instante"
         ]
-      ]
+      ],
+      "caption": "Etapas técnicas del desbloqueo automático por geofencing y Bluetooth"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal"
+      "text": "Requisitos en el celular para que el Auto-Unlock no falle al llegar"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Permite ubicación Siempre activa",
+          "text": "En iOS y Android debes autorizar el permiso de ubicación en \"Siempre\" y ubicación precisa para que la app detecte el cruce de la geocerca."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía operativa sobre métodos de apertura: cómo funciona el auto-unlock por geofencing al llegar con compras en las manos en puertas de entrada principal: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Desactiva el ahorro agresivo de batería",
+          "text": "Excluye la app de la cerradura de la optimización de batería en Android para que el sistema no cierre el proceso Bluetooth en segundo plano."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Mantén el Bluetooth encendido al salir",
+          "text": "Aunque el GPS detecte que llegaste a la cuadra, sin Bluetooth activo el teléfono no podrá completar la validación final frente a la puerta."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Cuándo conviene usar huella o teclado frente al Auto-Unlock"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "En edificios de departamentos donde el ascensor o el pasillo pasan justo detrás de tu puerta, el **geofencing** puede resultar menos predecible que en casas unifamiliares con entrada desde la calle. Asimismo, si en casa viven niños sin teléfono o adultos mayores, conviene evaluar [qué forma de acceso resulta más intuitiva para niños y adultos mayores](/formas-de-acceso-codigo-huella-y-llave/accesibilidad-sin-llaves-para-ninos-y-adultos-mayores-en-teeho-te002-y-eufy-c220/) antes de depender únicamente del celular.",
+      "title": "Precisión distinta en casas vs departamentos"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Revisa en las tarjetas de Amazon de esta página las cerraduras compatibles con app inteligente y Bluetooth/Wi-Fi, o consulta al Asesor IA cuál se adapta mejor a tu rutina de llegada."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo funciona el Auto-Unlock por geofencing al llegar con compras en las manos en puertas de entrada principal si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿La cerradura se abrirá sola mientras camino dentro de mi casa?",
+      "a": "No. La función exige primero detectar que saliste del perímetro GPS de 100 a 200 metros antes de habilitar una nueva apertura al regresar, evitando falsos desbloqueos mientras caminas por tu casa."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Necesito tener el Bluetooth encendido todo el tiempo para usar Auto-Unlock?",
+      "a": "Sí. El geovallado solo prepara la aplicación cuando vuelves al vecindario; el desbloqueo definitivo frente a la puerta requiere conexión Bluetooth Low Energy directa con el cerrojo."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿El Auto-Unlock gasta mucha batería del celular?",
+      "a": "El uso de geofencing nativo de iOS y Android consume muy poca energía porque aprovecha antenas celulares y redes Wi-Fi cercanas en lugar de mantener el GPS satelital encendido de forma continua."
     }
   ],
   "related": [
-    "/formas-de-acceso-codigo-huella-y-llave/",
-    "/formas-de-acceso-codigo-huella-y-llave/como-funciona-el-desbloqueo-automatico-por-gps-en-climas-humedos-o-muy-frios/",
-    "/formas-de-acceso-codigo-huella-y-llave/apple-homekey-nfc-como-abrir-con-reloj-o-celular-en-climas-humedos-o-muy-frios/",
-    "/formas-de-acceso-codigo-huella-y-llave/cuantas-huellas-y-tarjetas-nfc-permite-registrar-en-climas-humedos-o-muy-frios/"
+    "/formas-de-acceso-codigo-huella-y-llave/por-que-falla-la-huella-en-dedos-secos-humedos-o-mayores-cuando-llegas-con-bolsas-o-mascotas/",
+    "/formas-de-acceso-codigo-huella-y-llave/como-funciona-el-desbloqueo-automatico-por-gps-cuando-llegas-con-bolsas-o-mascotas/",
+    "/formas-de-acceso-codigo-huella-y-llave/diferencia-entre-bloqueo-automatico-por-tiempo-y-sensor-cuando-llegas-con-bolsas-o-mascotas/",
+    "/formas-de-acceso-codigo-huella-y-llave/accesibilidad-sin-llaves-para-ninos-y-adultos-mayores-cuando-llegas-con-bolsas-o-mascotas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-funciona-el-desbloqueo-automatico-por-gps-en-puertas-de-entrada-principal.webp"
 }

@@ -4,141 +4,113 @@
   "path": "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-bluetooth-local-y-wifi-a-distancia-en-departamentos-con-paredes-de-concreto/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "diferencia entre bluetooth local y wifi a distancia en departamentos con paredes de concreto",
   "title": "Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos",
-  "seoTitle": "Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos: guía técnica de conectividad remota y puentes: por qué bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos.",
-  "quickAnswer": "Para dominar Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos | puertasinllave.com",
+  "metaDescription": "Diferencia entre Bluetooth local (8 m) y Wi-Fi remoto en departamentos con muros de concreto. Descubre qué cerraduras eufy y TEEHO abren desde otra ciudad.",
+  "excerpt": "Entiende por qué el Bluetooth de una cerradura solo alcanza 8 metros —y menos tras concreto armado— y qué hardware necesitas para abrir tu departamento desde otra ciudad.",
+  "quickAnswer": "El **Bluetooth Low Energy** solo alcanza **8 a 10 metros** en espacio abierto y cae a **3–5 metros** tras muros de **concreto armado**. Para abrir tu departamento desde otra ciudad necesitas Wi-Fi integrado (**eufy C220** o **C210**) o una cerradura Bluetooth con puente enchufado (**TEEHO + Gateway G2**).",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0844, Side-edge door profile photograph showing deadbolt latch and thickness: smartphone Bluetooth icon range vs cloud Wi-Fi connection in scenario en departamentos con paredes de concreto, on a contemporary Scandinavian home office interior wood door, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos' (diferencia entre bluetooth local y wifi a distancia en departamentos con paredes de concreto) for puertasinllave.com, featuring equipment in warm sand beige with matte black hardware, in a clean modern garage or studio corner with slate flooring, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía técnica de conectividad remota y puentes: por qué bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "En un departamento de construcción sólida con **paredes de concreto armado**, es habitual que tu teléfono pierda conexión **Bluetooth** con la cerradura apenas cruzas el pasillo hacia el dormitorio o bajas al lobby del edificio. Esta limitación física explica por qué muchos compradores descubren tarde que una cerradura únicamente Bluetooth no permite abrir a distancia cuando están en la oficina o de viaje."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos"
+      "text": "Por qué Bluetooth Low Energy se detiene a los 8 metros en concreto"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía técnica de conectividad remota y puentes: por qué bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "El protocolo **Bluetooth Low Energy (BLE)** opera en la banda de **2.4 GHz** con una potencia de transmisión diminuta (generalmente entre **0 y +4 dBm**) pensada para ahorrar baterías. En espacio abierto alcanza **8 a 10 metros**, pero un muro estructural de concreto con varilla de acero reduce ese radio efectivo a **3 o 5 metros**. Por eso, modelos como **TEEHO Smart Door Lock** en modo nativo solo responden desde la app cuando estás parado frente al umbral; para romper esa barrera necesitas consultar nuestra sección de [control desde el celular, Wi-Fi y puentes](/control-desde-el-celular-wifi-y-puentes/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Tecnología de enlace",
+        "Alcance típico tras concreto",
+        "Permite abrir desde otra ciudad",
+        "Hardware necesario en casa"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Bluetooth directo (BLE)",
+          "3 a 5 metros (máx. 8–10 m abierto)",
+          "No, solo presencial o en puerta",
+          "Ninguno (solo app en el celular)"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Bluetooth + Puente Gateway G2",
+          "Global vía internet (puente a < 5 m)",
+          "Sí, desde cualquier país",
+          "Gateway G2 enchufado + router Wi-Fi"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Wi-Fi integrado (eufy C220 / C210)",
+          "Global vía internet (enlazado a router)",
+          "Sí, sin puentes adicionales",
+          "Router Wi-Fi 2.4 GHz en el departamento"
         ]
-      ]
+      ],
+      "caption": "Alcance real y requisitos de hardware entre Bluetooth local y Wi-Fi remoto"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía técnica de conectividad remota y puentes: por qué bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Qué hace falta exactamente para abrir desde otra ciudad"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Cerradura con Wi-Fi nativo**: modelos como **eufy Security Smart Lock C220** o **eufy C210** se conectan directo al router de tu departamento y permiten generar códigos o desbloquear desde cualquier país sin pagar mensualidades.",
+        "**Cerradura Bluetooth + Gateway G2**: si eliges la **TEEHO Smart Door Lock**, debes enchufar el **Gateway G2** en un tomacorriente cercano a la puerta para que traduzca la señal Bluetooth hacia tu Wi-Fi.",
+        "**Ecosistema Matter / Thread**: algunas cerraduras recientes usan un *Border Router* (como Apple TV 4K o HomePod mini) para actuar de puente permanente; puedes ver cómo operan en nuestra guía de [Matter y Thread en cerraduras modernas](/control-desde-el-celular-wifi-y-puentes/como-funciona-matter-y-thread-en-cerraduras-modernas-en-casas-grandes-de-dos-o-tres-pisos/)."
       ]
     },
     {
+      "type": "h2",
+      "text": "Errores frecuentes en departamentos de concreto al elegir conectividad"
+    },
+    {
+      "type": "p",
+      "text": "Un error clásico es comprar **TEEHO TE002** o **TEEHO TE001** pensando que tienen app remota, cuando son cerraduras **100 % offline** (huella en **0.3 segundos** y teclado PIN sin radio). Otro fallo común en departamentos estrechos es enchufar el puente detrás de la nevera o en el cuarto de lavado tras dos muros gruesos; revisa [dónde enchufar el Gateway G2 para señal estable](/control-desde-el-celular-wifi-y-puentes/donde-enchufar-el-puente-gateway-g2-para-senal-estable-en-casas-grandes-de-dos-o-tres-pisos/) antes de instalarlo. Si prefieres cero cables intermedios en el pasillo, el Wi-Fi integrado de **eufy** simplifica el montaje."
+    },
+    {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "La potencia Bluetooth de tu smartphone no determina el alcance: aunque tengas el teléfono más reciente del mercado, la antena y la potencia limitada del cerrojo fijan el tope físico en unos 8 metros en línea recta.",
+      "title": "Mito sobre el alcance del celular"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Compara las opciones con Wi-Fi integrado (**eufy C220**, **C210**) y modelos con puente (**TEEHO + Gateway G2**) en las tarjetas de Amazon de esta página, o consulta al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Por qué Bluetooth solo abre a 8 metros y qué hace falta para abrir desde otra ciudad en departamentos con muros gruesos si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo añadir un Gateway G2 después a una TEEHO TE001 o TE002?",
+      "a": "No. Aunque ambos modelos ofrecen excelente calidad, tanto TEEHO TE001 como TE002 carecen de chip Bluetooth y Wi-Fi. No pueden vincularse a ningún Gateway G2; funcionan exclusivamente de forma local mediante código PIN, huella (TE002) y llave física."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "Si me quedo sin celular o se apaga la batería del teléfono, ¿puedo entrar al departamento?",
+      "a": "Sí. Incluso sin conexión Bluetooth ni Wi-Fi remota, las cerraduras TEEHO Smart y eufy permiten seguir usando huellas, códigos PIN ya guardados y llaves mecánicas de emergencia sin ningún problema."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Es mejor Wi-Fi integrado o Bluetooth con Gateway G2 en un departamento pequeño?",
+      "a": "Las soluciones con Wi-Fi integrado (eufy C210/C220) responden algo más rápido porque eliminan el salto Bluetooth del puente, aunque consumen algo más de batería frente a un sistema que delega el Wi-Fi a un Gateway G2 enchufado."
     }
   ],
   "related": [
-    "/control-desde-el-celular-wifi-y-puentes/",
-    "/control-desde-el-celular-wifi-y-puentes/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-en-departamentos-con-paredes-de-concreto/",
-    "/control-desde-el-celular-wifi-y-puentes/apertura-remota-de-emergencia-para-entregas-y-visitas-en-departamentos-con-paredes-de-concreto/",
-    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-bluetooth-local-y-wifi-a-distancia-para-controlar-alquileres-desde-el-extranjero/"
+    "/control-desde-el-celular-wifi-y-puentes/donde-enchufar-el-puente-gateway-g2-para-senal-estable-en-casas-grandes-de-dos-o-tres-pisos/",
+    "/control-desde-el-celular-wifi-y-puentes/como-funciona-matter-y-thread-en-cerraduras-modernas-en-casas-grandes-de-dos-o-tres-pisos/",
+    "/control-desde-el-celular-wifi-y-puentes/integracion-con-alexa-google-home-y-rutinas-de-voz-en-casas-grandes-de-dos-o-tres-pisos/",
+    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-chime-wifi-eufy-y-gateway-g2-generico-en-casas-grandes-de-dos-o-tres-pisos/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/diferencia-entre-bluetooth-local-y-wifi-a-distancia-en-departamentos-con-paredes-de-concreto.webp"
 }

@@ -4,141 +4,118 @@
   "path": "/formas-de-acceso-codigo-huella-y-llave/apple-homekey-nfc-como-abrir-con-reloj-o-celular-para-oficinas-y-consultorios-privados/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "apple homekey nfc como abrir con reloj o celular para oficinas y consultorios privados",
   "title": "Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos",
-  "seoTitle": "Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos: guía operativa sobre métodos de apertura: cómo funciona apple homekey para abrir tocando con iphone o apple watch sin batería en oficinas y consultorios compartidos.",
-  "quickAnswer": "Para dominar Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos | puertasinllave.com",
+  "metaDescription": "Cómo funciona Apple HomeKey por NFC para abrir oficinas y consultorios con iPhone o Apple Watch sin batería. Requisitos, Modo Express y seguridad.",
+  "excerpt": "Descubre cómo funciona Apple HomeKey por NFC en iPhone y Apple Watch para abrir tu oficina con un toque, incluso durante las horas posteriores a quedarse sin batería.",
+  "quickAnswer": "Apple HomeKey emplea tecnología **NFC a 13.56 MHz** en Wallet para desbloquear la puerta al acercar el iPhone o Apple Watch sin abrir aplicaciones. Con el **Modo Express** activo, la reserva de energía del teléfono permite seguir abriendo hasta **5 horas** después de agotarse la batería, sin necesidad de conexión a internet.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1017, Three-quarter architectural entryway photograph (50mm lens): tapping smartwatch against NFC zone of smart lock in scenario para oficinas y consultorios privados, on an anthracite gray steel security condo door with clean threshold, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos' (apple homekey nfc como abrir con reloj o celular para oficinas y consultorios privados) for puertasinllave.com, featuring equipment in olive sage green with anodized silver accents, on a light terrazzo surface in a contemporary living space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía operativa sobre métodos de apertura: cómo funciona apple homekey para abrir tocando con iphone o apple watch sin batería en oficinas y consultorios compartidos** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Entrar al consultorio con el maletín médico y un café en la mano mientras tu iPhone marca 0 % de batería ya no te obliga a buscar llaves en el fondo del bolso. Gracias a la tecnología **Apple HomeKey**, basta con acercar la parte superior del teléfono o el **Apple Watch** al lector de la cerradura para escuchar el pestillo retraerse al instante. Integrar este estándar dentro de tus [formas de acceso sin llave](/formas-de-acceso-codigo-huella-y-llave/) simplifica la rutina diaria en oficinas donde todo el equipo trabaja con ecosistema Apple."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos"
+      "text": "Reserva de energía NFC: cómo abre incluso con el teléfono apagado"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía operativa sobre métodos de apertura: cómo funciona apple homekey para abrir tocando con iphone o apple watch sin batería en oficinas y consultorios compartidos** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Apple HomeKey utiliza comunicación de campo cercano (**NFC a 13.56 MHz**) vinculada a la app Wallet y al chip Secure Element del dispositivo. Cuando habilitas el **Modo Express** en tu llave digital, no necesitas desbloquear la pantalla con Face ID ni Touch ID para entrar; además, el chip NFC conserva una reserva de energía mínima que sigue operativa hasta **cinco horas** después de que el iPhone se apague por batería agotada. A diferencia de gestionar múltiples [huellas o tarjetas NFC físicas](/formas-de-acceso-codigo-huella-y-llave/cuantas-huellas-y-tarjetas-nfc-permite-registrar-para-familias-con-ninos-y-mayores/) que se pueden extraviar, aquí tu reloj funciona como credencial intransferible. Si además llegas temprano antes que tus colegas, el proceso es completamente discreto si combinaste el panel con el [modo silencioso para horarios tempranos](/formas-de-acceso-codigo-huella-y-llave/que-es-el-modo-silencioso-para-llegar-de-madrugada-para-familias-con-ninos-y-mayores/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Modo en Apple Wallet",
+        "Requiere Face ID / código",
+        "Funciona sin batería en iPhone",
+        "Uso recomendado en consultorio"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Modo Express activado",
+          "No; apertura por toque directo",
+          "Sí, hasta ~5 horas tras apagarse",
+          "Entrada principal para socios y personal fijo"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Modo Express desactivado",
+          "Sí; exige autenticación biométrica previa",
+          "No disponible con teléfono apagado",
+          "Despachos con archivos confidenciales o farmacia interna"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Apple Watch emparejado",
+          "No, mientras el reloj esté desbloqueado en la muñeca",
+          "No aplica si el reloj aún tiene carga independiente",
+          "Acceso manos libres al cargar cajas o equipos"
         ]
-      ]
+      ],
+      "caption": "Opciones de configuración de Apple HomeKey para oficinas y despachos"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos"
+      "text": "Pasos para configurar HomeKey y compartir llaves digitales con socios"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Vincula la cerradura compatible a la app Casa de Apple",
+          "text": "Escanea el código de configuración HomeKit durante la instalación inicial para que la llave virtual aparezca automáticamente en Apple Wallet."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía operativa sobre métodos de apertura: cómo funciona apple homekey para abrir tocando con iphone o apple watch sin batería en oficinas y consultorios compartidos: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Activa el Modo Express en los ajustes de la llave",
+          "text": "Entra en Wallet, selecciona la tarjeta de tu oficina y habilita el acceso exprés para abrir sin tocar botones ni mirar la pantalla."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Invita a colaboradores desde Casa o asigna códigos de respaldo",
+          "text": "Comparte el acceso HomeKey con colegas que usen iPhone, y mantén códigos PIN individuales para asistentes o personal de limpieza que utilice Android."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Compatibilidad mixta si parte del equipo usa teléfonos Android"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Apple HomeKey es exclusivo de iPhone (XS o posterior con iOS 15+) y Apple Watch (Series 4 o superior). Si en tu consultorio trabajan personas con Android, elige una cerradura que combine HomeKey o app nativa con teclado PIN y huella, como **eufy C220**, para no dejar fuera a nadie.",
+      "title": "Solución híbrida para equipos con iOS y Android"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta disponibilidad, compatibilidad y especificaciones actualizadas de cerraduras con ecosistema móvil y teclado táctil en las tarjetas de Amazon de esta página, o pregúntale al Asesor IA qué modelo se adapta mejor a los dispositivos de tu oficina."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo funciona Apple HomeKey para abrir tocando con iPhone o Apple Watch sin batería en oficinas y consultorios compartidos si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Funciona de verdad Apple HomeKey si mi iPhone se apagó por falta de batería?",
+      "a": "Sí. Mientras no hayas apagado manualmente el iPhone por completo, la reserva de energía del chip NFC permite usar llaves en Modo Express durante aproximadamente **cinco horas** tras el apagado automático por batería baja."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Necesito conexión a internet o Wi-Fi en el consultorio para abrir con Apple HomeKey?",
+      "a": "No. El NFC trabaja a menos de **4 centímetros** de distancia y se alimenta en el momento del contacto. Aunque no tengas cobertura celular ni Wi-Fi en el pasillo del edificio, la puerta abrirá al instante."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué ocurre si un empleado pierde su iPhone o deja de trabajar en la oficina?",
+      "a": "Desde la app Casa puedes revocar inmediatamente el acceso de cualquier colaborador en tiempo real, eliminando su llave de Apple Wallet sin tener que cambiar bombines ni reprogramar las llaves de los demás socios."
     }
   ],
   "related": [
-    "/formas-de-acceso-codigo-huella-y-llave/",
-    "/formas-de-acceso-codigo-huella-y-llave/apple-homekey-nfc-como-abrir-con-reloj-o-celular-combinando-doble-metodo-por-seguridad/",
-    "/formas-de-acceso-codigo-huella-y-llave/cuantas-huellas-y-tarjetas-nfc-permite-registrar-combinando-doble-metodo-por-seguridad/",
-    "/formas-de-acceso-codigo-huella-y-llave/diferencia-entre-bloqueo-automatico-por-tiempo-y-sensor-combinando-doble-metodo-por-seguridad/"
+    "/formas-de-acceso-codigo-huella-y-llave/cuantas-huellas-y-tarjetas-nfc-permite-registrar-para-familias-con-ninos-y-mayores/",
+    "/formas-de-acceso-codigo-huella-y-llave/compatibilidad-de-cilindros-con-tu-llave-antigua-rekey-para-familias-con-ninos-y-mayores/",
+    "/formas-de-acceso-codigo-huella-y-llave/que-es-el-modo-silencioso-para-llegar-de-madrugada-para-familias-con-ninos-y-mayores/",
+    "/formas-de-acceso-codigo-huella-y-llave/teclado-fisico-retroiluminado-vs-pantalla-tactil-bajo-sol-en-climas-humedos-o-muy-frios/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/apple-homekey-nfc-como-abrir-con-reloj-o-celular-para-oficinas-y-consultorios-privados.webp"
 }

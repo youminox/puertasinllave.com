@@ -4,141 +4,118 @@
   "path": "/control-desde-el-celular-wifi-y-puentes/como-compartir-acceso-de-administrador-con-coanfitriones-para-controlar-alquileres-desde-el-extranjero/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como compartir acceso de administrador con coanfitriones para controlar alquileres desde el extranjero",
   "title": "Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero",
-  "seoTitle": "Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero: guía técnica de conectividad remota y puentes: cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero.",
-  "quickAnswer": "Para dominar Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero | puertasinllave.com",
+  "metaDescription": "Aprende a dar acceso de coanfitrión o pareja en la app de tu cerradura digital sin compartir tu contraseña mientras gestionas desde el extranjero.",
+  "excerpt": "Cómo delegar el control remoto de tu cerradura digital a coanfitriones, familiares o personal de limpieza sin entregar tu contraseña principal ni perder el control de auditoría.",
+  "quickAnswer": "Para compartir el control de tu cerradura sin entregar tu contraseña, utiliza la función \"Compartir dispositivo\" o \"Administradores autorizados\" en apps como eufy Security o TTLock. Cada coanfitrión usa su propio correo, mantiene un historial de acciones individualizado y puedes revocar sus permisos al instante desde cualquier país.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0866, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): inviting co-host family member inside smart lock mobile app in scenario para controlar alquileres desde el extranjero, on a coastal beach house painted wood door under a shaded veranda, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero' (como compartir acceso de administrador con coanfitriones para controlar alquileres desde el extranjero) for puertasinllave.com, featuring equipment in arctic white with warm stone-gray details, inside a bright contemporary apartment with minimalist decor, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía técnica de conectividad remota y puentes: cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Entregar tu usuario y contraseña principal al encargado de limpieza, a un socio o a tu pareja es uno de los errores más frecuentes al administrar propiedades a distancia. Si esa relación cambia o necesitas revocar permisos, tendrías que reconfigurar toda la casa; por suerte, las plataformas modernas permiten delegar roles granulares."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero"
-    },
-    {
-      "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía técnica de conectividad remota y puentes: cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Niveles de permisos disponibles en las apps más usadas"
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Nivel de acceso",
+        "Qué puede hacer el invitado",
+        "Revocación instantánea",
+        "Plataformas compatibles"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Administrador / Coanfitrión completo",
+          "Crear/borrar códigos, ver historial y abrir remoto",
+          "Sí, desde la cuenta propietaria",
+          "eufy Security, TTLock, Tuya"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Acceso programado (Limpieza / Mantenimiento)",
+          "Abrir por app o PIN solo en días y horas fijados",
+          "Automática al vencer o manual",
+          "eufy C220/C210, TEEHO + G2"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Huésped o visitante temporal",
+          "Abrir únicamente con su PIN o llave Bluetooth temporal",
+          "Automática tras el check-out",
+          "Airbnb integrado (eufy) / TTLock"
         ]
-      ]
+      ],
+      "caption": "Roles de acceso delegable sin compartir credenciales maestras"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero"
+      "text": "Pasos para invitar a un coanfitrión o pareja de forma segura"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Crea cuentas independientes para cada persona",
+          "text": "Pide a tu coanfitrión o pareja que descargue la app (**eufy Security** o **TTLock**) y registre su propio correo electrónico con autenticación en dos pasos."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía técnica de conectividad remota y puentes: cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Envía la invitación desde \"Compartir dispositivo\" o \"Administradores autorizados\"",
+          "text": "En la configuración de tu cerradura, selecciona añadir miembro o administrador autorizado ingresando su correo registrado, eligiendo el rol exacto (**Admin** o **Residente/Miembro**)."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Audita el registro de actividad individualizado",
+          "text": "Una vez aceptada la invitación, cada apertura remota o código creado quedará etiquetado con el nombre de quien ejecutó la acción."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca compartas el **código maestro de programación física** (el usado en el teclado de modelos como **TEEHO TE002**) con personal externo; resérvalo exclusivamente para ti y asigna PINs independientes a cada trabajador para saber exactamente quién entró y a qué hora.",
+      "title": "Regla de oro para el código maestro físico"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "h2",
+      "text": "Control operativo y trazabilidad entre varios países"
+    },
+    {
+      "type": "p",
+      "text": "Separar las cuentas de administrador protege tu propiedad y te permite delegar emergencias si te encuentras en un vuelo sin cobertura. Para perfeccionar tu flujo remoto, visita nuestro [hub de control remoto y puentes](/control-desde-el-celular-wifi-y-puentes/), configura [notificaciones en tiempo real](/control-desde-el-celular-wifi-y-puentes/notificaciones-en-tiempo-real-cuando-abren-la-puerta-para-ahorrar-bateria-sin-perder-alertas/) diferenciadas por usuario y compara las opciones de hardware como el [Chime Wi-Fi de eufy frente al Gateway G2](/control-desde-el-celular-wifi-y-puentes/diferencia-entre-chime-wifi-eufy-y-gateway-g2-generico-con-iphone-apple-tv-y-android/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta la disponibilidad actual de **eufy C220**, **eufy C210** y **TEEHO con Gateway G2** en las tarjetas de Amazon de esta página, o pregunta a nuestro **Asesor IA** qué plataforma gestiona mejor múltiples propiedades con coanfitriones."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo dar acceso de coanfitrión o pareja en la app sin compartir tu contraseña para gestionar propiedades desde el extranjero si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo revocar el acceso de un coanfitrión desde otro país al instante?",
+      "a": "Sí. Tanto en eufy Security como en TTLock puedes eliminar a un administrador autorizado o miembro desde tu teléfono en cualquier momento; su acceso remoto y local queda bloqueado en cuestión de segundos."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Puedo ver si abrió la puerta mi pareja o el encargado de limpieza?",
+      "a": "La mayoría de apps muestran el nombre o correo del usuario que activó el desbloqueo remoto, y cada código PIN o huella asignada se registra de forma independiente en el historial de eventos."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Un coanfitrión invitado puede borrarme a mí como propietario?",
+      "a": "Por seguridad, el dueño principal mantiene la potestad exclusiva de eliminar la cerradura de la cuenta o restablecerla de fábrica, evitando que un coanfitrión pueda desvincular el dispositivo."
     }
   ],
   "related": [
-    "/control-desde-el-celular-wifi-y-puentes/",
-    "/control-desde-el-celular-wifi-y-puentes/integracion-con-alexa-google-home-y-rutinas-de-voz-en-casas-grandes-de-dos-o-tres-pisos/",
-    "/control-desde-el-celular-wifi-y-puentes/cuanto-ancho-de-banda-y-datos-consume-una-cerradura-wifi-en-casas-grandes-de-dos-o-tres-pisos/",
-    "/control-desde-el-celular-wifi-y-puentes/como-compartir-acceso-de-administrador-con-coanfitriones-en-casas-grandes-de-dos-o-tres-pisos/"
+    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-chime-wifi-eufy-y-gateway-g2-generico-con-iphone-apple-tv-y-android/",
+    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-bluetooth-local-y-wifi-a-distancia-para-ahorrar-bateria-sin-perder-alertas/",
+    "/control-desde-el-celular-wifi-y-puentes/como-afecta-el-wifi-integrado-al-consumo-de-pilas-para-ahorrar-bateria-sin-perder-alertas/",
+    "/control-desde-el-celular-wifi-y-puentes/notificaciones-en-tiempo-real-cuando-abren-la-puerta-para-ahorrar-bateria-sin-perder-alertas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-compartir-acceso-de-administrador-con-coanfitriones-para-controlar-alquileres-desde-el-extranjero.webp"
 }

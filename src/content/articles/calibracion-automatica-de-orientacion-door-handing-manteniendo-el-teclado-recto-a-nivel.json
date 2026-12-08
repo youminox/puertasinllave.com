@@ -4,141 +4,109 @@
   "path": "/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-manteniendo-el-teclado-recto-a-nivel/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "calibracion automatica de orientacion door handing manteniendo el teclado recto a nivel",
   "title": "Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto",
-  "seoTitle": "Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto: manual técnico de montaje e instalación: cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto.",
-  "quickAnswer": "Para dominar Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto | puertasinllave.com",
+  "metaDescription": "Cómo hacer la calibración automática de orientación (door handing) en cerraduras TEEHO y eufy manteniendo el teclado recto a nivel sin errores del motor.",
+  "excerpt": "Ejecuta la calibración automática de orientación izquierda/derecha en cerraduras TEEHO y eufy asegurando el teclado recto a nivel y evitando lecturas invertidas del motor.",
+  "quickAnswer": "La calibración automática de orientación (door handing) enseña a tu cerradura TEEHO o eufy si la puerta abre a izquierda o derecha. Debes ejecutarla siempre con la puerta abierta, el pasador retraído, pilas alcalinas nuevas y el teclado exterior recto a nivel para que el motor mida el recorrido real sin falsos bloqueos.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1153, Three-quarter architectural entryway photograph (50mm lens): smart lock bolt cycling automatically during door handing calibration in scenario manteniendo el teclado recto a nivel, on a sunlit mudroom entry door leading from a residential garage, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto' (calibracion automatica de orientacion door handing manteniendo el teclado recto a nivel) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, in a well-organized domestic utility area with natural plants nearby, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual técnico de montaje e instalación: cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Terminaste de atornillar tu **TEEHO TE002** o **eufy C210**, colocas las pilas y al pulsar el botón de bloqueo el pasador intenta girar hacia el lado equivocado, golpeando el tope interno con un chasquido metálico. Eso ocurre cuando la cerradura aún no sabe si las bisagras de tu puerta están a la izquierda o a la derecha, o cuando el teclado exterior quedó ligeramente inclinado y frena el ciclo inicial de reconocimiento."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto"
+      "text": "Qué es el door handing y por qué exige teclado nivelado"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual técnico de montaje e instalación: cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
+      "text": "La calibración automática de orientación (**door handing**) es el proceso mediante el cual el microcontrolador mide el sentido de giro necesario para extender y retraer el cerrojo por completo. Para que los sensores de corriente del motor lean el final de carrera real y no un falso atascamiento, el teclado debe estar perfectamente recto a nivel y la varilla plana debe moverse libremente. Recuerda siempre seguir el [orden de ensamble con la puerta abierta](/instalacion-paso-a-paso-y-ajustes-de-puerta/orden-de-ensamble-con-la-puerta-siempre-abierta-en-modelos-teeho-te001-y-te002/) y, si vienes de retirar un herraje previo, revisar [cómo desinstalar la cerradura anterior sin dañar la pintura](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-desinstalar-cerradura-anterior-sin-danar-la-pintura-en-modelos-teeho-te001-y-te002/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Modelo de referencia",
+        "Cómo se inicia la detección",
+        "Qué debes observar al terminar"
+      ],
+      "rows": [
+        [
+          "TEEHO TE001 / TE002",
+          "Insertar la 4.ª pila manteniendo pulsado Reset o tras el primer bloqueo con puerta abierta",
+          "El pasador sale y entra solo una vez sin pitidos de error"
+        ],
+        [
+          "eufy Smart Lock C210 / C220",
+          "Desde la app eufy Security en Ajustes > Calibración de cerradura tras emparejar",
+          "Indicador verde y estado \"Cerrado/Abierto\" coincidiendo con la posición real"
+        ]
+      ],
+      "caption": "Secuencia de calibración automática según marca del catálogo"
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para ejecutar la detección sin errores de lectura"
+    },
+    {
+      "type": "p",
+      "text": "Antes de iniciar la rutina electrónica, comprueba manualmente que la mariposa interior gire suave y que los tornillos no hayan sido forzados con herramientas eléctricas; si quieres saber más sobre el apriete correcto en gama alta, mira [por qué instalar modelos eufy solo con destornillador manual](/instalacion-paso-a-paso-y-ajustes-de-puerta/por-que-instalar-solo-con-destornillador-manual-en-modelos-eufy-c210-c220-y-e330/). Luego procede así:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Deja la puerta completamente abierta y el pestillo **retraído** dentro del canto.",
+        "Asegúrate de que el teclado exterior esté recto y sin holguras contra la cara de la puerta.",
+        "Coloca las **4 pilas AA** alcalinas nuevas (o la batería recargable en eufy según modelo) y activa el reset o el asistente de calibración.",
+        "Espera a que el motor complete el recorrido completo de salida y retorno antes de tocar la mariposa o cerrar la puerta."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué hacer si la app marca \"Bloqueado\" cuando la puerta está abierta"
+    },
+    {
+      "type": "p",
+      "text": "Si la orientación quedó invertida, saca una pila, gira la mariposa para retraer el pasador, vuelve a colocarla manteniendo el botón **Reset** durante **5 segundos** y repite la calibración. Una vez calibrada con la puerta abierta, cierra la hoja y comprueba si entra suave en el marco; si notas roce, revisa [cómo alinear el recibidor metálico](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-alinear-el-recibidor-strike-plate-si-el-pasador-roza-en-modelos-teeho-te001-y-te002/) o vuelve al [índice de instalación y ajustes](/instalacion-paso-a-paso-y-ajustes-de-puerta/)."
     },
     {
       "type": "callout",
       "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
-    },
-    {
-      "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto",
-      "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
-      ],
-      "rows": [
-        [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
-        ],
-        [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
-        ],
-        [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Procedimiento recomendado: Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual técnico de montaje e instalación: cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "text": "Nunca utilices pilas de zinc-carbón económicas ni mezcles pilas usadas con nuevas durante el door handing: una caída de voltaje en el pico de arranque del motor hace que la cerradura grabe un recorrido incompleto.",
+      "title": "Exigencia eléctrica en la primera calibración"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Buscas una cerradura con calibración guiada desde el celular como la eufy C210 o prefieres la autonomía sin app de la TEEHO TE002? Consulta al Asesor IA o revisa disponibilidad actual en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo ejecutar la detección automática de puerta izquierda/derecha tras instalar garantizando que el teclado quede recto si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Tengo que repetir la calibración si desmonté el teclado para enderezarlo?",
+      "a": "Sí. Si cambias el pestillo, desmontas la placa interior para nivelar el teclado o haces un restablecimiento de fábrica, debes volver a ejecutar el door handing con la puerta abierta para que grabe el nuevo recorrido."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Cómo sé si la detección automática falló?",
+      "a": "En los modelos TEEHO, si el door handing falla, suele escucharse una serie rápida de pitidos y el LED parpadea en rojo, indicando que el motor encontró resistencia antes de alcanzar el tope."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué hago si la puerta abre hacia afuera en lugar de hacia adentro?",
+      "a": "Puedes forzar una nueva calibración manteniendo presionado el botón Reset mientras insertas la última pila, o desde la configuración del dispositivo en la aplicación eufy Security."
     }
   ],
   "related": [
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/calibracion-automatica-de-orientacion-door-handing-antes-de-poner-la-tapa-de-baterias/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-alinear-el-recibidor-strike-plate-si-el-pasador-roza-antes-de-poner-la-tapa-de-baterias/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-antes-de-poner-la-tapa-de-baterias/"
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-alinear-el-recibidor-strike-plate-si-el-pasador-roza-en-modelos-teeho-te001-y-te002/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/orden-de-ensamble-con-la-puerta-siempre-abierta-en-modelos-teeho-te001-y-te002/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-desinstalar-cerradura-anterior-sin-danar-la-pintura-en-modelos-teeho-te001-y-te002/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/por-que-instalar-solo-con-destornillador-manual-en-modelos-eufy-c210-c220-y-e330/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/calibracion-automatica-de-orientacion-door-handing-manteniendo-el-teclado-recto-a-nivel.webp"
 }

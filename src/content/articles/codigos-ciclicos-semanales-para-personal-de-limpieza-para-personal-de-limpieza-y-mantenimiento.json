@@ -4,141 +4,126 @@
   "path": "/codigos-temporales-y-gestion-de-huespedes/codigos-ciclicos-semanales-para-personal-de-limpieza-para-personal-de-limpieza-y-mantenimiento/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "codigos ciclicos semanales para personal de limpieza para personal de limpieza y mantenimiento",
   "title": "Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos",
-  "seoTitle": "Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos: manual operativo de códigos temporales: cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos.",
-  "quickAnswer": "Para dominar Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos | puertasinllave.com",
+  "metaDescription": "Cómo configurar códigos cíclicos semanales para personal de limpieza y mantenimiento con horarios exactos en cerraduras digitales eufy y TEEHO.",
+  "excerpt": "Configura códigos cíclicos semanales para que el personal de limpieza y técnicos solo accedan en sus días y horas asignadas usando cerraduras eufy o TEEHO con Gateway G2.",
+  "quickAnswer": "Los códigos cíclicos restringen el acceso de limpieza y técnicos a días y horas exactas de la semana. Requieren cerraduras con reloj sincronizado por app como eufy C220, eufy C210 o TEEHO Smart Door Lock con Gateway Wi-Fi G2, evitando accesos fuera de turno sin tener que cambiar la clave cada semana.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0732, Side-edge door profile photograph showing deadbolt latch and thickness: cleaning service PIN code active Tuesdays and Fridays in scenario para personal de limpieza y mantenimiento, at a bright Airbnb vacation rental entrance beside a travel suitcase, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Eye-level 35mm editorial documentary photograph: realistic scene illustrating 'Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos' (codigos ciclicos semanales para personal de limpieza para personal de limpieza y mantenimiento) for puertasinllave.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a light terrazzo surface in a contemporary living space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual operativo de códigos temporales: cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Entregar una clave permanente a la persona que limpia los martes y jueves implica asumir que podrá abrir la puerta un sábado por la noche o en mitad de una estancia ocupada. En la administración profesional de [códigos temporales y gestión de huéspedes](/codigos-temporales-y-gestion-de-huespedes/), restringir esos permisos a días y franjas horarias concretas protege la privacidad del residente y ordena el trabajo del personal técnico."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos"
+      "text": "Qué son los códigos cíclicos y qué modelos permiten programarlos"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual operativo de códigos temporales: cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Un código cíclico (o recurrente) es un PIN que permanece válido únicamente en días de la semana y horas predefinidas, bloqueándose automáticamente fuera de ese horario. Esta función requiere un reloj interno sincronizado mediante aplicación móvil, por lo que no está disponible en cerraduras 100 % manuales como la **TEEHO TE001** o la **TEEHO TE002** estándar. Para habilitar horarios recurrentes de limpieza o mantenimiento preventivo, necesitas una cerradura con conectividad como la **TEEHO Smart Door Lock (Bluetooth App) + Gateway Wi-Fi G2**, o bien modelos con Wi-Fi integrado de serie como la **eufy Security Smart Lock C220** y la **eufy Security Smart Lock C210**, que permiten editar ventanas horarias desde cualquier ciudad sin suscripciones mensuales."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Modelo / Configuración",
+        "Soporte de códigos cíclicos",
+        "Granularidad horaria",
+        "Alternativa si no aplica"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "TEEHO TE001 / TE002 / TE002H",
+          "No soporta horarios recurrentes",
+          "Solo código activo o borrado manual",
+          "Usar código de un solo uso en cada visita"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "TEEHO Bluetooth + Gateway Wi-Fi G2",
+          "Sí, desde app móvil (TTLock/Tuya)",
+          "Por día de la semana y rango de horas",
+          "Programación en puerta por Bluetooth si cae el Wi-Fi"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "eufy Security C220 / C210",
+          "Sí, Wi-Fi integrado nativo",
+          "Días específicos y franja horaria exacta",
+          "Suspensión instantánea con un toque desde la app"
         ]
-      ]
+      ],
+      "caption": "Soporte de programación cíclica por días y horas según el modelo de cerradura"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos"
+      "text": "Pasos para configurar una ventana semanal segura para limpieza y técnicos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Define el margen real de trabajo",
+          "text": "Si la salida de huéspedes es a las 11:00 y la entrada a las 15:00, configura el código cíclico de 11:15 a 14:45 para evitar choques en la puerta."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual operativo de códigos temporales: cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Crea un perfil nominal por trabajador o empresa",
+          "text": "Asigna el PIN indicando el nombre de la persona o servicio técnico para que el historial de aperturas quede claro."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Protege el acceso administrativo",
+          "text": "Asegúrate de conocer la diferencia entre el Código Maestro y los códigos de usuario antes de compartir cualquier clave con personal externo."
+        },
+        {
+          "name": "Verifica el huso horario en la aplicación",
+          "text": "Confirma que la app refleja la zona horaria local de la propiedad y no la de tu teléfono si administras el inmueble desde otro país."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Alternativas para mantenimiento fuera de calendario habitual"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "p",
+      "text": "Cuando surge una reparación urgente fuera del horario semanal de limpieza, no modifiques el código cíclico establecido para no alterar la rutina del equipo de aseo. En su lugar, conviene revisar [la diferencia entre el Código Maestro y los códigos de uso](/codigos-temporales-y-gestion-de-huespedes/codigo-maestro-vs-codigos-de-usuario-diferencias-desde-otro-pais-o-ciudad-via-app/) y emitir un permiso puntual; si usas modelos autónomos sin conectividad, puedes generar un [código temporal de un solo uso sin internet](/codigos-temporales-y-gestion-de-huespedes/como-crear-un-codigo-temporal-de-un-solo-uso-protegiendo-la-privacidad-y-seguridad/) que caduca tras la primera apertura del técnico."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si administras una propiedad en una zona con cambio de horario de verano, comprueba dos veces al año que la cerradura sincronizó la hora mediante el Gateway G2 o el Wi-Fi integrado de eufy para evitar que el personal de limpieza quede bloqueado una hora antes.",
+      "title": "Cuidado con los cambios de horario estacionales"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Revisa disponibilidad y características técnicas actualizadas de modelos con programación cíclica en las tarjetas de Amazon integradas, o consulta con nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo configurar códigos cíclicos solo para días y horas de limpieza para personal de limpieza y técnicos si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo programar códigos cíclicos en una cerradura TEEHO?",
+      "a": "Sí. Aunque los modelos autónomos TEEHO TE001 y TE002 no permiten programación por calendario, la versión TEEHO Smart Door Lock con app Bluetooth y Gateway Wi-Fi G2 sí admite códigos recurrentes por días y horas desde el celular."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué sucede si el personal de limpieza llega antes de la hora permitida?",
+      "a": "Si el técnico o limpiador intenta ingresar fuera de la ventana configurada, el teclado emitirá una señal de error y no retraerá el pestillo, quedando el intento registrado según el modelo de cerradura."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Es posible pausar un código cíclico sin eliminarlo definitivamente?",
+      "a": "Sí, en la app de eufy C220/C210 o con el Gateway G2 puedes desactivar temporalmente un código cíclico con un interruptor desde tu teléfono sin borrarlo, y reactivarlo cuando la persona vuelva de vacaciones."
     }
   ],
   "related": [
-    "/codigos-temporales-y-gestion-de-huespedes/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-borrar-o-caducar-codigos-de-huespedes-anteriores-sin-necesidad-de-descargar-aplicaciones/",
-    "/codigos-temporales-y-gestion-de-huespedes/cuantos-codigos-de-usuario-almacena-cada-cerradura-sin-necesidad-de-descargar-aplicaciones/",
-    "/codigos-temporales-y-gestion-de-huespedes/codigos-ciclicos-semanales-para-personal-de-limpieza-sin-necesidad-de-descargar-aplicaciones/"
+    "/codigos-temporales-y-gestion-de-huespedes/que-longitud-de-digitos-conviene-usar-en-el-pin-desde-otro-pais-o-ciudad-via-app/",
+    "/codigos-temporales-y-gestion-de-huespedes/codigo-maestro-vs-codigos-de-usuario-diferencias-desde-otro-pais-o-ciudad-via-app/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-crear-un-codigo-temporal-de-un-solo-uso-protegiendo-la-privacidad-y-seguridad/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-generar-codigos-algoritmicos-offline-sin-wifi-protegiendo-la-privacidad-y-seguridad/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/codigos-ciclicos-semanales-para-personal-de-limpieza-para-personal-de-limpieza-y-mantenimiento.webp"
 }

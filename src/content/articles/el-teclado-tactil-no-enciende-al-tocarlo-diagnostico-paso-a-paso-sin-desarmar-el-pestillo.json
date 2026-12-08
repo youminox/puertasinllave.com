@@ -4,141 +4,126 @@
   "path": "/solucion-de-problemas-y-compra-en-amazon/el-teclado-tactil-no-enciende-al-tocarlo-diagnostico-paso-a-paso-sin-desarmar-el-pestillo/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "el teclado tactil no enciende al tocarlo diagnostico paso a paso sin desarmar el pestillo",
   "title": "Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo",
-  "seoTitle": "Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo: diagnóstico técnico y soluciones prácticas: qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo.",
-  "quickAnswer": "Para dominar Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo | puertasinllave.com",
+  "metaDescription": "Qué revisar si el teclado táctil de tu cerradura digital no enciende al tocarlo: diagnóstico rápido de Modo Privacidad, pilas AA y puerto USB sin desarmar.",
+  "excerpt": "Si el teclado táctil de tu cerradura digital no enciende al pasar la mano, aprende a diagnosticar Modo Privacidad, pilas agotadas y arranque USB sin desarmar el pestillo.",
+  "quickAnswer": "Si el teclado táctil no enciende al pasar la mano, conecta primero un power bank de 5 V (cable USB-A a USB-C) al puerto de emergencia inferior para descartar pilas AA agotadas. Si tampoco responde, entra con la llave física y verifica que no esté activado el Modo Privacidad o que el cable plano interior esté firme, sin desarmar el pestillo.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1519, Split comparative studio tabletop shot with crisp metallic hardware textures: checking loose data cable plug behind interior assembly plate in scenario paso a paso sin desarmar el pestillo, on a dark walnut wood door framed against exposed architectural brick, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Eye-level 35mm editorial documentary photograph: realistic scene illustrating 'Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo' (el teclado tactil no enciende al tocarlo diagnostico paso a paso sin desarmar el pestillo) for puertasinllave.com, featuring equipment in arctic white with warm stone-gray details, on a warm walnut table beside a sunlit window, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **diagnóstico técnico y soluciones prácticas: qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Pasas la palma sobre el panel frontal, tocas los números y la pantalla permanece completamente apagada. Antes de dar por muerto el módulo exterior o desarmar el pestillo, hay tres causas habituales que explican el apagón —desde un botón de privacidad activado sin querer hasta una caída de voltaje en las **4 pilas AA**— y todas se diagnostican desde afuera o retirando solo la tapa trasera."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo"
+      "text": "Primer filtro: Modo Privacidad vs falta real de energía"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **diagnóstico técnico y soluciones prácticas: qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Muchos modelos de **TEEHO** y **eufy** incorporan un botón multifunción interior (o modo **Vacaciones / Privacidad** en la app) que deshabilita el teclado táctil exterior para que nadie pueda despertar la pantalla ni intentar códigos desde la calle. Cuando este modo está activo, el panel parece muerto, aunque las pilas estén al **100 %**. Si descartas el bloqueo por privacidad, el siguiente sospechoso es la alimentación; recuerda que en casos de memoria bloqueada tras un corte brusco puede ayudarte revisar cómo [hacer un Factory Reset seguro](/solucion-de-problemas-y-compra-en-amazon/como-hacer-factory-reset-restablecer-de-fabrica-sin-perder-llaves-en-cerraduras-schlage-aqara-y-switchbot/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Prueba externa o visual",
+        "Causa probable",
+        "Cómo verificarlo sin desarmar",
+        "Solución inmediata"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Conecta power bank USB al puerto inferior",
+          "4 pilas AA completamente agotadas",
+          "El teclado enciende al recibir 5 V externos",
+          "Abrir con PIN y cambiar las 4 pilas AA nuevas"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "No enciende ni con USB ni con palma, pero app responde",
+          "Modo Vacaciones / Privacidad activado",
+          "Revisar estado en app o botón interior",
+          "Desactivar Modo Privacidad o abrir con llave física"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Tampoco enciende con USB y no responde app",
+          "Cable plano suelto tras tapa interior o humedad",
+          "Quitar tapa de pilas y revisar conector blanco",
+          "Reasentar conector firme sin tocar el pestillo"
         ]
-      ]
+      ],
+      "caption": "Diagnóstico rápido cuando el teclado táctil no despierta al tacto"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo"
+      "text": "Cómo despertar el teclado y entrar sin desarmar nada"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Usa el puerto de energía de emergencia inferior",
+          "text": "En modelos como eufy C210, C220 y cerraduras con puerto USB-C o micro-USB en el borde inferior exterior, conecta un cargador portátil (power bank) de 5 V durante 10 segundos para alimentar la pantalla."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta diagnóstico técnico y soluciones prácticas: qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Abre con llave mecánica si el puerto USB no responde",
+          "text": "Retira o gira la tapa del cilindro e introduce una de las llaves físicas incluidas para entrar y revisar el lado interior."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Verifica las 4 pilas alcalinas AA sin mezclar marcas",
+          "text": "Desliza la tapa interior y comprueba que no haya una pila invertida ni sulfatada; reemplaza las cuatro juntas por alcalinas nuevas de 1.5 V."
+        },
+        {
+          "name": "Revisa si la app sigue conectada antes de tocar cables",
+          "text": "Si usas una eufy C210/C220 o TEEHO Smart Lock con Gateway G2 y la app tampoco la detecta, consulta nuestra guía de [fallos de emparejamiento Bluetooth o Wi-Fi](/solucion-de-problemas-y-compra-en-amazon/la-app-no-encuentra-la-cerradura-en-emparejamiento-en-cerraduras-schlage-aqara-y-switchbot/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si usas un power bank de carga rápida moderna con cable USB-C a USB-C, algunas cerraduras no negocian voltaje y no encienden; utiliza un cable USB-A a USB-C estándar de 5 V para el arranque de emergencia.",
+      "title": "Detalle clave al usar puerto USB de emergencia"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "h2",
+      "text": "Prevención para evitar pantallas congeladas o apagadas"
+    },
+    {
+      "type": "p",
+      "text": "No esperes a que el teclado deje de iluminarse para cambiar baterías: cuando escuches la alerta de batería baja o recibas la notificación en el celular, reemplaza el juego completo de inmediato. Encuentra más guías prácticas en el [hub de solución de problemas y compra en Amazon](/solucion-de-problemas-y-compra-en-amazon/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Quieres una cerradura que te envíe alertas de batería baja directo al celular antes de que el teclado se apague? Revisa las tarjetas de Amazon en esta página o consulta a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Qué revisar si la pantalla no despierta al pasar la mano o tocar dígitos sin tener que desarmar todo el cerrojo si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Es normal que la pantalla táctil se apague por completo sin avisar?",
+      "a": "Sí, es completamente normal si activaste el Modo Vacaciones o Privacidad desde el interior, o si las 4 pilas AA cayeron por debajo del voltaje mínimo de encendido. Prueba alimentar el puerto de emergencia inferior con un power bank de 5 V."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿El puerto USB-C o micro-USB de emergencia recarga las pilas de la cerradura?",
+      "a": "No cargan las pilas internas; únicamente entregan energía temporal de 5 V al circuito para que puedas digitar tu código o apoyar tu huella y entrar a cambiar las baterías AA agotadas."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué hago si el cable plano interior se soltó al cambiar las pilas?",
+      "a": "En casi todos los modelos se accede quitando solo la tapa trasera de baterías o, como máximo, los dos tornillos de la placa interior, sin tocar ni desmontar el pestillo del canto de la puerta."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-compra-en-amazon/",
-    "/solucion-de-problemas-y-compra-en-amazon/como-comprar-cerraduras-digitales-en-amazon-estados-unidos-sin-errores-cuando-compras-desde-peru-mexico-o-colombia/",
-    "/solucion-de-problemas-y-compra-en-amazon/envios-amazonglobal-y-limites-aduaneros-a-latinoamerica-cuando-compras-desde-peru-mexico-o-colombia/",
-    "/solucion-de-problemas-y-compra-en-amazon/por-que-la-huella-tarda-en-responder-o-solo-abre-al-segundo-intento-cuando-compras-desde-peru-mexico-o-colombia/"
+    "/solucion-de-problemas-y-compra-en-amazon/como-hacer-factory-reset-restablecer-de-fabrica-sin-perder-llaves-en-cerraduras-schlage-aqara-y-switchbot/",
+    "/solucion-de-problemas-y-compra-en-amazon/la-app-no-encuentra-la-cerradura-en-emparejamiento-en-cerraduras-schlage-aqara-y-switchbot/",
+    "/solucion-de-problemas-y-compra-en-amazon/por-que-la-huella-tarda-en-responder-o-solo-abre-al-segundo-intento-en-cerraduras-schlage-aqara-y-switchbot/",
+    "/solucion-de-problemas-y-compra-en-amazon/como-verificar-si-un-modelo-en-amazon-es-reacondicionado-o-nuevo-en-cerraduras-schlage-aqara-y-switchbot/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/el-teclado-tactil-no-enciende-al-tocarlo-diagnostico-paso-a-paso-sin-desarmar-el-pestillo.webp"
 }

@@ -4,141 +4,111 @@
   "path": "/seguridad-fisica-certificaciones-y-clima/modo-privacidad-interior-deadlock-como-funciona-en-zonas-costeras-y-lluviosas/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "modo privacidad interior deadlock como funciona en zonas costeras y lluviosas",
   "title": "Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad",
-  "seoTitle": "Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad: análisis técnico de seguridad y resistencia: cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad.",
-  "quickAnswer": "Para dominar Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad | puertasinllave.com",
+  "metaDescription": "Cómo activar el modo privacidad interior (Deadlock) en tu cerradura digital para bloquear códigos y apps desde dentro en casas costeras y zonas lluviosas.",
+  "excerpt": "Aprende cómo funciona el botón interior de privacidad (Deadlock) para bloquear códigos PIN y accesos remotos desde dentro en cerraduras digitales TEEHO y eufy.",
+  "quickAnswer": "El modo privacidad interior o Deadlock se activa desde un botón o interruptor en la carcasa interna de cerraduras como TEEHO TE002 o eufy C220. Al encenderse, bloquea todos los códigos PIN, huellas y comandos de la app desde el exterior, dejando operativa únicamente la mariposa interna y la llave física.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1333, Over-the-shoulder perspective holding a smartphone beside the entry keypad: sliding privacy lock switch on interior escutcheon plate in scenario en zonas costeras y lluviosas, on a sunlit mudroom entry door leading from a residential garage, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad' (modo privacidad interior deadlock como funciona en zonas costeras y lluviosas) for puertasinllave.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a bright family home interior with clean architectural lines, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **análisis técnico de seguridad y resistencia: cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Durante una tormenta costera o al caer la noche en una casa de playa, no basta con que el cerrojo esté echado: necesitas la certeza de que nadie con un código temporal antiguo o un acceso compartido desde la app pueda abrir desde afuera. Para eso existe el **botón interior de privacidad (Deadlock)**, una función física que anula temporalmente todos los códigos PIN y comandos remotos mientras estás dentro; descubre más funciones en el [hub de seguridad física y clima](/seguridad-fisica-certificaciones-y-clima/)."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad"
+      "text": "Diferencia entre Auto-Lock automático y modo privacidad Deadlock"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **análisis técnico de seguridad y resistencia: cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Muchos usuarios confunden el cierre temporizado (**Auto-Lock** de **10 a 99 segundos** presente en la **TEEHO TE001** y **TEEHO TE002**) con el bloqueo de privacidad. Mientras el Auto-Lock simplemente proyecta el pasador tras cerrar la puerta, el Deadlock deshabilita el teclado exterior y el lector biométrico por completo, dejando únicamente la llave mecánica de emergencia y el giro manual interior activos; revisa cómo se integra con la [protección de huellas en chip local](/seguridad-fisica-certificaciones-y-clima/donde-se-guardan-tus-huellas-almacenamiento-local-vs-nube-para-proteger-la-privacidad-familiar/) y con las precauciones para [puertas con ventana o vitral lateral](/seguridad-fisica-certificaciones-y-clima/seguridad-en-casas-con-puerta-de-vidrio-junto-a-la-cerradura-en-propiedades-de-alquiler-temporal/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Método de apertura",
+        "Estado en modo normal",
+        "Estado con Deadlock activo"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Código PIN de usuario o huésped",
+          "Activo según horario",
+          "Bloqueado (el teclado emite pitido de rechazo)"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Huella biométrica registrada",
+          "Desbloquea en 0.3 s",
+          "Deshabilitada temporalmente"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "App Wi-Fi / Bluetooth (eufy C220 / G2)",
+          "Apertura remota permitida",
+          "Anulada desde el módulo interior"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Llave física o mariposa interior",
+          "Activo siempre",
+          "Activo (prioridad mecánica de emergencia)"
         ]
-      ]
+      ],
+      "caption": "Comportamiento de accesos cuando el modo privacidad interior está activado"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta análisis técnico de seguridad y resistencia: cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Cómo activar y desactivar el bloqueo interior en cerraduras TEEHO y eufy"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**En modelos TEEHO (TE001 / TE002 / TE002H):** gira la mariposa interior para echar el cerrojo y mantén presionado el botón multifunción interior durante **3 segundos** hasta escuchar dos pitidos confirmatorios.",
+        "**En eufy Security Smart Lock C220 y C210:** desliza o pulsa el interruptor físico de privacidad ubicado en la carcasa interna junto al compartimento de baterías; la app mostrará el estado de bloqueo local.",
+        "**Desactivación automática:** basta girar la mariposa interior manualmente para salir de casa y el modo privacidad se cancela de inmediato, devolviendo la operación normal al teclado.",
+        "**Revisión climática:** en zonas húmedas, verifica mensualmente que el microinterruptor interior no acumule polvo salino para que retorne con suavidad."
       ]
     },
     {
+      "type": "h2",
+      "text": "Regla de seguridad para familias y propiedades de alquiler temporal"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "En propiedades de alquiler temporal o casas familiares, nunca dejes a los niños o huéspedes sin la llave física de respaldo cuando el Deadlock esté activo: si alguien queda fuera con el botón activado, ningún código maestro podrá abrir la puerta hasta que se gire la mariposa desde dentro o se use la llave metálica.",
+      "title": "Aviso de uso familiar y en alquileres"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Verifica qué modelos incluyen botón Deadlock dedicado revisando las tarjetas de Amazon en esta página o consultando a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo activar el botón interior de privacidad para bloquear códigos desde dentro en zonas costeras con lluvia y humedad si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿El modo privacidad bloquea también la llave física de emergencia?",
+      "a": "No. En casi todas las cerraduras digitales con Deadlock, el cilindro mecánico de emergencia sigue funcionando con la llave física original para evitar que alguien quede atrapado o incomunicado ante una emergencia interior."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Puedo desactivar el Deadlock a distancia desde el celular?",
+      "a": "En modelos con Wi-Fi como la eufy Security Smart Lock C220, el modo privacidad tiene prioridad de seguridad física y rechaza las órdenes de apertura remota desde la aplicación hasta que alguien gire la mariposa desde adentro."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Cómo sé si dejé activado el botón de privacidad?",
+      "a": "El sonido de confirmación o un LED rojo intermitente en el panel interior indican que el Deadlock está activo. Si alguien intenta marcar un PIN afuera, el teclado pitará en rojo y no moverá el motor."
     }
   ],
   "related": [
-    "/seguridad-fisica-certificaciones-y-clima/",
-    "/seguridad-fisica-certificaciones-y-clima/donde-se-guardan-tus-huellas-almacenamiento-local-vs-nube-durante-viajes-y-ausencias-largas/",
-    "/seguridad-fisica-certificaciones-y-clima/diferencia-entre-ip54-ip65-y-ip66-contra-lluvia-y-polvo-durante-viajes-y-ausencias-largas/",
-    "/seguridad-fisica-certificaciones-y-clima/como-evitar-que-la-condensacion-falle-en-el-teclado-durante-viajes-y-ausencias-largas/"
+    "/seguridad-fisica-certificaciones-y-clima/seguridad-en-casas-con-puerta-de-vidrio-junto-a-la-cerradura-en-propiedades-de-alquiler-temporal/",
+    "/seguridad-fisica-certificaciones-y-clima/donde-se-guardan-tus-huellas-almacenamiento-local-vs-nube-para-proteger-la-privacidad-familiar/",
+    "/seguridad-fisica-certificaciones-y-clima/modo-privacidad-interior-deadlock-como-funciona-para-proteger-la-privacidad-familiar/",
+    "/seguridad-fisica-certificaciones-y-clima/proteccion-contra-rayos-uv-en-teclados-orientados-al-sol-para-proteger-la-privacidad-familiar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/modo-privacidad-interior-deadlock-como-funciona-en-zonas-costeras-y-lluviosas.webp"
 }

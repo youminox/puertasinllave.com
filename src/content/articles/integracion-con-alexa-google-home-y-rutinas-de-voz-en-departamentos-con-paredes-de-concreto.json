@@ -4,141 +4,118 @@
   "path": "/control-desde-el-celular-wifi-y-puentes/integracion-con-alexa-google-home-y-rutinas-de-voz-en-departamentos-con-paredes-de-concreto/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "integracion con alexa google home y rutinas de voz en departamentos con paredes de concreto",
   "title": "Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos",
-  "seoTitle": "Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos: guía técnica de conectividad remota y puentes: cómo vincular apertura con pin de voz en alexa y google home de forma segura en departamentos con muros gruesos.",
-  "quickAnswer": "Para dominar Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos | puertasinllave.com",
+  "metaDescription": "Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con paredes de concreto sin caídas de señal.",
+  "excerpt": "Aprende a vincular tu cerradura digital con Alexa y Google Home usando PIN de voz seguro, evitar fallos de respuesta en muros de concreto y crear rutinas de cierre nocturno.",
+  "quickAnswer": "Para vincular Alexa o Google Home en departamentos con paredes de concreto, conecta una cerradura compatible como **eufy C220**, **C210** o **TEEHO con Gateway Wi-Fi G2** en red **2.4 GHz**, activa el desbloqueo por voz con **PIN de 4 dígitos** y ubica el router o puente lejos de columnas de hormigón para evitar tiempos de espera agotados. Las rutinas automáticas solo deben usarse para cerrar el pestillo.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0851, Eye-level realistic lifestyle entry shot with authentic natural framing: smart speaker next to entryway lock configuring voice PIN security in scenario en departamentos con paredes de concreto, on a minimalist foyer oak bench next to installation tools and tape measure, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos' (integracion con alexa google home y rutinas de voz en departamentos con paredes de concreto) for puertasinllave.com, featuring equipment in arctic white with warm stone-gray details, beside a neat storage shelf in a sunlit modern room, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía técnica de conectividad remota y puentes: cómo vincular apertura con pin de voz en alexa y google home de forma segura en departamentos con muros gruesos** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Pedirle a un altavoz inteligente que destrabe la entrada desde el sofá de un departamento con muros de hormigón parece cómodo, pero una mala ubicación del router o una configuración sin código de confirmación abre brechas de seguridad evidentes. Tanto **Amazon Alexa** como **Google Home** bloquean por defecto el desbloqueo por voz sin PIN, aunque en edificios de concreto el verdadero reto es que la orden cruce el pasillo sin tiempos de espera agotados."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos"
+      "text": "Requisitos técnicos y seguridad del PIN de voz en asistentes"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía técnica de conectividad remota y puentes: cómo vincular apertura con pin de voz en alexa y google home de forma segura en departamentos con muros gruesos** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Ni Alexa ni Google Assistant permiten abrir un cerrojo conectado mediante una rutina automática silenciosa ni con una frase simple como «abre la puerta». Ambos ecosistemas exigen habilitar explícitamente la función de **desbloqueo por voz** dentro de la app del asistente y definir un **PIN numérico de 4 dígitos** independiente de los códigos del teclado físico. Al emitir el comando, el altavoz responde solicitando ese PIN en voz alta; por eso nunca debes colocar un Echo o Nest Mini cerca de una ventana o del pasillo común donde alguien desde afuera pueda gritar la orden. Modelos con Wi-Fi nativo como **eufy Security C220** y **C210** se enlazan directamente mediante su skill oficial, mientras que la **TEEHO Smart Door Lock** requiere vincular primero el **Gateway Wi-Fi G2** en la app TTLock. Si buscas opciones con baja latencia local frente a nubes tradicionales, revisa cómo operan [Matter y Thread en cerraduras modernas](/control-desde-el-celular-wifi-y-puentes/como-funciona-matter-y-thread-en-cerraduras-modernas-con-iphone-apple-tv-y-android/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Ecosistema de voz",
+        "Modelos compatibles del catálogo",
+        "Requisito de seguridad obligatorio",
+        "Uso recomendado en rutinas"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Amazon Alexa",
+          "eufy C220, eufy C210, TEEHO + Gateway G2",
+          "PIN de voz de 4 dígitos para destrabar",
+          "Bloquear puerta y apagar luces al decir «Buenas noches»"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Google Home",
+          "eufy C220, eufy C210, TEEHO + Gateway G2",
+          "Código de verificación verbal antes de abrir",
+          "Consultar estado de cierre desde la cama o cocina"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Sin asistente de voz",
+          "TEEHO TE002, TEEHO TE001, TEEHO TE002H",
+          "Control 100 % físico por huella o teclado PIN",
+          "No admite integración Wi-Fi ni comandos de voz"
         ]
+      ],
+      "caption": "Comportamiento de Alexa y Google Home según el tipo de cerradura digital"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo mantener la conexión estable entre altavoz, router y puerta en muros gruesos"
+    },
+    {
+      "type": "p",
+      "text": "En departamentos de hormigón armado, la señal entre el router del salón y la puerta principal suele atravesar dos tabiques estructurales y una puerta cortafuego o blindada. Si el altavoz responde «el dispositivo no responde» al intentar cerrar por la noche, el problema rara vez es la skill de Alexa, sino la atenuación en la puerta. Puedes profundizar en [cómo solucionar caídas de conexión si la puerta metálica o el concreto atenúan el Wi-Fi](/control-desde-el-celular-wifi-y-puentes/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-en-casas-grandes-de-dos-o-tres-pisos/) o verificar [dónde enchufar el puente Gateway G2 para lograr señal estable](/control-desde-el-celular-wifi-y-puentes/donde-enchufar-el-puente-gateway-g2-para-senal-estable-con-iphone-apple-tv-y-android/)."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Activa la skill oficial enlazando tu cuenta**: vincula la cuenta de **eufy Security** o **TTLock** dentro de Alexa o Google Home en la misma red **2.4 GHz**.",
+        "**Habilita el desbloqueo en ajustes del dispositivo**: entra a la ficha de la cerradura dentro de la app del asistente, activa «Desbloquear por voz» y registra un PIN de 4 dígitos distinto al de tus huéspedes.",
+        "**Crea rutinas solo de cierre nocturno**: configura una rutina que ejecute el bloqueo automático del cerrojo a las **23:00 horas** junto con el apagado de luces, sin incluir comandos de apertura en automatizaciones por ubicación o voz.",
+        "**Silencia el micrófono en ausencias largas**: si hay personal de mantenimiento o entregas frecuentes cerca del recibidor, desactiva el micrófono del altavoz cercano a la entrada."
       ]
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos"
+      "text": "Qué pasa con el consumo de datos y qué modelos evitar para voz"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía técnica de conectividad remota y puentes: cómo vincular apertura con pin de voz en alexa y google home de forma segura en departamentos con muros gruesos: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
+      "type": "p",
+      "text": "Los comandos de voz hacia una cerradura convencional apenas intercambian paquetes ligeros de estado, aunque si utilizas una videocerradura con transmisión en vivo hacia una pantalla Echo Show el tráfico sube de forma notable; puedes comparar esas cifras en nuestra guía sobre [consumo de internet de una cerradura Wi-Fi frente a una videocerradura 2K](/control-desde-el-celular-wifi-y-puentes/cuanto-ancho-de-banda-y-datos-consume-una-cerradura-wifi-en-casas-grandes-de-dos-o-tres-pisos/). Ten presente que modelos puramente autónomos como **TEEHO TE002** o **TE001** no tienen radio Wi-Fi ni Bluetooth y jamás podrán vincularse a Alexa."
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "En Alexa puedes incluir la acción de «Bloquear cerradura» dentro de cualquier rutina de despedida o descanso, pero el sistema impide añadir «Desbloquear cerradura» dentro de rutinas automáticas para evitar aperturas accidentales por frases en televisores o radios.",
+      "title": "Regla de seguridad en rutinas de cierre vs. apertura"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Revisa la disponibilidad actual de las cerraduras compatibles con Alexa y Google Home en las tarjetas de Amazon de esta página, o consulta con el Asesor IA para confirmar si tu modelo requiere Gateway G2."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo vincular apertura con PIN de voz en Alexa y Google Home de forma segura en departamentos con muros gruesos si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo crear una rutina de «Llegué a casa» que abra la puerta sin pedir PIN?",
+      "a": "No. Tanto Amazon Alexa como Google Home prohíben por seguridad desbloquear cerraduras dentro de rutinas automáticas por voz o ubicación. Solo permiten automatizar el cierre del cerrojo y exigen un PIN verbal en tiempo real para abrir."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué tarda menos en responder a Alexa: Wi-Fi integrado o puente Gateway G2?",
+      "a": "La velocidad depende de la cercanía del puente Gateway G2 o del router al pasillo de entrada. Una cerradura con Wi-Fi integrado como la eufy C210 suele responder en 2 a 4 segundos si tiene buena recepción 2.4 GHz; con puente G2 bien ubicado tarda entre 3 y 5 segundos."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿El PIN de voz de Alexa debe ser el mismo código del teclado de la puerta?",
+      "a": "No necesitas repetir un código que ya usas en el teclado físico ni en la app. Al activar el desbloqueo por voz en Alexa o Google Home, la plataforma te pide crear un PIN exclusivo de 4 dígitos solo para comandos hablados."
     }
   ],
   "related": [
-    "/control-desde-el-celular-wifi-y-puentes/",
-    "/control-desde-el-celular-wifi-y-puentes/que-pasa-si-se-corta-el-internet-o-la-luz-en-casa-para-controlar-alquileres-desde-el-extranjero/",
-    "/control-desde-el-celular-wifi-y-puentes/notificaciones-en-tiempo-real-cuando-abren-la-puerta-para-controlar-alquileres-desde-el-extranjero/",
-    "/control-desde-el-celular-wifi-y-puentes/integracion-con-alexa-google-home-y-rutinas-de-voz-para-controlar-alquileres-desde-el-extranjero/"
+    "/control-desde-el-celular-wifi-y-puentes/cuanto-ancho-de-banda-y-datos-consume-una-cerradura-wifi-en-casas-grandes-de-dos-o-tres-pisos/",
+    "/control-desde-el-celular-wifi-y-puentes/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-en-casas-grandes-de-dos-o-tres-pisos/",
+    "/control-desde-el-celular-wifi-y-puentes/donde-enchufar-el-puente-gateway-g2-para-senal-estable-con-iphone-apple-tv-y-android/",
+    "/control-desde-el-celular-wifi-y-puentes/como-funciona-matter-y-thread-en-cerraduras-modernas-con-iphone-apple-tv-y-android/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/integracion-con-alexa-google-home-y-rutinas-de-voz-en-departamentos-con-paredes-de-concreto.webp"
 }

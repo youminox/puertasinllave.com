@@ -4,141 +4,122 @@
   "path": "/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-en-cerraduras-schlage-aqara-y-switchbot/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que el cerrojo cierra al reves cuando pulsas bloquear en cerraduras schlage aqara y switchbot",
   "title": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot",
-  "seoTitle": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot: diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos schlage, aqara y switchbot.",
-  "quickAnswer": "Para dominar Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot | puertasinllave.com",
+  "metaDescription": "Por qué tu cerradura Schlage, Aqara o SwitchBot cierra al revés al pulsar bloquear y cómo recalibrar la orientación de puerta correctamente.",
+  "excerpt": "Corrige el sentido de giro invertido en cerraduras Schlage, Aqara y SwitchBot cuando abren al pulsar bloquear, recalibrando la orientación paso a paso.",
+  "quickAnswer": "Cuando una cerradura Schlage, Aqara o SwitchBot abre al pulsar bloquear, memorizó el sentido de bisagra contrario (door handing) o tiene la pieza trasera girada. Recalibra desde la app en Aqara Home o SwitchBot, o desconecta las pilas y ejecuta el ciclo de detección automática en Schlage con la puerta cerrada.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1446, Low-angle architectural shot showcasing door handle and digital lock alignment: re-running door handing detection so bolt throws in correct direction in scenario en cerraduras schlage aqara y switchbot, on a freshly painted slate blue residential front door with brass house hardware, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot' (por que el cerrojo cierra al reves cuando pulsas bloquear en cerraduras schlage aqara y switchbot) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, inside a bright contemporary apartment with minimalist decor, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos schlage, aqara y switchbot** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Pulsar el botón de bloqueo en el teclado o tocar \"Cerrar\" en la aplicación y ver que el pasador se retrae en lugar de trancar la puerta es un síntoma clásico de **sentido de giro invertido** (*door handing* incorrecto). Este comportamiento ocurre en **Schlage**, **Aqara** y **SwitchBot** cuando el sensor interno memorizó la dirección contraria respecto a las bisagras de tu puerta. Si acabas de instalar tu equipo, consulta también la guía general de [solución de problemas y compra en Amazon](/solucion-de-problemas-y-compra-en-amazon/)."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot"
+      "text": "Por qué se invierte la dirección del cerrojo según la marca"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos schlage, aqara y switchbot** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Una cerradura digital no sabe de antemano si tus bisagras están a la izquierda o a la derecha vistas desde afuera. **Schlage** (**Encode** / **Encode Plus**) ejecuta una detección automática en el primer ciclo tras insertar las **4 pilas AA**; si el pasador ya estaba extendido o la puerta abierta en ángulo erróneo, memoriza el sentido inverso. En **Aqara** (**U100** / **U200**) y **SwitchBot Lock Pro**, la dirección depende exclusivamente de los puntos de inicio y fin grabados durante el asistente de calibración en sus aplicaciones."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Marca / Modelo",
+        "Origen de la inversión",
+        "Método exacto de recalibración"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Schlage Encode / Plus",
+          "Autodetección inicial errónea al poner pilas",
+          "Quitar batería, poner cerrojo extendido/retraído según manual y reconectar; o Factory Reset"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Aqara U100 / U200",
+          "Calibración de tope izquierdo/derecho omitida",
+          "Ir a Aqara Home > Ajustes > Calibración de cerradura y seguir giro guiado"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "SwitchBot Lock / Pro",
+          "Ángulos \"Cerrado\" y \"Abierto\" grabados al revés",
+          "Abrir SwitchBot App > Calibrar y girar mariposa al punto exacto de cada estado"
         ]
-      ]
+      ],
+      "caption": "Cómo corregir el sentido de giro invertido en Schlage, Aqara y SwitchBot"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot"
+      "text": "Cómo recalibrar correctamente en cuatro pasos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Coloca la puerta cerrada y el pasador retraído",
+          "text": "Asegúrate de que el marco no estorbe y que la posición inicial coincida con lo que solicita el asistente de tu marca antes de iniciar la prueba."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta diagnóstico técnico y soluciones prácticas: por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos schlage, aqara y switchbot: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Inicia la recalibración desde la app o reinicio de energía",
+          "text": "En Aqara y SwitchBot entra al menú de Calibración; en Schlage desconecta el paquete de pilas, presiona el botón exterior Schlage si requiere reinicio y vuelve a conectar con la puerta cerrada."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Verifica la posición de la mariposa interior",
+          "text": "Comprueba que la pieza móvil interior (tailpiece) esté horizontal o vertical según indique la guía de montaje de Schlage o Aqara, ya que montarla girada 90 grados invierte el estado reportado."
+        },
+        {
+          "name": "Valida con el botón exterior de bloqueo",
+          "text": "Pulsa el ícono de candado desde afuera: el pasador de 25,4 mm debe salir suavemente hacia el marco. Si además notas roces, revisa la solución al [error Lock Jammed por pasador atascado](/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-en-departamentos-con-uso-intenso-airbnb/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Si instalaste una cerradura nueva y al girar al revés perdiste el control de los códigos tras varias pruebas, sigue la guía para [recuperar el acceso tras olvidar el código maestro](/solucion-de-problemas-y-compra-en-amazon/como-recuperar-el-acceso-si-olvidaste-el-codigo-maestro-cuando-compras-desde-peru-mexico-o-colombia/) antes de desmontar el herraje.",
+      "title": "Cuidado al probar múltiples reinicios seguidos"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "h2",
+      "text": "Comprobación del estado en la aplicación móvil"
+    },
+    {
+      "type": "p",
+      "text": "Una vez corregido el giro, confirma que el ícono de la app (**Locked** / **Unlocked**) coincida con la posición real del pestillo. En propiedades administradas a distancia, un estado invertido en pantalla puede hacer creer al anfitrión que la puerta quedó asegurada cuando en realidad permaneció abierta."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Buscas una cerradura compatible con apertura izquierda o derecha sin complicaciones? Revisa los modelos recomendados en las tarjetas de Amazon de esta página o consulta a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Por qué la cerradura se cierra al revés (abre en vez de trancar) y cómo recalibrar en modelos Schlage, Aqara y SwitchBot si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Debo comprar una versión específica para puerta izquierda o derecha?",
+      "a": "Sí. Todas las cerraduras digitales estándar de Schlage, Aqara y SwitchBot son reversibles y funcionan tanto en puertas que abren hacia adentro o afuera, izquierda o derecha, siempre que se complete la calibración de sentido."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Por qué Aqara U100 muestra 'Cerrado' en la app cuando la puerta está abierta?",
+      "a": "Generalmente la pieza plana trasera del cilindro (tailpiece) se insertó girada en el ángulo incorrecto al ensamblar el módulo interior, o el asistente de calibración se completó con el pestillo ya extendido."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Necesito desinstalar SwitchBot Lock si cierra al revés?",
+      "a": "En SwitchBot Lock y Lock Pro no hace falta desmontar el equipo de la puerta; basta abrir la app SwitchBot, ir a Ajustes > Calibrar y volver a marcar manualmente los topes de apertura y cierre."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-compra-en-amazon/",
-    "/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-para-dejar-el-equipo-operativo-en-minutos/",
-    "/solucion-de-problemas-y-compra-en-amazon/significado-de-pitidos-largos-y-luz-roja-al-programar-para-dejar-el-equipo-operativo-en-minutos/",
-    "/solucion-de-problemas-y-compra-en-amazon/como-hacer-factory-reset-restablecer-de-fabrica-sin-perder-llaves-para-dejar-el-equipo-operativo-en-minutos/"
+    "/solucion-de-problemas-y-compra-en-amazon/como-recuperar-el-acceso-si-olvidaste-el-codigo-maestro-cuando-compras-desde-peru-mexico-o-colombia/",
+    "/solucion-de-problemas-y-compra-en-amazon/solucion-al-error-lock-jammed-pasador-atascado-en-departamentos-con-uso-intenso-airbnb/",
+    "/solucion-de-problemas-y-compra-en-amazon/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-en-departamentos-con-uso-intenso-airbnb/",
+    "/solucion-de-problemas-y-compra-en-amazon/como-comprar-cerraduras-digitales-en-amazon-estados-unidos-sin-errores-en-departamentos-con-uso-intenso-airbnb/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/por-que-el-cerrojo-cierra-al-reves-cuando-pulsas-bloquear-en-cerraduras-schlage-aqara-y-switchbot.webp"
 }

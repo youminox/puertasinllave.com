@@ -4,141 +4,118 @@
   "path": "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-alinear-el-recibidor-strike-plate-si-el-pasador-roza-en-puertas-estandar-de-madera/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como alinear el recibidor strike plate si el pasador roza en puertas estandar de madera",
   "title": "Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera",
-  "seoTitle": "Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera: manual técnico de montaje e instalación: cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera.",
-  "quickAnswer": "Para dominar Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera | puertasinllave.com",
+  "metaDescription": "Cómo alinear y limar el recibidor metálico (strike plate) en puertas estándar de madera para que el cerrojo digital entre sin roces ni bloqueos del motor.",
+  "excerpt": "Elimina el roce del pasador contra el marco de madera: aprende a diagnosticar el punto de choque con tiza y ajustar el strike plate para que el motor cierre suave.",
+  "quickAnswer": "Para alinear el recibidor (**strike plate**), marca la punta del pasador con tiza y activa el bloqueo para detectar el punto exacto de choque. Si el roce es menor a **2 mm**, lima el borde del orificio metálico; si es mayor, rellena los agujeros del marco de madera con tarugos y reposiciona la placa.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1063, Split comparative studio tabletop shot with crisp metallic hardware textures: aligning strike plate on wood doorframe so deadbolt glides without friction in scenario en puertas estandar de madera, on a dark walnut wood door framed against exposed architectural brick, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera' (como alinear el recibidor strike plate si el pasador roza en puertas estandar de madera) for puertasinllave.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a bright family home interior with clean architectural lines, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual técnico de montaje e instalación: cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Una puerta de madera que cerraba bien con llave tradicional suele volverse exigente al instalar un cerrojo motorizado como el **eufy Security Smart Lock C220** o el **TEEHO TE002**. Donde antes empujabas la hoja con la cadera para girar la llave, ahora un pequeño motor eléctrico se detiene al primer roce contra el recibidor metálico (**strike plate**) del marco."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera"
+      "text": "Cómo detectar exactamente dónde roza el pasador en el marco de madera"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual técnico de montaje e instalación: cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Antes de limar metal o mover tornillos, identifica el punto de contacto real. Aplica una capa fina de lápiz labial, tiza o marcador borrable en la punta y los cuatro costados del bulón metálico. Cierra la puerta sin forzarla y presiona el botón de bloqueo desde el exterior; la marca transferida sobre el **strike plate** revelará si el desfase es vertical (por asentamiento de bisagras) u horizontal (por holgura en el burlete). Si el problema viene de la medida del pestillo, revisa cómo [ajustar el pestillo telescópico de 60 a 70 mm](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-en-15-minutos-sin-contratar-cerrajero/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Ubicación de la marca en el strike plate",
+        "Causa habitual en madera",
+        "Corrección recomendada",
+        "Herramienta necesaria"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Borde inferior del orificio",
+          "Puerta caída por peso o bisagras flojas",
+          "Apretar tornillos de bisagra superior o limar 1–2 mm hacia abajo",
+          "Lima metálica plana y destornillador"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Borde superior del orificio",
+          "Marco asentado o recibidor montado alto",
+          "Rebajar labio superior del recibidor y retocar hueco en madera",
+          "Lima bastarda y formón de 12 mm"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Cara exterior (lado biselado)",
+          "Burletes nuevos o puerta combada",
+          "Desplazar recibidor 2 mm hacia el exterior o ajustar pestaña anti-holgura",
+          "Cincel fino y tornillos nuevos"
         ]
-      ]
+      ],
+      "caption": "Soluciones según el tipo de marca observada en el recibidor metálico"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual técnico de montaje e instalación: cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Ajuste del recibidor metálico sin debilitar la seguridad del marco"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "Si el desfase es menor a **2 mm**, desmonta el recibidor del marco y desbasta únicamente el borde marcado con una lima metálica plana hasta que el pasador entre sin contacto.",
+        "Cuando el error supera los **3 mm**, rellena los agujeros viejos en la madera con tarugos encolados, deja secar y vuelve a atornillar el recibidor en la posición alineada.",
+        "Aprovecha para instalar los tornillos largos de refuerzo incluidos en kits como **TEEHO TE001** para anclar la placa al montante estructural detrás del marco.",
+        "Comprueba el deslizamiento siguiendo siempre la [regla de probar con la puerta abierta y luego cerrada](/instalacion-paso-a-paso-y-ajustes-de-puerta/orden-de-ensamble-con-la-puerta-siempre-abierta-en-15-minutos-sin-contratar-cerrajero/) hasta escuchar un cierre limpio sin vibraciones."
       ]
     },
     {
+      "type": "p",
+      "text": "No limes en exceso el borde interior del recibidor: podrías dejar la puerta con juego molesto frente al viento. Para revisar el orden completo de preparación previa en la hoja, visita nuestra [sección de instalación y ajustes en puerta](/instalacion-paso-a-paso-y-ajustes-de-puerta/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "El pasador debe entrar sin tener que empujar la puerta",
+      "title": "Prueba definitiva de alineación"
+    },
+    {
+      "type": "h2",
+      "text": "Por qué el recibidor bien alineado duplica la vida útil de las baterías"
+    },
+    {
+      "type": "p",
+      "text": "Cada vez que el cerrojo de una **TEEHO TE002H** o **eufy C210** roza contra el acero del marco, el pico de consumo eléctrico de las pilas AA se multiplica y los engranajes sufren desgaste prematuro. Dejar **1 mm a 1.5 mm** de holgura limpia alrededor del pasador permite que el bloqueo automático funcione en silencio incluso cuando la madera se dilata en meses húmedos."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Buscas una cerradura con motor de alto par y bajo consumo para tu puerta de madera? Consulta al Asesor IA de puertasinllave.com o revisa disponibilidad actual en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo limar o ajustar el recibidor metálico del marco para que el cerrojo entre suave en puertas estándar de madera si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo dejar el recibidor metálico antiguo en el marco de madera?",
+      "a": "No es obligatorio si el recibidor viejo coincide en altura y ancho, pero es muy recomendable instalar la placa nueva del kit porque incluye la lengüeta ajustada al grosor exacto del pasador motorizado."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Para qué sirve la pestaña doblada dentro del strike plate?",
+      "a": "Sí. En muchos recibidores modernos hay una pequeña lengüeta metálica en el centro del hueco; doblarla apenas 1 mm hacia dentro o fuera con un destornillador ajusta la presión de la puerta sin limar."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Por qué el cerrojo roza solo cuando la suelto y no cuando la sostengo con la mano?",
+      "a": "Porque el pestillo inferior de la manija no retiene la puerta lo suficiente contra los burletes, haciendo que el cerrojo superior reciba presión lateral. Ajusta primero la lengüeta del pestillo inferior."
     }
   ],
   "related": [
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-alinear-el-recibidor-strike-plate-si-el-pasador-roza-en-modelos-teeho-te001-y-te002/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-en-modelos-teeho-te001-y-te002/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-la-caja-guardapolvo-detras-del-recibidor-en-modelos-teeho-te001-y-te002/"
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-en-15-minutos-sin-contratar-cerrajero/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-alinear-el-recibidor-strike-plate-si-el-pasador-roza-en-15-minutos-sin-contratar-cerrajero/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/orden-de-ensamble-con-la-puerta-siempre-abierta-en-15-minutos-sin-contratar-cerrajero/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-desinstalar-cerradura-anterior-sin-danar-la-pintura-en-15-minutos-sin-contratar-cerrajero/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-alinear-el-recibidor-strike-plate-si-el-pasador-roza-en-puertas-estandar-de-madera.webp"
 }

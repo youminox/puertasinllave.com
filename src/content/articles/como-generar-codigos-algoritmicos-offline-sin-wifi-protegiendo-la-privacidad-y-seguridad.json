@@ -4,141 +4,127 @@
   "path": "/codigos-temporales-y-gestion-de-huespedes/como-generar-codigos-algoritmicos-offline-sin-wifi-protegiendo-la-privacidad-y-seguridad/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como generar codigos algoritmicos offline sin wifi protegiendo la privacidad y seguridad",
   "title": "Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración",
-  "seoTitle": "Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración: manual operativo de códigos temporales: cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración.",
-  "quickAnswer": "Para dominar Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración | puertasinllave.com",
+  "metaDescription": "Cómo funcionan los códigos temporales offline generados sin Wi-Fi en cerraduras TEEHO protegiendo el Código Maestro de administración.",
+  "excerpt": "Explicación técnica de los códigos temporales algorítmicos offline: cómo generan acceso remoto sin Wi-Fi en la puerta, sus límites de 24 horas y cómo protegen tu Código Maestro.",
+  "quickAnswer": "Los códigos temporales offline funcionan mediante una semilla criptográfica compartida entre la app del propietario y el chip de la cerradura desde la instalación Bluetooth. Al generar un PIN desde otro país, la app calcula una clave basada en la fecha y hora que la puerta valida localmente sin Wi-Fi, manteniendo aislado tu Código Maestro.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0768, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): vacation rental keypad generating offline timed PIN in scenario protegiendo la privacidad y seguridad, at a bright Airbnb vacation rental entrance beside a travel suitcase, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración' (como generar codigos algoritmicos offline sin wifi protegiendo la privacidad y seguridad) for puertasinllave.com, featuring equipment in deep navy blue with satin metallic trim, on a clean stone countertop with neatly arranged accessories, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual operativo de códigos temporales: cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Cuando administras una casa de descanso en la montaña, una cabaña en la playa o un departamento con Wi-Fi intermitente, quedarte sin poder dar acceso a un huésped porque el router cayó es un problema real. Aquí es donde entran los **códigos algorítmicos offline**: claves generadas desde tu celular a miles de kilómetros que la cerradura valida matemáticamente sin haber estado conectada a internet jamás."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración"
+      "text": "El principio criptográfico detrás de los códigos offline sin Wi-Fi"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual operativo de códigos temporales: cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Modelos compatibles con ecosistemas como TTLock —entre ellos la **TEEHO Smart Door Lock (Bluetooth App)**— comparten una **semilla criptográfica única** entre la aplicación del propietario y el chip interno de la cerradura durante el emparejamiento inicial por Bluetooth. Cuando estás en otro país y necesitas un PIN válido únicamente del **viernes a las 15:00 al domingo a las 11:00**, la app calcula un código de **8 o 9 dígitos** usando esa semilla secreta y la hora actual. Al digitarlo en la puerta, el cerrojo ejecuta el cálculo inverso con su reloj interno y abre al instante, sin haber recibido ningún dato por Wi-Fi ni exponer el **Código Maestro**."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Característica técnica",
+        "Código Algorítmico Offline (TTLock/Bluetooth)",
+        "Código Personalizado Online (eufy Wi-Fi / Gateway G2)"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Requiere internet en la cerradura",
+          "No, funciona 100 % sin Wi-Fi ni puente G2",
+          "Sí, requiere Wi-Fi 2.4 GHz o Gateway conectado"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Elección de dígitos por el dueño",
+          "No, lo genera el algoritmo (8–9 dígitos)",
+          "Sí, eliges los 4 a 8 dígitos que prefieras"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Edición o borrado remoto inmediato",
+          "No se edita a distancia una vez generado",
+          "Sí, se modifica o elimina en segundos vía nube"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Protección del Código Maestro",
+          "Total: credencial cifrada independiente",
+          "Total: gestionado desde la cuenta propietaria"
         ]
-      ]
+      ],
+      "caption": "Comparativa entre códigos algorítmicos offline y códigos personalizados en línea"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración"
+      "text": "Limitaciones prácticas que debes conocer antes de depender de ellos"
+    },
+    {
+      "type": "p",
+      "text": "La primera regla de los códigos algorítmicos offline es el **límite de activación**: en la mayoría de firmwares, el huésped debe usar el PIN por primera vez dentro de las **24 horas posteriores** a la hora de inicio programada; de lo contrario, el algoritmo lo caduca por seguridad. Además, como el código no se puede personalizar (suelen ser cadenas largas como `74829103`), conviene respetar las buenas prácticas sobre [longitud de dígitos en el PIN](/codigos-temporales-y-gestion-de-huespedes/que-longitud-de-digitos-conviene-usar-en-el-pin-en-casas-vacacionales-sin-internet-estable/) y aclarar en el mensaje que deben copiarlo con cuidado. Si la casa sí recupera conexión mediante puente G2 o usas **eufy C220/C210**, recuerda [eliminar y auditar códigos vencidos](/codigos-temporales-y-gestion-de-huespedes/como-borrar-o-caducar-codigos-de-huespedes-anteriores-en-casas-vacacionales-sin-internet-estable/) periódicamente. Para diferenciar roles administrativos, revisa [Código Maestro vs. códigos de usuario](/codigos-temporales-y-gestion-de-huespedes/codigo-maestro-vs-codigos-de-usuario-diferencias-en-casas-vacacionales-sin-internet-estable/)."
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Emparejar la cerradura vía Bluetooth en la instalación inicial",
+          "text": "Este paso vincula la semilla criptográfica y sincroniza el reloj interno (RTC) de la cerradura con la zona horaria real del inmueble."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual operativo de códigos temporales: cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Generar el código en la pestaña \"Temporal / Offline\" desde cualquier país",
+          "text": "Indica fecha y hora de inicio y fin; la app calculará al instante el número algorítmico sin intentar conectarse a la puerta."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Enviar el código junto con la instrucción de primer uso en 24 horas",
+          "text": "Recuerda al viajero ingresarlo dentro del primer día de vigencia para que el algoritmo lo consolide en la memoria local."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Cuándo elegir algoritmo offline frente a Wi-Fi integrado"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "p",
+      "text": "Si tu propiedad tiene internet estable, una **eufy Security Smart Lock C220** o **C210**, o una **TEEHO con Gateway Wi-Fi G2**, siempre ofrece mayor comodidad porque permite elegir códigos cortos, editar horarios en vivo y recibir notificaciones al instante. En cambio, para cabañas rurales o departamentos donde el módem suele desconectarse, el algoritmo offline es un salvavidas técnico invaluable. Explora todas las estrategias en el [hub de códigos temporales y gestión de huéspedes](/codigos-temporales-y-gestion-de-huespedes/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca quites todas las baterías de una cerradura offline por más de unos minutos sin reconectarla luego por Bluetooth: si el reloj interno se atrasa o reinicia, los códigos algorítmicos generados a distancia dejarán de coincidir con la hora real de la puerta.",
+      "title": "Importancia crítica del reloj interno (RTC)"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Buscas una cerradura con respaldo algorítmico offline o Wi-Fi estable sin suscripciones? Revisa disponibilidad actual de TEEHO Smart Lock, Gateway G2 y eufy C210/C220 en las tarjetas de Amazon integradas, o consulta al Asesor IA del sitio."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo funcionan los códigos temporales offline generados sin conexión a internet protegiendo el código maestro de administración si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Cómo sabe la cerradura que el código es válido si no está conectada a internet?",
+      "a": "El teléfono del propietario y el chip de la cerradura comparten una clave secreta desde la instalación inicial. Con ella y la hora exacta, la app calcula un PIN que la cerradura verifica matemáticamente en su reloj interno sin requerir internet."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Puedo elegir los números de un código offline para que sean fáciles de recordar?",
+      "a": "No. Los códigos algorítmicos offline siempre son generados por el algoritmo matemático (generalmente de 8 o 9 dígitos). Si deseas elegir dígitos personalizados como los últimos 4 del teléfono del huésped, necesitas Wi-Fi o Gateway G2."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué ocurre si el huésped llega dos días después de la fecha de inicio del código offline?",
+      "a": "Si el huésped no ingresa el código durante las primeras 24 horas de su fecha de inicio, la mayoría de cerraduras basadas en TTLock invalidan automáticamente ese código offline y deberás generar uno nuevo desde la app."
     }
   ],
   "related": [
-    "/codigos-temporales-y-gestion-de-huespedes/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-programar-codigos-por-fecha-y-hora-de-check-in-en-departamentos-de-alquiler-por-temporada/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-funciona-el-codigo-virtual-anti-espia-en-departamentos-de-alquiler-por-temporada/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-generar-codigos-algoritmicos-offline-sin-wifi-en-departamentos-de-alquiler-por-temporada/"
+    "/codigos-temporales-y-gestion-de-huespedes/como-borrar-o-caducar-codigos-de-huespedes-anteriores-en-casas-vacacionales-sin-internet-estable/",
+    "/codigos-temporales-y-gestion-de-huespedes/que-longitud-de-digitos-conviene-usar-en-el-pin-en-casas-vacacionales-sin-internet-estable/",
+    "/codigos-temporales-y-gestion-de-huespedes/codigo-maestro-vs-codigos-de-usuario-diferencias-en-casas-vacacionales-sin-internet-estable/",
+    "/codigos-temporales-y-gestion-de-huespedes/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-generar-codigos-algoritmicos-offline-sin-wifi-protegiendo-la-privacidad-y-seguridad.webp"
 }

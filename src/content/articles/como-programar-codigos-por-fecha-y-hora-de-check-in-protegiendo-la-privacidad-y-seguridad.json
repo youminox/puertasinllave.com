@@ -4,141 +4,123 @@
   "path": "/codigos-temporales-y-gestion-de-huespedes/como-programar-codigos-por-fecha-y-hora-de-check-in-protegiendo-la-privacidad-y-seguridad/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como programar codigos por fecha y hora de check in protegiendo la privacidad y seguridad",
   "title": "Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración",
-  "seoTitle": "Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración: manual operativo de códigos temporales: cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración.",
-  "quickAnswer": "Para dominar Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración | puertasinllave.com",
+  "metaDescription": "Cómo programar códigos con fecha y hora exacta de check-in y check-out protegiendo el Código Maestro en cerraduras eufy C220, C210 y TEEHO.",
+  "excerpt": "Configura códigos temporales con fecha y hora exacta de check-in y check-out en cerraduras eufy y TEEHO, manteniendo aislado el Código Maestro y evitando desfases horarios.",
+  "quickAnswer": "Para programar códigos con fecha y hora exacta de check-in y check-out sin exponer el Código Maestro, utiliza la app de eufy Security (C220/C210) o TEEHO Smart Lock con Gateway G2, asegurándote de que la zona horaria coincida con la propiedad. La cerradura guarda la vigencia en su reloj interno y revoca el PIN automáticamente al terminar la estancia.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0766, Low-angle architectural shot showcasing door handle and digital lock alignment: setting check-in and check-out PIN schedule in mobile app in scenario protegiendo la privacidad y seguridad, on a warm natural oak house front door with dark stone trim, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración' (como programar codigos por fecha y hora de check in protegiendo la privacidad y seguridad) for puertasinllave.com, featuring equipment in olive sage green with anodized silver accents, in a clean modern garage or studio corner with slate flooring, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual operativo de códigos temporales: cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Dejar un código permanente activo para todos los huéspedes del mes es la receta más rápida para sufrir ingresos no autorizados fuera de horario. Al programar credenciales con **fecha y hora exacta de check-in y check-out**, la cerradura habilita el acceso a las **15:00 del día de llegada** y lo revoca automáticamente a las **11:00 de la salida**, manteniendo tu **Código Maestro** completamente aislado de la operación diaria."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración"
+      "text": "Requisitos técnicos para programar horarios exactos y sincronizar relojes"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual operativo de códigos temporales: cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "La programación por calendario exige que la cerradura cuente con un **reloj interno en tiempo real (RTC)** sincronizado mediante app o nube. Modelos con conectividad como **eufy Security Smart Lock C220**, **eufy C210** y **TEEHO Smart Door Lock con Gateway Wi-Fi G2** ajustan su reloj automáticamente contra la zona horaria del inmueble. En contraste, cerrojos autónomos sin app como **TEEHO TE001** o **TE002** no disponen de calendario por fecha: en ellos los códigos permanecen activos hasta que los borras manualmente. Si gestionas propiedades sin conexión constante, revisa primero [cuántos códigos almacena cada cerradura](/codigos-temporales-y-gestion-de-huespedes/cuantos-codigos-de-usuario-almacena-cada-cerradura-en-casas-vacacionales-sin-internet-estable/) para no saturar la memoria."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Cerradura compatible",
+        "Programación fecha/hora exacta",
+        "Vinculación automática Airbnb",
+        "Aislamiento del Código Maestro"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "eufy Security Smart Lock C220",
+          "Sí, minuto exacto de inicio y fin",
+          "Sí, genera código único por reserva",
+          "Total: gestionado por cuenta propietaria en app"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "eufy Security Smart Lock C210",
+          "Sí, por calendario en app eufy Security",
+          "Sí, gestión remota sin puentes externos",
+          "Total: sin exposición en teclado físico"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "TEEHO Smart Lock + Gateway G2",
+          "Sí, vigencia programada vía nube",
+          "Manual o por integración TTLock compatible",
+          "Total: rol de administrador protegido en app"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "TEEHO TE001 / TE002",
+          "No (solo códigos fijos o de un uso)",
+          "No aplica",
+          "Manual: el dueño programa localmente con Master Code"
         ]
-      ]
+      ],
+      "caption": "Capacidades de programación horaria por modelo y protección del administrador"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración"
+      "text": "Cómo configurar el rango horario sin dejar al huésped afuera ni exponer tu clave"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual operativo de códigos temporales: cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "p",
+      "text": "Para evitar fricciones el día de llegada, configura la entrada exactamente a la hora oficial de check-in (por ejemplo, **15:00**) y otorga una holgura de **15 minutos** después del check-out (**11:15**) para que no queden bloqueados si bajan por una última maleta. Además, enseña al visitante cómo proteger su clave usando [dígitos aleatorios anti-espía](/codigos-temporales-y-gestion-de-huespedes/como-funciona-el-codigo-virtual-anti-espia-en-casas-vacacionales-sin-internet-estable/) y acompáñalo con [instrucciones claras de acceso](/codigos-temporales-y-gestion-de-huespedes/como-enviar-instrucciones-de-acceso-claras-al-huesped-en-casas-vacacionales-sin-internet-estable/) enviadas un día antes."
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "Verifica que la zona horaria configurada en la app coincida con la ciudad donde está instalada la puerta, no con la de tu residencia.",
+        "Evita reutilizar el mismo PIN entre reservas consecutivas; asigna combinaciones distintas de **6 dígitos** para cada huésped.",
+        "Si necesitas dejar entrar a un servicio de mudanza fuera de calendario, utiliza el [modo paso libre con límite horario](/codigos-temporales-y-gestion-de-huespedes/como-activar-el-modo-paso-libre-o-vacaciones-en-casas-vacacionales-sin-internet-estable/) en lugar de alterar el código del huésped."
       ]
     },
     {
+      "type": "h2",
+      "text": "Automatización para anfitriones con múltiples reservas mensuales"
+    },
+    {
+      "type": "p",
+      "text": "Si manejas alta rotación en plataformas de alquiler temporal, **eufy C220** destaca por vincularse con Airbnb para crear de forma automática un PIN único por reserva con la hora exacta de entrada y salida, eliminando el error humano de tipeo. Puedes revisar más estrategias operativas en el [hub de códigos temporales y gestión de huéspedes](/codigos-temporales-y-gestion-de-huespedes/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Tras un corte prolongado de baterías (dejar la cerradura sin pilas AA por más de unos minutos), las cerraduras sin Wi-Fi pierden la hora exacta del reloj interno. Reemplaza las baterías rápido y reconecta la app para resincronizar el calendario.",
+      "title": "Atención al cambio de baterías en cerraduras con calendario"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Quieres automatizar entradas y salidas por hora exacta sin compartir claves administrativas? Consulta disponibilidad actual de eufy C220, C210 y TEEHO con Gateway G2 en las tarjetas de Amazon de esta página, o pide ayuda al Asesor IA del portal."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo programar códigos con fecha y hora exacta de entrada y salida protegiendo el código maestro de administración si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿El código caduca a la hora exacta aunque se caiga el Wi-Fi de la casa?",
+      "a": "Sí, siempre que hayas programado el código con antelación o tengas conectividad Wi-Fi activa. La cerradura guarda la fecha de caducidad en su reloj interno y revoca el código automáticamente aunque se corte internet el día de salida."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Puede un huésped modificar la hora de salida desde el teclado de la puerta?",
+      "a": "En modelos conectados como eufy C220, C210 o TEEHO con Gateway G2, la plataforma de administración en la nube protege los ajustes y jamás expone el Código Maestro en las credenciales temporales del huésped."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué hago si mi cerradura no tiene opción de programar por fecha y hora?",
+      "a": "Si tu cerradura es una TEEHO TE001 o TE002 sin app, no tiene calendario interno por fecha y hora. En esos modelos debes borrar el código manualmente al finalizar la estancia o usar un PIN de un solo uso."
     }
   ],
   "related": [
-    "/codigos-temporales-y-gestion-de-huespedes/",
-    "/codigos-temporales-y-gestion-de-huespedes/auditoria-de-entradas-quien-entro-y-a-que-hora-protegiendo-la-privacidad-y-seguridad/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-crear-un-codigo-temporal-de-un-solo-uso-en-departamentos-de-alquiler-por-temporada/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-programar-codigos-por-fecha-y-hora-de-check-in-en-departamentos-de-alquiler-por-temporada/"
+    "/codigos-temporales-y-gestion-de-huespedes/como-funciona-el-codigo-virtual-anti-espia-en-casas-vacacionales-sin-internet-estable/",
+    "/codigos-temporales-y-gestion-de-huespedes/cuantos-codigos-de-usuario-almacena-cada-cerradura-en-casas-vacacionales-sin-internet-estable/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-enviar-instrucciones-de-acceso-claras-al-huesped-en-casas-vacacionales-sin-internet-estable/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-activar-el-modo-paso-libre-o-vacaciones-en-casas-vacacionales-sin-internet-estable/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-programar-codigos-por-fecha-y-hora-de-check-in-protegiendo-la-privacidad-y-seguridad.webp"
 }

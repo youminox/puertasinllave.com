@@ -3,142 +3,115 @@
   "pillar": "codigos-temporales-y-gestion-de-huespedes",
   "path": "/codigos-temporales-y-gestion-de-huespedes/codigo-maestro-vs-codigos-de-usuario-diferencias-en-departamentos-de-alquiler-por-temporada/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "codigo maestro vs codigos de usuario diferencias en departamentos de alquiler por temporada",
   "title": "Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal",
-  "seoTitle": "Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal: manual operativo de códigos temporales: diferencia crítica entre el código maestro de programación y los códigos de uso en departamentos de alquiler temporal.",
-  "quickAnswer": "Para dominar Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal | puertasinllave.com",
+  "metaDescription": "Entiende la diferencia crítica entre el Código Maestro de programación y los códigos de usuario en departamentos de alquiler temporal y qué modelo elegir.",
+  "excerpt": "Diferencia técnica clave entre el Código Maestro de administración y los códigos de usuario en alquileres temporales para evitar que terceros reprogramen tu cerradura.",
+  "quickAnswer": "El Código Maestro administra la cerradura (crea, borra usuarios y cambia ajustes como el Auto-Lock), mientras que los códigos de usuario solo abren la puerta. Nunca entregues el Código Maestro a huéspedes ni limpieza; en modelos Wi-Fi como eufy C210 y C220 la administración se protege directamente desde la app móvil.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0788, Side-edge door profile photograph showing deadbolt latch and thickness: owner programming master code vs guest keypad code in scenario en departamentos de alquiler por temporada, on a modern apartment door featuring a frosted glass sidelight panel, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal' (codigo maestro vs codigos de usuario diferencias en departamentos de alquiler por temporada) for puertasinllave.com, featuring equipment in olive sage green with anodized silver accents, in a clean modern garage or studio corner with slate flooring, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual operativo de códigos temporales: diferencia crítica entre el código maestro de programación y los códigos de uso en departamentos de alquiler temporal** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Uno de los errores más costosos al instalar una cerradura digital en un departamento de renta corta ocurre el primer día: programar un solo PIN fácil y entregárselo a los huéspedes o al personal de limpieza sin saber que se trata del **Código Maestro**. Quien posee esa clave no solo abre la puerta, sino que controla toda la configuración del equipo."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal"
+      "text": "Privilegios administrativos vs. llaves digitales de apertura"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual operativo de códigos temporales: diferencia crítica entre el código maestro de programación y los códigos de uso en departamentos de alquiler temporal** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
+      "text": "El **Código Maestro** (Master Code) funciona como la llave de administrador del firmware: sirve para entrar al menú de programación en el teclado, crear o borrar usuarios, activar el **Auto-Lock**, silenciar pitidos o habilitar el modo vacaciones. Por el contrario, los **códigos de usuario** únicamente retraen el cerrojo para permitir el paso. En cerraduras como la **TEEHO TE001**, **TEEHO TE002** y **TEEHO TE002H**, cambiar el Código Maestro por defecto de fábrica es el primer paso obligatorio antes de recibir al primer viajero. Revisa el procedimiento exacto en nuestra guía sobre [Código Maestro vs. códigos de uso en TEEHO TE001 y TE002](/codigos-temporales-y-gestion-de-huespedes/codigo-maestro-vs-codigos-de-usuario-diferencias-en-cerraduras-teeho-te001-y-te002/)."
     },
     {
       "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Comparativa técnica: qué hace cada nivel de acceso"
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Atributo técnico",
+        "Código Maestro (Administrador)",
+        "Códigos de Usuario (Huéspedes / Limpieza)"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Función principal",
+          "Programar, borrar claves y ajustar Auto-Lock",
+          "Abrir la puerta únicamente"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Cantidad permitida",
+          "1 por cerradura (o cuenta propietaria en app)",
+          "20 en TEEHO TE001/TE002; hasta 100 en eufy C210/C220"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Exposición a terceros",
+          "Prohibido compartirlo con huéspedes o aseo",
+          "Diseñados para rotar por reserva o turno"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Control en modelos Wi-Fi (eufy C210/C220)",
+          "Reemplazado por la cuenta segura en la app móvil",
+          "Generación remota, cíclica o de un solo uso"
         ]
-      ]
+      ],
+      "caption": "Diferencias operativas y de seguridad entre Código Maestro y códigos de usuario"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual operativo de códigos temporales: diferencia crítica entre el código maestro de programación y los códigos de uso en departamentos de alquiler temporal: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Por qué elegir cerraduras con gestión por app reduce el riesgo administrativo"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Separación total en modelos eufy**: en la **eufy Security Smart Lock C210** y **eufy C220**, la administración vive cifrada en la aplicación del propietario, evitando que alguien con acceso físico al teclado pueda reprogramar la cerradura aunque conozca un PIN de usuario.",
+        "**Alternativa económica con puente externo**: si prefieres hardware TEEHO por su relación costo-prestación pero necesitas gestionar accesos sin tocar el Código Maestro en el teclado, la **TEEHO Smart Door Lock + Gateway Wi-Fi G2** traslada esa gestión al teléfono.",
+        "**Uso correcto de permisos temporales**: para entregas de paquetería o técnicos puntuales, emite siempre un [código temporal de un solo uso en eufy C210 y C220](/codigos-temporales-y-gestion-de-huespedes/como-crear-un-codigo-temporal-de-un-solo-uso-en-cerraduras-eufy-c210-y-c220/) o combina la gestión de limpieza con [códigos cíclicos semanales](/codigos-temporales-y-gestion-de-huespedes/codigos-ciclicos-semanales-para-personal-de-limpieza-en-cerraduras-eufy-c210-y-c220/)."
       ]
     },
     {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Cambia el código de fábrica antes de atornillar la cerradura",
+      "title": "Recomendación crítica de instalación"
+    },
+    {
+      "type": "p",
+      "text": "Las unidades **TEEHO** salen de fábrica con un Código Maestro genérico impreso en el manual (como 12345678). Si olvidas sustituirlo por una secuencia personal de **8 dígitos**, cualquier persona que conozca el modelo de tu cerradura podría ingresar al menú de programación desde el pasillo y crear su propio código de usuario."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta disponibilidad actual y compara especificaciones de **TEEHO TE002**, **TEEHO con Gateway G2**, **eufy C210** y **eufy C220** en las tarjetas de Amazon integradas en esta página, o pide recomendación a nuestro Asesor IA según tu tipo de operación."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Diferencia crítica entre el Código Maestro de programación y los códigos de uso en departamentos de alquiler temporal si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿El Código Maestro también sirve para abrir la puerta?",
+      "a": "Sí, el Código Maestro también abre la puerta en modelos TEEHO, pero no debe usarse como clave cotidiana ni entregarse a nadie. Si lo usas a diario en el pasillo, te arriesgas a exponer la única contraseña capaz de borrar usuarios y reconfigurar la cerradura."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué pasa si olvido el Código Maestro que configuré al instalar la cerradura?",
+      "a": "Si olvidaste el Código Maestro en una TEEHO TE001 o TE002, deberás retirar la tapa interior de baterías, mantener presionado el botón de reset físico hasta escuchar el pitido de reinicio y volver a calibrar la dirección de la puerta junto con tus usuarios y huellas."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Las cerraduras eufy C210 y C220 usan Código Maestro en el teclado?",
+      "a": "En eufy C210 y C220 no dependes de un Código Maestro tecleable en la puerta para administrar usuarios: toda la creación, edición y eliminación de claves se realiza desde tu cuenta autenticada en la aplicación eufy Security."
     }
   ],
   "related": [
-    "/codigos-temporales-y-gestion-de-huespedes/",
-    "/codigos-temporales-y-gestion-de-huespedes/como-enviar-instrucciones-de-acceso-claras-al-huesped-en-casas-vacacionales-sin-internet-estable/",
-    "/codigos-temporales-y-gestion-de-huespedes/que-hacer-si-un-huesped-llega-antes-o-se-retrasa-el-vuelo-en-casas-vacacionales-sin-internet-estable/",
-    "/codigos-temporales-y-gestion-de-huespedes/codigo-maestro-vs-codigos-de-usuario-diferencias-en-casas-vacacionales-sin-internet-estable/"
+    "/codigos-temporales-y-gestion-de-huespedes/codigo-maestro-vs-codigos-de-usuario-diferencias-en-cerraduras-teeho-te001-y-te002/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-crear-un-codigo-temporal-de-un-solo-uso-en-cerraduras-eufy-c210-y-c220/",
+    "/codigos-temporales-y-gestion-de-huespedes/como-generar-codigos-algoritmicos-offline-sin-wifi-en-cerraduras-eufy-c210-y-c220/",
+    "/codigos-temporales-y-gestion-de-huespedes/codigos-ciclicos-semanales-para-personal-de-limpieza-en-cerraduras-eufy-c210-y-c220/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/codigo-maestro-vs-codigos-de-usuario-diferencias-en-departamentos-de-alquiler-por-temporada.webp"
 }

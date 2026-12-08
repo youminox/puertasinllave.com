@@ -3,142 +3,114 @@
   "pillar": "baterias-autonomia-y-emergencias-sin-energia",
   "path": "/baterias-autonomia-y-emergencias-sin-energia/el-puerto-usb-c-carga-las-pilas-o-solo-da-energia-temporal-con-pilas-alcalinas-o-de-litio-en-amazon/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "el puerto usb c carga las pilas o solo da energia temporal con pilas alcalinas o de litio en amazon",
   "title": "Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon",
-  "seoTitle": "Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon: guía energética de baterías y emergencias: aclaración vital: el puerto usb-c exterior solo alimenta el teclado, no recarga pilas aa eligiendo las pilas correctas en amazon.",
-  "quickAnswer": "Para dominar Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon | puertasinllave.com",
+  "metaDescription": "Aclaración técnica: el puerto USB-C exterior de tu cerradura digital solo alimenta el teclado en emergencias, no recarga las pilas AA. Elige bien en Amazon.",
+  "excerpt": "El puerto USB-C exterior de cerraduras TEEHO y eufy solo da energía temporal para abrir, no recarga las pilas AA. Entiende cómo funciona y qué pilas comprar en Amazon.",
+  "quickAnswer": "El puerto USB-C exterior de cerraduras con pilas AA como TEEHO TE002 o eufy C220 no recarga las baterías internas. Un diodo de protección aísla el compartimento para evitar daños en celdas alcalinas o de litio; su única función es alimentar temporalmente el teclado y motor para abrir la puerta.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1282, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): diagram explaining emergency USB-C temporary power vs battery bay in scenario con pilas alcalinas o de litio en amazon, on a warm natural oak house front door with dark stone trim, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon' (el puerto usb c carga las pilas o solo da energia temporal con pilas alcalinas o de litio en amazon) for puertasinllave.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a clean stone countertop with neatly arranged accessories, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía energética de baterías y emergencias: aclaración vital: el puerto usb-c exterior solo alimenta el teclado, no recarga pilas aa eligiendo las pilas correctas en amazon** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Uno de los malentendidos más costosos al operar una **eufy Security Smart Lock C210** o un cerrojo **TEEHO TE002** es pensar que enchufar un cable al puerto **USB-C** inferior recarga las baterías internas como si fuera un teléfono móvil. En realidad, ese conector actúa exclusivamente como un puente eléctrico unidireccional de rescate para alimentar la placa lógica cuando las celdas **AA** están agotadas."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon"
+      "text": "Arquitectura eléctrica del puerto de respaldo en cerraduras con pilas AA"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía energética de baterías y emergencias: aclaración vital: el puerto usb-c exterior solo alimenta el teclado, no recarga pilas aa eligiendo las pilas correctas en amazon** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Las cerraduras diseñadas para funcionar con **4 u 8 pilas AA** carecen de circuito de gestión de carga (BMS) porque las pilas alcalinas y de litio **1.5 V** primarias no admiten recarga; intentar inyectarles corriente provocaría sobrecalentamiento o fugas químicas peligrosas. Por eso, un diodo de aislamiento bloquea cualquier flujo desde el puerto **USB-C** hacia el portapilas y dirige los **5 V** del cable únicamente al microcontrolador, el lector biométrico y el motor del pasador. Si quieres evitar quedarte a oscuras por una elección incorrecta de celdas, compara antes [pilas alcalinas frente a litio 1.5 V y NiMH 1.2 V](/baterias-autonomia-y-emergencias-sin-energia/pilas-alcalinas-vs-litio-1-5v-vs-recargables-nimh-1-2v-antes-de-que-el-codigo-deje-de-responder/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Tipo de alimentación en la cerradura",
+        "¿Recarga las baterías internas?",
+        "Voltaje de trabajo del puerto",
+        "Ejemplo en el catálogo"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Puerto USB-C inferior en modelos AA",
+          "No, solo alimenta teclado y motor",
+          "5 V temporales desde powerbank",
+          "TEEHO TE002, eufy C210 y C220"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Contactos inferiores de 9 V",
+          "No, solo puenteo de emergencia",
+          "9 V desde pila cuadrada externa",
+          "Modelos clásicos con teclado básico"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Batería extraíble Li-ion con USB-C propio",
+          "Sí, al retirarla y cargarla dentro de casa",
+          "5 V / 2 A en la celda extraíble",
+          "Cerraduras con pack recargable de 10,000 mAh"
         ]
-      ]
+      ],
+      "caption": "Diferencia funcional entre toma USB-C de emergencia y puertos de carga reales"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía energética de baterías y emergencias: aclaración vital: el puerto usb-c exterior solo alimenta el teclado, no recarga pilas aa eligiendo las pilas correctas en amazon: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Qué ocurre si dejas el cable conectado y no cambias las pilas al entrar"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "Apenas desconectes el powerbank tras abrir la puerta, el teclado volverá a apagarse por completo y no ejecutará el **Auto-Lock**.",
+        "Las cerraduras con **Wi-Fi integrado** como la **eufy C220** seguirán desconectadas de internet, impidiéndote generar códigos remotos para huéspedes.",
+        "Si tenías instalado un modelo antiguo con bornes metálicos en lugar de USB-C, el procedimiento equivalente consiste en [apoyar una pila cuadrada de 9 V en los contactos inferiores](/baterias-autonomia-y-emergencias-sin-energia/como-usar-bateria-cuadrada-de-9v-en-contactos-inferiores-antes-de-que-el-codigo-deje-de-responder/)."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Nunca intentes cargar pilas NiMH recargables dejándolas puestas dentro de la cerradura mientras conectas un cargador de pared al puerto USB-C exterior: el circuito interno está aislado eléctricamente del compartimento de pilas.",
+      "title": "Mito frecuente sobre la carga interna"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar depender del puerto USB-C eligiendo las pilas correctas en Amazon"
+    },
+    {
+      "type": "p",
+      "text": "Si notas que tus pilas se agotan cada pocas semanas y terminas recurriendo al cable de respaldo con frecuencia, el problema suele estar en [las 5 causas de descarga rápida en cerraduras digitales](/baterias-autonomia-y-emergencias-sin-energia/por-que-se-descargan-rapido-las-pilas-en-cerraduras-digitales-antes-de-que-el-codigo-deje-de-responder/), como un pestillo que roza el marco metálico o señal Wi-Fi débil. En climas fríos, recuerda también cómo [las pilas alcalinas caen bajo cero frente al litio](/baterias-autonomia-y-emergencias-sin-energia/comportamiento-de-las-pilas-en-temperaturas-bajo-cero-antes-de-que-el-codigo-deje-de-responder/), y revisa el hub de [baterías y emergencias sin energía](/baterias-autonomia-y-emergencias-sin-energia/) para elegir un paquete de **litio 1.5 V** o **alcalinas de alta capacidad** en Amazon."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Comprueba el stock y las presentaciones disponibles de pilas alcalinas y de litio 1.5 V en las tarjetas de Amazon de esta página, o consulta al Asesor IA para confirmar el mantenimiento ideal de tu cerradura."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA eligiendo las pilas correctas en Amazon si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo usar un cargador de pared conectado al USB-C de emergencia en lugar de un powerbank?",
+      "a": "No, puedes usar tanto un powerbank como un cargador de pared de 5 V con un cable largo si tienes un enchufe cerca de la puerta, aunque nunca excedas usando fuentes de voltaje variable sin estándar USB."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Cuánto tiempo tarda en responder el teclado al conectar el USB-C?",
+      "a": "Aproximadamente entre 3 y 10 segundos tras enchufar el cable, el procesador completa su arranque y enciende la retroiluminación del teclado numérico."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Es seguro dejar un cable USB-C enchufado de forma permanente en la puerta?",
+      "a": "No es recomendable. Además de dañar la estética y arriesgar el cable con la lluvia o la bisagra, el puerto inferior está pensado únicamente para aperturas puntuales de rescate."
     }
   ],
   "related": [
-    "/baterias-autonomia-y-emergencias-sin-energia/",
-    "/baterias-autonomia-y-emergencias-sin-energia/como-interpretar-el-aviso-de-bateria-baja-rojo-y-pitidos-en-videocerraduras-eufy-e330-y-s330/",
-    "/baterias-autonomia-y-emergencias-sin-energia/por-que-se-descargan-rapido-las-pilas-en-cerraduras-digitales-en-videocerraduras-eufy-e330-y-s330/",
-    "/baterias-autonomia-y-emergencias-sin-energia/como-cargar-y-mantener-la-bateria-10000-mah-de-eufy-e330-en-videocerraduras-eufy-e330-y-s330/"
+    "/baterias-autonomia-y-emergencias-sin-energia/pilas-alcalinas-vs-litio-1-5v-vs-recargables-nimh-1-2v-antes-de-que-el-codigo-deje-de-responder/",
+    "/baterias-autonomia-y-emergencias-sin-energia/como-usar-bateria-cuadrada-de-9v-en-contactos-inferiores-antes-de-que-el-codigo-deje-de-responder/",
+    "/baterias-autonomia-y-emergencias-sin-energia/por-que-se-descargan-rapido-las-pilas-en-cerraduras-digitales-antes-de-que-el-codigo-deje-de-responder/",
+    "/baterias-autonomia-y-emergencias-sin-energia/comportamiento-de-las-pilas-en-temperaturas-bajo-cero-antes-de-que-el-codigo-deje-de-responder/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/el-puerto-usb-c-carga-las-pilas-o-solo-da-energia-temporal-con-pilas-alcalinas-o-de-litio-en-amazon.webp"
 }

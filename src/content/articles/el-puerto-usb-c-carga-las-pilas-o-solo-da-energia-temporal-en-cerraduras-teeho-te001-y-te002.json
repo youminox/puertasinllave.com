@@ -4,141 +4,118 @@
   "path": "/baterias-autonomia-y-emergencias-sin-energia/el-puerto-usb-c-carga-las-pilas-o-solo-da-energia-temporal-en-cerraduras-teeho-te001-y-te002/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "el puerto usb c carga las pilas o solo da energia temporal en cerraduras teeho te001 y te002",
   "title": "Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002",
-  "seoTitle": "Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002 | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002: guía energética de baterías y emergencias: aclaración vital: el puerto usb-c exterior solo alimenta el teclado, no recarga pilas aa en cerraduras teeho te001 y te002.",
-  "quickAnswer": "Para dominar Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002 | puertasinllave.com",
+  "metaDescription": "El puerto USB-C exterior en cerraduras TEEHO TE001 y TE002 solo alimenta el teclado temporalmente para abrir, no recarga las pilas AA. Conoce cómo funciona.",
+  "excerpt": "Aclaración técnica clave: el puerto USB-C exterior de las cerraduras TEEHO TE001 y TE002 solo da energía temporal para abrir y no recarga las pilas AA.",
+  "quickAnswer": "El puerto USB-C exterior de las cerraduras TEEHO TE001 y TE002 no recarga las pilas AA internas. Su circuito está aislado por seguridad para evitar fugas en celdas alcalinas o de litio no recargables; solo suministra 5 V temporales al teclado y motor para desbloquear la puerta y permitirte cambiar las baterías.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1186, Overhead flat-lay knolling composition of lock hardware and tools (35mm lens): diagram explaining emergency USB-C temporary power vs battery bay in scenario en cerraduras teeho te001 y te002, on a warm natural oak house front door with dark stone trim, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002' (el puerto usb c carga las pilas o solo da energia temporal en cerraduras teeho te001 y te002) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, beside a neat storage shelf in a sunlit modern room, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía energética de baterías y emergencias: aclaración vital: el puerto usb-c exterior solo alimenta el teclado, no recarga pilas aa en cerraduras teeho te001 y te002** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Dejar un powerbank enchufado durante horas al puerto inferior de una **TEEHO TE001** o **TEEHO TE002** creyendo que así se \"recargan\" las baterías internas es uno de los malentendidos más extendidos. Ese conector **USB-C** funciona exclusivamente como un puente eléctrico de emergencia temporal para alimentar el teclado y el motor cuando las celdas AA se agotaron."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002"
+      "text": "Arquitectura eléctrica: por qué el puerto USB-C no recarga pilas AA"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía energética de baterías y emergencias: aclaración vital: el puerto usb-c exterior solo alimenta el teclado, no recarga pilas aa en cerraduras teeho te001 y te002** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
+      "text": "Las cerraduras **TEEHO TE001** y **TE002** utilizan **4 pilas AA primarias** (alcalinas o de litio de 1,5 V), químicas que **no admiten recarga**. Por diseño de seguridad, la placa electrónica incorpora diodos de aislamiento que impiden el paso de corriente desde el puerto USB-C hacia el compartimento de pilas. Si existiera flujo inverso sobre celdas alcalinas, estas generarían gas, presión interna y fugas ácidas capaces de corroer todo el circuito."
     },
     {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "type": "p",
+      "text": "En contraste, existen cerraduras diseñadas específicamente con paquete recargable de iones de litio, como los modelos que integran batería extraíble de **10,000 mAh**, donde la recarga se hace retirando el módulo hacia un cargador USB-C interno. En la familia TEEHO de pilas AA, la única forma de restaurar la autonomía es sustituir el juego completo de cuatro celdas por otras nuevas. Puedes verificar el proceso seguro de apertura previa en nuestra guía sobre [cómo usar el puerto USB-C de emergencia con powerbank](/baterias-autonomia-y-emergencias-sin-energia/como-usar-el-puerto-usb-c-de-emergencia-con-powerbank-siguiendo-medidas-seguras-para-la-placa/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Característica eléctrica",
+        "TEEHO TE001 / TE002 (4 pilas AA)",
+        "Modelos con paquete Litio-Ion recargable"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Función del puerto USB-C exterior",
+          "Solo alimentación temporal de 5 V para abrir",
+          "Alimentación de emergencia (la batería se carga aparte)"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Circuito de carga interno (BMS) hacia celdas",
+          "Inexistente por seguridad química",
+          "Integrado en el módulo extraíble recargable"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Acción requerida tras abrir en emergencia",
+          "Reemplazar las 4 pilas AA por nuevas de 1,5 V",
+          "Retirar y recargar el paquete de batería completo"
         ]
-      ]
+      ],
+      "caption": "Diferencia entre puerto USB-C de emergencia (TEEHO) y batería recargable dedicada"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002"
+      "text": "Riesgos de dejar energía externa conectada de forma permanente"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía energética de baterías y emergencias: aclaración vital: el puerto usb-c exterior solo alimenta el teclado, no recarga pilas aa en cerraduras teeho te001 y te002: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "p",
+      "text": "Mantener un cable o powerbank colgando de la puerta no convierte la cerradura en un equipo cableado. Además de quedar expuesto a la lluvia, el polvo o tirones accidentales que arrancan la soldadura del conector USB-C en la placa exterior, un voltaje inestable puede resetear la lógica si el powerbank entra en modo reposo. Si gestionas propiedades de renta corta, revisa nuestro [protocolo de mantenimiento preventivo para Airbnb](/baterias-autonomia-y-emergencias-sin-energia/como-programar-recordatorios-y-cambio-preventivo-en-airbnb-siguiendo-medidas-seguras-para-la-placa/) para programar cambios cada 6 meses sin depender de cables de emergencia."
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "Conecta el cable USB-C únicamente durante los segundos necesarios para desbloquear.",
+        "No intentes recargar pilas NiMH dentro de la cerradura usando el puerto exterior.",
+        "Revisa que la goma o tapón protector del puerto USB-C quede bien ajustado tras desconectar.",
+        "Consulta más cuidados eléctricos en el [hub de baterías y emergencias](/baterias-autonomia-y-emergencias-sin-energia/)."
       ]
     },
     {
+      "type": "h2",
+      "text": "Qué hacer inmediatamente después de desbloquear por USB-C"
+    },
+    {
+      "type": "p",
+      "text": "Apenas cruces la puerta, desliza la tapa interior de la cerradura y cambia las cuatro pilas agotadas por un juego nuevo de **1,5 V** de la misma marca y lote. Así garantizas otros meses de operación fluida sin exponer los contactos a humedad ni sulfatación."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si colocas pilas alcalinas agotadas junto con un cable USB-C conectado por tiempo prolongado no lograrás revivirlas; al contrario, las celdas viejas agotadas son las más propensas a liberar líquido corrosivo sobre los resortes del portapilas.",
+      "title": "Evita fugas ácidas tras una descarga total"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Buscas comparar cerraduras de pilas AA frente a modelos recargables o Wi-Fi integrados? Consulta al Asesor IA del sitio o revisa la disponibilidad actual de TEEHO y eufy en las tarjetas de Amazon integradas en la página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Aclaración vital: el puerto USB-C exterior solo alimenta el teclado, no recarga pilas AA en cerraduras TEEHO TE001 y TE002 si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Se daña la cerradura si dejo el powerbank conectado 10 minutos?",
+      "a": "No pasa nada si lo haces por unos minutos, porque los diodos internos bloquean la corriente hacia las pilas. Sin embargo, dejarlo conectado indefinidamente desgasta el puerto físico y expone la cerradura a tirones o humedad."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Por qué vuelve a apagarse la cerradura en cuanto desconecto el cable USB-C?",
+      "a": "Es normal: la cerradura necesita sus 4 pilas AA nuevas en el compartimento interior. El conector USB-C no almacena carga ni tiene batería interna propia."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Otros modelos como eufy C220 también usan el USB-C solo para emergencia?",
+      "a": "No. Al igual que en la serie TE001 y TE002, el puerto USB-C inferior de las cerraduras digitales de pilas AA es exclusivamente para arranque de emergencia."
     }
   ],
   "related": [
-    "/baterias-autonomia-y-emergencias-sin-energia/",
-    "/baterias-autonomia-y-emergencias-sin-energia/como-interpretar-el-aviso-de-bateria-baja-rojo-y-pitidos-en-departamentos-de-alquiler-airbnb/",
-    "/baterias-autonomia-y-emergencias-sin-energia/por-que-se-descargan-rapido-las-pilas-en-cerraduras-digitales-en-departamentos-de-alquiler-airbnb/",
-    "/baterias-autonomia-y-emergencias-sin-energia/como-cargar-y-mantener-la-bateria-10000-mah-de-eufy-e330-en-departamentos-de-alquiler-airbnb/"
+    "/baterias-autonomia-y-emergencias-sin-energia/como-usar-el-puerto-usb-c-de-emergencia-con-powerbank-siguiendo-medidas-seguras-para-la-placa/",
+    "/baterias-autonomia-y-emergencias-sin-energia/cuantos-meses-duran-4-pilas-aa-vs-8-pilas-aa-siguiendo-medidas-seguras-para-la-placa/",
+    "/baterias-autonomia-y-emergencias-sin-energia/como-cargar-y-mantener-la-bateria-10000-mah-de-eufy-e330-siguiendo-medidas-seguras-para-la-placa/",
+    "/baterias-autonomia-y-emergencias-sin-energia/como-programar-recordatorios-y-cambio-preventivo-en-airbnb-siguiendo-medidas-seguras-para-la-placa/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/el-puerto-usb-c-carga-las-pilas-o-solo-da-energia-temporal-en-cerraduras-teeho-te001-y-te002.webp"
 }

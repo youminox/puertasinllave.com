@@ -4,141 +4,109 @@
   "path": "/baterias-autonomia-y-emergencias-sin-energia/que-hacer-si-el-motor-suena-lento-pero-aun-responde-el-teclado-en-puertas-con-alta-exposicion-solar-o-frio/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que hacer si el motor suena lento pero aun responde el teclado en puertas con alta exposicion solar o frio",
   "title": "Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor",
-  "seoTitle": "Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor: guía energética de baterías y emergencias: señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor.",
-  "quickAnswer": "Para dominar Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
-  "readingMinutes": 6,
+  "seoTitle": "Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor | puertasinllave.com",
+  "metaDescription": "Qué hacer si el motor de tu cerradura digital suena lento pero el teclado enciende: causas de voltaje bajo en frío o calor y pasos antes del bloqueo.",
+  "excerpt": "Aprende a diferenciar si un motor lento con teclado encendido se debe a voltaje insuficiente en pilas frías o a fricción en el marco antes de que el pasador se bloquee por completo.",
+  "quickAnswer": "Cuando el teclado enciende pero el motor suena lento, las pilas mantienen carga para los LEDs (15–40 mA) pero no pueden entregar el pico de 500–800 mA que exige el pasador, ya sea por agotamiento, frío bajo 0 °C o uso de celdas NiMH de 1,2 V. Reemplaza el lote completo de inmediato y verifica que el pestillo no roce el marco.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1255, Split comparative studio tabletop shot with crisp metallic hardware textures: measuring AA battery voltage with digital multimeter at 1.25V in scenario en puertas con alta exposicion solar o frio, on a dark walnut wood door framed against exposed architectural brick, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor' (que hacer si el motor suena lento pero aun responde el teclado en puertas con alta exposicion solar o frio) for puertasinllave.com, featuring equipment in warm sand beige with matte black hardware, in a clean modern garage or studio corner with slate flooring, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía energética de baterías y emergencias: señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Introduces tu huella en el **TEEHO TE002** o tecleas el PIN en la **eufy C210**: las teclas se iluminan con normalidad, pero al escuchar el mecanismo notas un zumbido apagado y lento, como si el pasador dudara antes de retraerse por completo. Ese síntoma es la última advertencia eléctrica antes de que el cerrojo quede atascado a mitad de carrera en una puerta sometida a calor intenso o heladas."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor"
+      "text": "Por qué el teclado enciende pero el motor pierde fuerza"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía energética de baterías y emergencias: señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
+      "text": "La electrónica de control y los LEDs del teclado consumen apenas entre **15 y 40 mA**, por lo que funcionan incluso cuando las pilas han caído por debajo de su capacidad óptima. En cambio, el motor de corriente continua que mueve el bulón de acero requiere picos instantáneos de **500 a 800 mA**. Cuando las celdas alcalinas están agotándose o enfriadas por debajo de **0 °C**, su resistencia interna impide entregar ese amperaje: el voltaje se desploma en el instante del arranque y el motor gira a cámara lenta. Puedes profundizar en este fenómeno revisando el [comportamiento de las pilas bajo cero](/baterias-autonomia-y-emergencias-sin-energia/comportamiento-de-las-pilas-en-temperaturas-bajo-cero-en-departamentos-de-alquiler-airbnb/)."
     },
     {
       "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Cómo distinguir entre falta de voltaje y atasco mecánico del marco"
+    },
+    {
+      "type": "p",
+      "text": "Antes de asumir que la cerradura está averiada, abre la puerta por completo y activa el cierre automático con la hoja en el aire. Si el motor suena ágil y rápido sin tocar el marco, el problema es fricción por dilatación solar o humedad en el cerradero. Si sigue sonando lento incluso con la puerta abierta, estás ante un colapso inminente de voltaje, agravado muchas veces por el uso de [pilas recargables NiMH de 1,2 V en lugar de 1,5 V](/baterias-autonomia-y-emergencias-sin-energia/pilas-alcalinas-vs-litio-1-5v-vs-recargables-nimh-1-2v-en-puertas-con-alta-exposicion-solar-o-frio/) o por alguna de las [cinco causas de descarga rápida en exteriores](/baterias-autonomia-y-emergencias-sin-energia/por-que-se-descargan-rapido-las-pilas-en-cerraduras-digitales-en-puertas-con-alta-exposicion-solar-o-frio/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Comportamiento observado",
+        "Causa probable",
+        "Acción inmediata"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Teclado enciende, motor lento con puerta abierta",
+          "Voltaje insuficiente o pilas de 1,2 V NiMH",
+          "Cambiar las 4 u 8 pilas por litio o alcalinas 1,5 V nuevas"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Motor rápido con puerta abierta, lento al cerrar",
+          "Roce del pasador contra el cerradero por dilatación",
+          "Reajustar placa metálica del marco 1–2 mm"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Motor se detiene a mitad de recorrido y pita 3 veces",
+          "Atasco mecánico + caída de tensión simultánea",
+          "Abrir con llave física o batería externa y revisar alineación"
         ]
-      ]
+      ],
+      "caption": "Diagnóstico por comportamiento cuando el motor suena lento"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía energética de baterías y emergencias: señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Pasos inmediatos para evitar quedarte fuera hoy mismo"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "No sigas probando aperturas repetidas; cada intento fallido consume el remanente y puede dejar el pasador trabado a medias.",
+        "Desactiva temporalmente el **Auto-Lock** si estás esperando conseguir pilas nuevas para no forzar el motor al salir.",
+        "Ten a mano la llave mecánica física o un paquete de emergencia (powerbank USB-C o [pila cuadrada de 9V en modelos con polos inferiores](/baterias-autonomia-y-emergencias-sin-energia/como-usar-bateria-cuadrada-de-9v-en-contactos-inferiores-en-puertas-con-alta-exposicion-solar-o-frio/)) hasta completar el reemplazo."
       ]
     },
     {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Si el motor empieza a sonar lento, te quedan normalmente entre 5 y 20 ciclos antes del bloqueo total. Cambia el juego completo ese mismo día para evitar dañar los engranajes o quedar fuera en plena madrugada.",
+      "title": "Margen real antes del apagón total"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Revisa en las tarjetas de Amazon de esta página modelos confiables como **TEEHO TE002**, **TEEHO TE002H** o **eufy C220**, o pide ayuda al Asesor IA para diagnosticar si tu problema es eléctrico o de carpintería."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Señales de voltaje insuficiente antes del bloqueo total del pasador en puertas exteriores expuestas al frío o calor si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Se daña el motor si lo uso varios días sonando lento?",
+      "a": "Un motor lento por falta de voltaje no quema la electrónica, pero si el pasador queda atascado a medias contra el marco repetidas veces, los engranajes internos sufren desgaste innecesario. Cambia las pilas cuanto antes."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Pueden causar este sonido lento unas pilas recargables recién cargadas?",
+      "a": "Sí. Una pila NiMH entrega 1,2 V nominales frente a 1,5 V de una alcalina o de litio; en un grupo de 4 celdas pierdes 1,2 V completos desde el primer día, haciendo que el motor gire lento."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Qué hago si el motor ya dejó de moverse y la puerta sigue cerrada?",
+      "a": "Si el teclado ya no enciende ni al tocarlo, conecta un powerbank al puerto USB-C inferior o usa la llave mecánica física incluida con todas las cerraduras TEEHO y eufy."
     }
   ],
   "related": [
-    "/baterias-autonomia-y-emergencias-sin-energia/",
-    "/baterias-autonomia-y-emergencias-sin-energia/el-puerto-usb-c-carga-las-pilas-o-solo-da-energia-temporal-en-cerraduras-teeho-te001-y-te002/",
-    "/baterias-autonomia-y-emergencias-sin-energia/como-usar-bateria-cuadrada-de-9v-en-contactos-inferiores-en-cerraduras-teeho-te001-y-te002/",
-    "/baterias-autonomia-y-emergencias-sin-energia/cuantos-meses-duran-4-pilas-aa-vs-8-pilas-aa-en-cerraduras-teeho-te001-y-te002/"
+    "/baterias-autonomia-y-emergencias-sin-energia/comportamiento-de-las-pilas-en-temperaturas-bajo-cero-en-departamentos-de-alquiler-airbnb/",
+    "/baterias-autonomia-y-emergencias-sin-energia/pilas-alcalinas-vs-litio-1-5v-vs-recargables-nimh-1-2v-en-puertas-con-alta-exposicion-solar-o-frio/",
+    "/baterias-autonomia-y-emergencias-sin-energia/como-usar-bateria-cuadrada-de-9v-en-contactos-inferiores-en-puertas-con-alta-exposicion-solar-o-frio/",
+    "/baterias-autonomia-y-emergencias-sin-energia/por-que-se-descargan-rapido-las-pilas-en-cerraduras-digitales-en-puertas-con-alta-exposicion-solar-o-frio/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-hacer-si-el-motor-suena-lento-pero-aun-responde-el-teclado-en-puertas-con-alta-exposicion-solar-o-frio.webp"
 }

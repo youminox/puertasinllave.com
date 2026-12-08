@@ -3,142 +3,132 @@
   "pillar": "instalacion-paso-a-paso-y-ajustes-de-puerta",
   "path": "/instalacion-paso-a-paso-y-ajustes-de-puerta/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-en-puertas-metalicas-huecas/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "posicion horizontal vs vertical del pestillo al insertar en puertas metalicas huecas",
   "title": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas",
-  "seoTitle": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas: manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas.",
-  "quickAnswer": "Para dominar En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas | puertasinllave.com",
+  "metaDescription": "Descubre la posición exacta de la varilla plana (tailpiece) al instalar cerraduras digitales en puertas metálicas huecas sin trabar el motor.",
+  "excerpt": "Aprende si la varilla plana (tailpiece) va horizontal o vertical al instalar cerraduras digitales en puertas metálicas huecas y evita que el motor se trabe.",
+  "quickAnswer": "Al unir los módulos exterior e interior en una puerta metálica hueca, la varilla plana (tailpiece) debe insertarse en posición horizontal (paralela al suelo) con el pestillo completamente retraído. Esta orientación alinea el eje del motor con el cerrojo, evita que la chapa hueca genere torsión y permite que la mariposa interior gire sin rozamientos.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1080, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): horizontal flat metal tailpiece sliding cleanly through latch hub in scenario en puertas metalicas huecas, at a bright Airbnb vacation rental entrance beside a travel suitcase, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas' (posicion horizontal vs vertical del pestillo al insertar en puertas metalicas huecas) for puertasinllave.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a solid oak workbench in a tidy modern home space, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Al montar una cerradura digital sobre una hoja de acero con núcleo de poliestireno o nido de abeja, un giro de apenas **90 grados** en la varilla plana (*tailpiece*) define si el cerrojo entra suave o si el motor interno se bloquea al primer intento. En puertas metálicas huecas, la chapa exterior e interior no perdona holguras ni torsiones forzadas: si insertas la leva en vertical cuando el cilindro exige posición horizontal, el engranaje choca contra el tope mecánico y agota las **4 pilas AA** en días."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas"
+      "text": "Posición exacta del tailpiece según el estado del pestillo"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Antes de unir el teclado exterior con la placa de montaje interior, el pestillo muerto (*deadbolt*) debe permanecer completamente **retraído** dentro de la puerta. En la mayoría de cerrojos electrónicos como **TEEHO TE002**, **TEEHO TE001** o **eufy Security Smart Lock C220**, la ranura en cruz o rectangular del mecanismo del pestillo queda en orientación **horizontal** cuando el pasador está guardado. Por eso, la varilla plana metálica que sale desde la parte trasera del teclado exterior debe entrar exactamente en **horizontal** atravesando el centro del pestillo, paralela al suelo. Si intentas forzarla en vertical, el pestillo saldrá a medias o quedará desfasado respecto al giro del motor."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Componente o variable",
+        "Posición / Medida correcta",
+        "Qué ocurre si se instala mal"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Varilla plana (tailpiece) al insertar",
+          "Horizontal (paralela al suelo) con pestillo retraído",
+          "El motor gira en sentido inverso o se atasca con pitidos de error"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Pestillo muerto durante el ensamble",
+          "Totalmente retraído (0 mm fuera del canto)",
+          "La mariposa interior queda trabada a 45° sin recorrido completo"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Espesor compatible de puerta metálica",
+          "35 mm a 50 mm (1-3/8\" a 2\") sin deformar la chapa",
+          "La placa interior presiona la chapa hueca y descentra el eje"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Orificio principal de la hoja",
+          "54 mm (2-1/8\") o 38 mm (1-1/2\") con collar adaptador",
+          "El teclado exterior cabecea y tuerce el tailpiece en diagonal"
         ]
-      ]
+      ],
+      "caption": "Orientación de la varilla plana y tolerancias en puertas metálicas huecas"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas"
+      "text": "Por qué las puertas metálicas huecas exigen alineación milimétrica"
+    },
+    {
+      "type": "p",
+      "text": "A diferencia de una hoja maciza de madera, una puerta metálica hueca tiene dos láminas de acero de entre **0.6 mm y 1.2 mm** separadas por un relleno liviano. Si el orificio frontal presenta juego lateral, al apretar los tornillos pasantes la chapa puede hundirse ligeramente y desviar el eje de la varilla plana. Para evitarlo, revisa primero si tu perforación requiere un [collar adaptador para orificios holgados](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-evitando-que-el-motor-se-trabe/) y verifica la [posición exacta de la varilla plana](/instalacion-paso-a-paso-y-ajustes-de-puerta/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-evitando-que-el-motor-se-trabe/) antes de dar el ajuste final a la placa trasera."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Mantén la llave fuera del cilindro durante todo el ensamble. Si la llave gira el tambor por accidente, el tailpiece rotará a vertical y tendrás que desmontar el cuerpo exterior para devolverlo a posición horizontal sin dañar el sensor de giro.",
+      "title": "Regla de montaje en chapa hueca"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo comprobar el giro libre antes de fijar la electrónica"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Retrae el pasador por completo",
+          "text": "Asegúrate de que el cerrojo esté guardado dentro del canto metálico y verifica que la ranura central del pestillo apunte en horizontal."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Alinea el tailpiece al nivel de la hoja",
+          "text": "Introduce la varilla plana horizontalmente pasando por debajo o por el canal designado para el cable plano, evitando cualquier ángulo diagonal."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Prueba el giro con la mariposa interior",
+          "text": "Antes de colocar las pilas, gira manualmente la perilla interior de extremo a extremo; el pasador debe salir y entrar los 25 mm (1\") sin rozar la chapa."
+        },
+        {
+          "name": "Comprueba el cierre contra el marco",
+          "text": "Si el movimiento es libre con la puerta abierta pero se endurece al cerrar, revisa los burletes de goma o el ajuste de backset a 60 mm o 70 mm."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "p",
+      "text": "Si al cerrar la puerta notas que debes empujarla para que el pestillo entre suave, el problema suele estar en la presión del sello perimetral; en ese caso conviene revisar cómo [ajustar burletes de goma rígidos](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-burletes-de-goma-si-exigen-empujar-la-puerta-evitando-que-el-motor-se-trabe/) o volver al [hub de instalación paso a paso](/instalacion-paso-a-paso-y-ajustes-de-puerta/). Modelos como **TEEHO TE002** (huella en **0.3 s**), **TEEHO TE001** (teclado retroiluminado) o **eufy C220** (Wi-Fi integrado) incluyen varillas planas con marcas de corte o guía automática para espesores estándar."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Compara la compatibilidad de medidas y consulta la disponibilidad actualizada de los modelos TEEHO y eufy directamente en las tarjetas de Amazon integradas en esta página antes de iniciar tu instalación."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en puertas metálicas huecas si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Debo cortar la varilla plana si mi puerta metálica es delgada?",
+      "a": "Si la puerta metálica supera los 50 mm (2 pulgadas) o es más delgada de 35 mm, la varilla plana puede quedar corta o sobrar demasiado. En puertas estándar de 35 a 50 mm no debes cortarla; solo asegúrate de que entre al menos 12 mm dentro del receptor interior."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué pasa si la mariposa interior queda inclinada a 45 grados tras atornillar?",
+      "a": "Significa que la varilla quedó insertada en vertical o que la orientación automática (door handing) se ejecutó con el pasador extendido. Desmonta la unidad interior, vuelve a colocar el tailpiece en horizontal con el pestillo retraído y repite la calibración."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿La posición horizontal del tailpiece aplica igual para TEEHO y eufy?",
+      "a": "Sí. Tanto TEEHO TE001 y TE002 como eufy C210 y C220 trabajan con el pestillo retraído y varilla horizontal durante el ensamble. La diferencia radica en el largo del cable plano y el paso de calibración posterior según el manual de cada modelo."
     }
   ],
   "related": [
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-en-modelos-eufy-c210-c220-y-e330/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-instalar-el-manillon-inferior-sin-volver-a-taladrar-en-modelos-eufy-c210-c220-y-e330/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-desinstalar-cerradura-anterior-sin-danar-la-pintura-en-modelos-eufy-c210-c220-y-e330/"
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-evitando-que-el-motor-se-trabe/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-evitando-que-el-motor-se-trabe/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-burletes-de-goma-si-exigen-empujar-la-puerta-evitando-que-el-motor-se-trabe/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-ajustar-el-pestillo-telescopico-de-60-a-70-mm-manteniendo-el-teclado-recto-a-nivel/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-en-puertas-metalicas-huecas.webp"
 }

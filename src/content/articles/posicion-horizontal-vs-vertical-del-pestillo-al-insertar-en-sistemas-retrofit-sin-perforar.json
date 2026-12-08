@@ -3,142 +3,109 @@
   "pillar": "instalacion-paso-a-paso-y-ajustes-de-puerta",
   "path": "/instalacion-paso-a-paso-y-ajustes-de-puerta/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-en-sistemas-retrofit-sin-perforar/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "posicion horizontal vs vertical del pestillo al insertar en sistemas retrofit sin perforar",
   "title": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro",
-  "seoTitle": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro: manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro.",
-  "quickAnswer": "Para dominar En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro | puertasinllave.com",
+  "metaDescription": "Posición exacta (horizontal vs. vertical) de la varilla plana (tailpiece) al acoplar un sistema retrofit interior sin perforar la puerta.",
+  "excerpt": "Aprende la posición exacta (horizontal o vertical) de la varilla plana (tailpiece) y cómo elegir el adaptador de color en sistemas retrofit sin taladro.",
+  "quickAnswer": "Al insertar un sistema retrofit sin perforar, coloca siempre el cerrojo en posición **retraída (abierto)** antes de acoplar el módulo. Según la marca de tu bombín, la varilla plana (*tailpiece*) quedará **horizontal** o **vertical**; elige el adaptador de color exacto para esa forma sin forzar un giro de 90 grados.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #1119, Split comparative studio tabletop shot with crisp metallic hardware textures: horizontal flat metal tailpiece sliding cleanly through latch hub in scenario en sistemas retrofit sin perforar, on a timber studio doorframe with crisp recessed strike plate, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro' (posicion horizontal vs vertical del pestillo al insertar en sistemas retrofit sin perforar) for puertasinllave.com, featuring equipment in graphite gray with subtle amber indicator details, on a light terrazzo surface in a contemporary living space, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Al acoplar el módulo motorizado interior sobre tu cerrojo actual, el mínimo error de 90 grados en la varilla plana hace que la mariposa quede trabada a medio giro o que la aplicación muestre «Abierto» cuando la puerta está cerrada con llave. Dominar la **posicion horizontal vs vertical del pestillo al insertar en sistemas retrofit sin perforar** es el detalle mecánico que separa una instalación impecable de un dolor de cabeza."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro"
+      "text": "Por qué la orientación de la varilla define todo el recorrido del motor"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "La varilla plana (conocida en los manuales como *tailpiece* o *torque blade*) transmite el giro desde el cilindro exterior hacia el mecanismo del pestillo y hacia el módulo retrofit interior. Cuando el cerrojo está completamente **retraído (puerta abierta)**, la ranura central de la mayoría de pestillos estándar queda exactamente **horizontal** o **vertical** según el fabricante del bombín original (Kwikset, Schlage, Baldwin o Weiser). Si insertas el adaptador plástico del sistema retrofit girado 90 grados respecto a la posición real del pasador, el motor intentará rotar hacia el lado bloqueado del mecanismo y chocará de inmediato. Puedes consultar otras guías de compatibilidad mecánica en nuestro [hub de instalación paso a paso](/instalacion-paso-a-paso-y-ajustes-de-puerta/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Estado del cerrojo al montar",
+        "Posición del orificio del pestillo",
+        "Orientación de la varilla plana",
+        "Efecto si se inserta invertida (90°)"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Retraído (recomendado)",
+          "Horizontal (—) o en cruz (+)",
+          "Alineada con la ranura del adaptador elegido",
+          "El pasador no sale al girar o se queda trabado a mitad de carrera"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
-        ],
-        [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Extendido (no recomendado)",
+          "Vertical (|) en varios modelos",
+          "No coincide con el tope de inicio de calibración",
+          "La app invierte Abierto/Cerrado y el motor choca contra el tope"
         ]
-      ]
+      ],
+      "caption": "Referencia de acoplamiento entre el pestillo, la varilla plana y el adaptador retrofit"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta manual técnico de montaje e instalación: en qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Cómo identificar el adaptador correcto en sistemas retrofit sin perforar"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Identifica la sección de tu varilla:** observa la punta que sobresale del cilindro existente; puede ser una lámina plana rectangular, una varilla en forma de «D» semicircular o una barra en cruz.",
+        "**Elige el adaptador codificado por color:** los sistemas retrofit líderes incluyen tres o cuatro casquillos de colores distintos (azul, verde, amarillo) para abrazar sin holgura cada tipo de varilla.",
+        "**Retrae el cerrojo antes de acoplar:** verifica con la puerta abierta que el pasador esté guardado por completo dentro del canto antes de deslizar el cuerpo del módulo sobre la placa.",
+        "**Comprueba la marca de alineación superior:** muchos diales retrofit traen una flecha o punto que debe apuntar hacia las 12 en punto (vertical) cuando el pasador está retraído, independientemente de cómo entre la varilla dentro del adaptador."
       ]
     },
     {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En algunos bombines nuevos o puertas delgadas de 35 mm, la varilla plana sobresale demasiado y hace tope en el fondo del módulo retrofit. Si trae muescas precortadas, usa dos alicates para quebrarla en la marca exacta dejando entre 12 y 15 mm libres desde la placa trasera.",
+      "title": "No cortes la varilla plana sin medir el espesor total"
+    },
+    {
+      "type": "h2",
+      "text": "Comprobación manual y compatibilidad con modelos del catálogo"
+    },
+    {
+      "type": "p",
+      "text": "Antes de colocar la tapa frontal y las baterías, gira el dial exterior del módulo retrofit con la mano: debe describir un arco limpio de **90 grados** para extender los **25,4 mm** del cerrojo y regresar suave sin saltos. Si notas holgura en la placa o el eje tiende a ladearse, revisa nuestra guía sobre [cuándo colocar el collar adaptador en huecos holgados](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-antes-de-poner-la-tapa-de-baterias/). Y si estás comparando entre un sistema retrofit interior para departamentos con cilindro europeo o multipunto frente a un reemplazo completo con teclado como **TEEHO TE002** o **eufy C220** para puertas estándar, asegúrate de verificar la geometría de tu varilla y consultar cómo [colocar el collar adaptador en puertas estándar](/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-en-puertas-estandar-de-madera/) antes de decidir."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "¿Quieres ver qué sistemas retrofit y cerraduras completas en Amazon se adaptan mejor al tipo de varilla de tu puerta? Consulta la disponibilidad actual en las tarjetas de Amazon de esta página o pregúntale a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico En qué posición exacta va la varilla plana (tailpiece) al unir exterior e interior en sistemas retrofit interiores sin taladro si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿La varilla plana siempre debe ir horizontal al montar un sistema retrofit?",
+      "a": "No. Cada cerradura existente —según la marca del bombín— deja la ranura en horizontal o en vertical cuando el cerrojo está retraído. Lo importante es que el adaptador elegido abrace la varilla en esa posición con el pasador guardado."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué pasa si la varilla baila ligeramente dentro del adaptador de color?",
+      "a": "Si la holgura dentro del adaptador plástico supera un milímetro, el motor dará un golpe en vacío al arrancar y perderá precisión en los topes. Elige el casquillo siguiente más ajustado o confirma que no falte la pieza reductora del kit."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Cómo funciona si mi puerta tiene cilindro europeo o cerradura multipunto en lugar de varilla plana?",
+      "a": "En esos casos no hay varilla plana expuesta: los sistemas retrofit compatibles para cilindro europeo o multipunto utilizan adaptadores tipo copa que abrazan directamente la cabeza de tu propia llave insertada por dentro o el pomo de la mariposa."
     }
   ],
   "related": [
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-antes-de-poner-la-tapa-de-baterias/",
     "/instalacion-paso-a-paso-y-ajustes-de-puerta/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-evitando-que-el-motor-se-trabe/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-instalar-el-manillon-inferior-sin-volver-a-taladrar-evitando-que-el-motor-se-trabe/",
-    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-desinstalar-cerradura-anterior-sin-danar-la-pintura-evitando-que-el-motor-se-trabe/"
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-pasar-el-cable-plano-sin-pellizcarlo-al-montar-en-puertas-estandar-de-madera/",
+    "/instalacion-paso-a-paso-y-ajustes-de-puerta/como-colocar-el-collar-adaptador-si-el-hueco-es-holgado-en-puertas-estandar-de-madera/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/posicion-horizontal-vs-vertical-del-pestillo-al-insertar-en-sistemas-retrofit-sin-perforar.webp"
 }

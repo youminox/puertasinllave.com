@@ -4,141 +4,109 @@
   "path": "/control-desde-el-celular-wifi-y-puentes/por-que-las-cerraduras-wifi-exigen-red-2-4-ghz-cuando-cambias-de-router-o-clave-wifi/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que las cerraduras wifi exigen red 2 4 ghz cuando cambias de router o clave wifi",
   "title": "Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi",
-  "seoTitle": "Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi: guía técnica de conectividad remota y puentes: por qué tu cerradura no detecta redes wi-fi 5 ghz y cómo configurar la banda 2.4 ghz al cambiar de router o contraseña wi-fi.",
-  "quickAnswer": "Para dominar Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi | puertasinllave.com",
+  "metaDescription": "Por qué las cerraduras Wi-Fi exigen red 2.4 GHz y no ven redes 5 GHz. Aprende a configurar tu nuevo router o malla Mesh al cambiar la clave Wi-Fi.",
+  "excerpt": "Descubre por qué tu cerradura inteligente ignora redes Wi-Fi de 5 GHz tras cambiar de router y cómo activar o separar la banda 2.4 GHz paso a paso para vincularla sin errores.",
+  "quickAnswer": "Las cerraduras Wi-Fi exigen 2.4 GHz porque sus chips de bajo consumo (802.11 b/g/n) priorizan ahorro de pilas y penetración en muros frente a la velocidad de 5 GHz. Al cambiar de router, separa el SSID de 2.4 GHz o pausa los 5 GHz temporalmente y usa seguridad WPA2-PSK (AES) para completar el enlace.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0924, Side-edge door profile photograph showing deadbolt latch and thickness: dual-band Wi-Fi router setup for 2.4 GHz smart lock pairing in scenario cuando cambias de router o clave wifi, at a bright Airbnb vacation rental entrance beside a travel suitcase, warm golden-hour afternoon sunlight streaming across the doorway. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi' (por que las cerraduras wifi exigen red 2 4 ghz cuando cambias de router o clave wifi) for puertasinllave.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a well-organized domestic utility area with natural plants nearby, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía técnica de conectividad remota y puentes: por qué tu cerradura no detecta redes wi-fi 5 ghz y cómo configurar la banda 2.4 ghz al cambiar de router o contraseña wi-fi** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Cambiar al nuevo router de fibra óptica suele traer una sorpresa frustrante: al intentar reconectar tu **eufy Smart Lock C210**, **eufy C220** o tu **Gateway Wi-Fi G2**, la red de tu casa no aparece en la lista o el emparejamiento falla al 90 %. El motivo casi nunca es una falla de la cerradura, sino que los routers modernos priorizan la banda de **5 GHz**, invisible para los chips de bajo consumo de las cerraduras."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi"
+      "text": "Por qué las cerraduras inteligentes descartan los 5 GHz"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía técnica de conectividad remota y puentes: por qué tu cerradura no detecta redes wi-fi 5 ghz y cómo configurar la banda 2.4 ghz al cambiar de router o contraseña wi-fi** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "Las cerraduras digitales funcionan con baterías AA y necesitan chips Wi-Fi (**802.11 b/g/n**) diseñados para ahorrar energía y atravesar paredes, no para descargar video en 4K. La banda de **2.4 GHz** ofrece mayor alcance físico a través de muros de ladrillo y puertas de madera que la de **5 GHz**, cuya onda corta se debilita rápidamente al llegar al umbral de entrada. Por eso casi todas las cerraduras y puentes prescinden de antenas 5 GHz, como ampliamos en nuestra guía sobre [por qué las cerraduras Wi-Fi exigen red 2.4 GHz](/control-desde-el-celular-wifi-y-puentes/por-que-las-cerraduras-wifi-exigen-red-2-4-ghz-en-cerraduras-con-puente-gateway-g2/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Parámetro de red",
+        "Banda 2.4 GHz",
+        "Banda 5 GHz"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "Compatibilidad con cerraduras y G2",
+          "100 % compatible (802.11 b/g/n)",
+          "Incompatible con la gran mayoría de cerraduras"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Penetración en muros y puertas",
+          "Alta; llega mejor al recibidor exterior",
+          "Baja; se atenúa tras 1 o 2 paredes"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
-        ],
-        [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Consumo de energía en el módulo",
+          "Moderado; apto para pilas AA",
+          "Alto; drenaría baterías rápidamente"
         ]
-      ]
+      ],
+      "caption": "Comparación técnica entre bandas Wi-Fi en routers de fibra y cerraduras digitales"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
-        },
-        {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía técnica de conectividad remota y puentes: por qué tu cerradura no detecta redes wi-fi 5 ghz y cómo configurar la banda 2.4 ghz al cambiar de router o contraseña wi-fi: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
-        },
-        {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "text": "Cómo configurar el router nuevo para que la cerradura lo detecte"
     },
     {
       "type": "ul",
       "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
+        "**Separa los nombres de red (SSID):** entra al panel del router (por ejemplo, `192.168.1.1`) o a su app móvil y desactiva temporalmente la función *Band Steering* o *Smart Connect*, asignando un nombre propio a la red 2.4 GHz (ejemplo: `Casa_IoT_24`).",
+        "**Verifica el protocolo de seguridad:** configura el cifrado en **WPA2-PSK (AES)**; muchas cerraduras rechazan configuraciones exclusivas en **WPA3** o contraseñas con caracteres especiales poco comunes.",
+        "**Si usas sistema Mesh sin separación de bandas:** busca en la app de tu malla Mesh la opción *Modo IoT* o *Desactivar 5 GHz por 15 minutos* para completar la vinculación inicial de tu cerradura."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si cambias la contraseña de tu Wi-Fi y mantienes un SSID unificado, el celular suele conectarse en 5 GHz durante la configuración y enviar parámetros incompatibles al puente. Conecta tu teléfono primero a la red 2.4 GHz antes de abrir la app de la cerradura.",
+      "title": "Error frecuente durante la vinculación móvil"
+    },
+    {
+      "type": "h2",
+      "text": "Qué hacer tras estabilizar la conexión en 2.4 GHz"
+    },
+    {
+      "type": "p",
+      "text": "Una vez enlazada en **2.4 GHz**, el consumo de datos de una cerradura estándar es mínimo comparado con una videocerradura, detalle que puedes revisar en nuestra comparativa de [ancho de banda entre cerradura Wi-Fi y videocerradura 2K](/control-desde-el-celular-wifi-y-puentes/cuanto-ancho-de-banda-y-datos-consume-una-cerradura-wifi-en-cerraduras-con-puente-gateway-g2/). Si aun con 2.4 GHz notas desconexiones, evalúa cómo [mejorar la señal Wi-Fi si la puerta es metálica](/control-desde-el-celular-wifi-y-puentes/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-en-cerraduras-con-puente-gateway-g2/) o explora otras soluciones en el [hub de control celular y puentes](/control-desde-el-celular-wifi-y-puentes/)."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Compara los modelos compatibles con redes 2.4 GHz de **eufy** y **TEEHO** en las tarjetas de Amazon integradas en esta página, o consulta al Asesor IA para verificar compatibilidad con tu router."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Por qué tu cerradura no detecta redes Wi-Fi 5 GHz y cómo configurar la banda 2.4 GHz al cambiar de router o contraseña Wi-Fi si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Puedo volver a activar el Band Steering después de emparejar la cerradura?",
+      "a": "Sí. Después de vincular la cerradura o el Gateway G2 mientras la banda 5 GHz estuvo pausada, puedes volver a activar ambos nombres unificados en tu sistema Mesh; la cerradura seguirá operando sobre 2.4 GHz."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Qué tipo de seguridad Wi-Fi debo elegir en el router nuevo?",
+      "a": "El cifrado WPA2-PSK (AES) es el estándar universalmente aceptado por cerraduras Wi-Fi y puentes G2. Si el router viene de fábrica en modo WPA3 exclusivo, conviene cambiarlo a WPA2/WPA3 mixto o WPA2 puro."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Es obligatorio crear un SSID separado para 2.4 GHz?",
+      "a": "No siempre es obligatorio, pero sí muy recomendable si el router no ofrece un modo de pausa de 5 GHz, ya que evita que tu teléfono intente emparejar la cerradura desde la banda equivocada."
     }
   ],
   "related": [
-    "/control-desde-el-celular-wifi-y-puentes/",
-    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-bluetooth-local-y-wifi-a-distancia-en-modelos-eufy-c210-c220-y-e330/",
-    "/control-desde-el-celular-wifi-y-puentes/donde-enchufar-el-puente-gateway-g2-para-senal-estable-en-modelos-eufy-c210-c220-y-e330/",
-    "/control-desde-el-celular-wifi-y-puentes/por-que-las-cerraduras-wifi-exigen-red-2-4-ghz-en-modelos-eufy-c210-c220-y-e330/"
+    "/control-desde-el-celular-wifi-y-puentes/por-que-las-cerraduras-wifi-exigen-red-2-4-ghz-en-cerraduras-con-puente-gateway-g2/",
+    "/control-desde-el-celular-wifi-y-puentes/que-pasa-si-se-corta-el-internet-o-la-luz-en-casa-en-cerraduras-con-puente-gateway-g2/",
+    "/control-desde-el-celular-wifi-y-puentes/cuanto-ancho-de-banda-y-datos-consume-una-cerradura-wifi-en-cerraduras-con-puente-gateway-g2/",
+    "/control-desde-el-celular-wifi-y-puentes/como-mejorar-la-senal-wifi-si-la-puerta-es-metalica-en-cerraduras-con-puente-gateway-g2/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/por-que-las-cerraduras-wifi-exigen-red-2-4-ghz-cuando-cambias-de-router-o-clave-wifi.webp"
 }

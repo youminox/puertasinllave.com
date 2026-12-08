@@ -4,141 +4,126 @@
   "path": "/control-desde-el-celular-wifi-y-puentes/notificaciones-en-tiempo-real-cuando-abren-la-puerta-con-iphone-apple-tv-y-android/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "notificaciones en tiempo real cuando abren la puerta con iphone apple tv y android",
   "title": "Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa",
-  "seoTitle": "Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa | PuertaSinLlave.com",
-  "metaDescription": "Guía técnica en español sobre Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa. Cómo comprobar medidas de puerta, códigos temporales y accesorios Wi-Fi en TEEHO y eufy.",
-  "excerpt": "Tutorial práctico sobre Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa: guía técnica de conectividad remota y puentes: cómo activar alertas instantáneas en iphone y android al abrir o quedar mal cerrada con iphone, android, apple tv o alexa.",
-  "quickAnswer": "Para dominar Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa, verifica primero las medidas de tu puerta (backset 60/70 mm, grosor 35–55 mm y orificio 54 mm), define si requieres códigos temporales remotos para huéspedes y comprueba si el modelo integra Wi-Fi (como eufy C210/C220) o trabaja local (como TEEHO TE002).",
+  "seoTitle": "Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa | puertasinllave.com",
+  "metaDescription": "Cómo activar notificaciones en tiempo real cuando abren la puerta o queda mal cerrada en iPhone, Android, Apple TV y Alexa sin retrasos.",
+  "excerpt": "Cómo activar notificaciones instantáneas en iPhone, Android, Apple TV y Alexa cuando abren tu puerta o queda mal cerrada, evitando retrasos por ahorro de batería.",
+  "quickAnswer": "Para recibir notificaciones instantáneas en iPhone y Android cuando abren la puerta o queda mal cerrada, necesitas una cerradura conectada a Wi-Fi (como eufy C210/C220 o TEEHO con Gateway G2), calibrar el sensor de puerta en la app y desactivar el ahorro de batería agresivo o el Resumen Programado en tu teléfono.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic architectural smart door lock photography #0889, Three-quarter architectural entryway photograph (50mm lens): push notification alert on smartphone screen showing front door unlocked in scenario con iphone apple tv y android, on a sunlit mudroom entry door leading from a residential garage, inviting warm evening foyer sconce light creating a cozy home mood. Photorealistic matte black and satin nickel metal hardware, natural wood and steel textures, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa' (notificaciones en tiempo real cuando abren la puerta con iphone apple tv y android) for puertasinllave.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a solid oak workbench in a tidy modern home space, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa** te evita el error más frecuente al comprar una cerradura digital en Amazon Estados Unidos: pedir un equipo incompatible con el espesor o el *backset* de tu puerta, o descubrir demasiado tarde que necesitaba un puente Wi-Fi adicional. En **PuertaSinLlave.com** te explicamos esta **guía técnica de conectividad remota y puentes: cómo activar alertas instantáneas en iphone y android al abrir o quedar mal cerrada con iphone, android, apple tv o alexa** aplicada a marcas líderes como **TEEHO** y **eufy Security**."
+      "text": "Recibir un aviso en el **iPhone** o **Android** diez minutos después de que alguien entró en casa —o no enterarte si un niño dejó la puerta entreabierta— inutiliza una de las mejores funciones de una cerradura inteligente. Lograr notificaciones instantáneas en tiempo real exige que tanto el hardware de la puerta como los permisos de ahorro de batería del teléfono y el sensor de estado estén bien calibrados. Revisa los fundamentos de conectividad en el [hub de control desde el celular por Wi-Fi y puentes](/control-desde-el-celular-wifi-y-puentes/)."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico paso a paso: Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa"
+      "text": "Qué eventos puede notificar una cerradura y qué sensor detecta la puerta mal cerrada"
     },
     {
       "type": "p",
-      "text": "Ya sea en una casa unifamiliar, un departamento en edificio o un alojamiento temporal tipo Airbnb, aplicar correctamente esta **guía técnica de conectividad remota y puentes: cómo activar alertas instantáneas en iphone y android al abrir o quedar mal cerrada con iphone, android, apple tv o alexa** garantiza que el pasador motorizado trabaje sin fricción, las baterías duren entre `8 y 12 meses` y cada usuario pueda abrir por **código PIN, huella digital o celular** sin bloqueos."
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Comprobación rápida de medidas y compatibilidad antes de comprar",
-      "text": "Verifica siempre cuatro cifras en tu puerta: (1) Backset de 60 mm (2-3/8\") o 70 mm (2-3/4\"); (2) Grosor de hoja entre 35 y 50 mm (TEEHO) o 35–55 mm (eufy); (3) Orificio frontal de 54 mm (2-1/8\") y canto de 25 mm (1\"); y (4) Confirma que el cerrojo superior gire suave antes de instalar."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica según marca, huéspedes y accesorios remotos"
+      "text": "No todas las cerraduras distinguen entre \"cerrojo echado\" y \"puerta realmente cerrada en el marco\". Modelos con **sensor de puerta integrado** (giroscopio o imán en el marco, presente en cerraduras como la **eufy Smart Lock C220** o **C210** al calibrar el recorrido) detectan si el pasador salió al aire con la hoja abierta y disparan una alerta de **puerta entreabierta**. Además, puedes recibir avisos diferenciados según el usuario: saber qué código de huésped o qué huella desbloqueó la entrada, o recibir un aviso en pantalla del **Apple TV** o por altavoces **Alexa** mediante [rutinas de voz y anuncios domóticos seguros](/control-desde-el-celular-wifi-y-puentes/integracion-con-alexa-google-home-y-rutinas-de-voz-en-redes-de-invitados-o-domotica-segura/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de medidas, huéspedes y control remoto aplicada a Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa",
       "headers": [
-        "Marca y Modelo",
-        "Medidas Compatibles",
-        "Formas de Acceso y Huéspedes",
-        "Accesorios para Uso a Distancia"
+        "Plataforma",
+        "Ajuste obligatorio para tiempo real",
+        "Tipo de aviso disponible"
       ],
       "rows": [
         [
-          "**[TEEHO TE002](/resenas-cerraduras-digitales/teeho-te002-cerradura-huella-digital-resena-medidas-y-compatibilidad/)** / **TE001**",
-          "Backset 60/70 mm · Grosor 35–50 mm · Orificio 54 mm",
-          "Huella 0.3s + PIN (o solo PIN en TE001) · Códigos de 1 uso offline",
-          "No usa app ni puente Wi-Fi (100 % local)"
+          "iPhone (iOS)",
+          "Permitir notificaciones inmediatas y excluir la app del modo Concentración / Resumen programado",
+          "Push en pantalla de bloqueo y Apple Watch"
         ],
         [
-          "**[eufy C220](/resenas-cerraduras-digitales/eufy-c220-smart-lock-wifi-huella-resena-airbnb-y-medidas/)** / **[eufy C210](/resenas-cerraduras-digitales/eufy-c210-smart-lock-wifi-economica-resena-y-compatibilidad/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Orificio 54/38 mm",
-          "Huella + PIN + App (C220) · Códigos temporales por fecha/hora",
-          "Wi-Fi 2.4 GHz integrado (NO requiere bridge)"
+          "Android",
+          "Desactivar \"Optimización de batería\" para eufy Security / TTLock y permitir datos en segundo plano",
+          "Push instantáneo sin retardo por Doze Mode"
         ],
         [
-          "**[eufy Video Lock E330](/resenas-cerraduras-digitales/eufy-e330-video-smart-lock-camara-2k-resena-completa/)**",
-          "Backset 60/70 mm · Grosor 35–55 mm · Revisar reja exterior",
-          "Cámara 2K + Timbre + Huella + PIN · Códigos remotos",
-          "Incluye Chime Wi-Fi en la caja (sin compras extra)"
+          "Apple TV / Apple Home",
+          "Activar \"Notificaciones de actividad\" en ajustes de la cerradura dentro de Casa",
+          "Banners discretos en la TV cuando alguien abre"
         ],
         [
-          "**[SwitchBot Lock Pro](/resenas-cerraduras-digitales/switchbot-lock-pro-retrofit-departamento-alquilado-resena/)** / **TEEHO App BLE**",
-          "Retrofit sobre cilindro actual (SwitchBot) o 60/70 mm",
-          "App + Llave actual (+ Huella/PIN con Keypad) · Códigos en app",
-          "Requiere Hub Mini o Gateway Wi-Fi G2 enchufado a ≤5 m"
+          "Amazon Alexa",
+          "Crear Rutina: Cuando la cerradura se desbloquee -> Anuncio en Echo",
+          "Aviso de voz en los altavoces de la casa"
         ]
-      ]
+      ],
+      "caption": "Configuración recomendada para alertas sin retrasos en iPhone, Android, Apple TV y Alexa"
     },
     {
       "type": "h2",
-      "text": "Procedimiento recomendado: Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa"
+      "text": "Pasos para activar alertas instantáneas y avisos de puerta mal cerrada"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide tu puerta con precisión antes de elegir modelo",
-          "text": "Usa regla o cinta métrica para medir backset (60/70 mm), espesor (35–55 mm) y diámetro (54 mm), o valídalo en nuestro [Verificador de Medidas](/verificador-de-medidas/)."
+          "name": "Calibra el sensor de puerta cerrada en la app",
+          "text": "Ejecuta la calibración automática de apertura y cierre en eufy Security o verifica el imán sensor en modelos compatibles para que la cerradura reconozca cuándo la hoja está alineada con el marco."
         },
         {
-          "name": "Define cómo entregarás acceso temporal a invitados o huéspedes",
-          "text": "Aplica esta guía técnica de conectividad remota y puentes: cómo activar alertas instantáneas en iphone y android al abrir o quedar mal cerrada con iphone, android, apple tv o alexa: decide si te basta generar códigos de 1 uso en el teclado (TEEHO) o si necesitas programarlos por fechas desde tu celular (eufy Wi-Fi)."
+          "name": "Activa las notificaciones por usuario y alerta de atasco/puerta abierta",
+          "text": "Dentro de los ajustes de la cerradura, habilita avisos de \"Desbloqueo exitoso\", \"Error de bloqueo (jammed)\" y \"Puerta dejada abierta más de X minutos\"."
         },
         {
-          "name": "Asegura conectividad y respaldo de energía",
-          "text": "Verifica si tu router emite banda 2.4 GHz si usarás control remoto, coloca 4 u 8 pilas AA de litio 1.5V y guarda siempre una llave física o cable USB-C de emergencia fuera de casa."
+          "name": "Libera la app de restricciones de energía en Android o iOS",
+          "text": "En Android, entra a Información de la app > Batería > Sin restricciones. En iPhone, asegúrate de que no esté incluida en el Resumen Programado de notificaciones."
+        },
+        {
+          "name": "Verifica la estabilidad del puente o Wi-Fi integrado",
+          "text": "Si usas una cerradura TEEHO Bluetooth, recuerda que sin el Gateway G2 enchufado las notificaciones no llegan en tiempo real fuera de casa; consulta la [diferencia entre Chime Wi-Fi eufy y Gateway G2](/control-desde-el-celular-wifi-y-puentes/diferencia-entre-chime-wifi-eufy-y-gateway-g2-generico-en-redes-de-invitados-o-domotica-segura/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes en casas, departamentos y Airbnb que debes evitar"
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Si usas una cerradura sin Wi-Fi integrado ni puente (como la TEEHO TE002 o TE001), el equipo registra el historial internamente pero no enviará alertas push a tu celular: para notificaciones en tiempo real a distancia necesitas conexión Wi-Fi directa o Gateway G2."
     },
     {
-      "type": "ul",
-      "items": [
-        "**Instalar sobre puertas que exigen empujar o levantar la manija para trancar:** el motor eléctrico necesita que el pasador entre libre al recibidor del marco; ajusta primero la placa metálica o los burletes.",
-        "**Confundir Bluetooth con Wi-Fi remoto al comprar en Amazon:** revisa nuestra guía de **[Wi-Fi integrado vs Puente Bridge](/control-desde-el-celular-wifi-y-puentes/cerraduras-con-wifi-integrado-vs-puente-wifi-bridge-que-accesorios-necesitas/)** para saber si requieres Gateway G2.",
-        "**Usar pilas recargables NiMH de 1.2V:** suelen disparar falsas alertas de batería baja en cerraduras de 4 u 8 pilas AA; emplea alcalinas de marca o **Energizer Ultimate Lithium 1.5V**."
-      ]
+      "type": "h2",
+      "text": "Cómo evitar la fatiga de alertas en casas con mucho movimiento"
+    },
+    {
+      "type": "p",
+      "text": "En hogares con niños o alquileres de **Airbnb** con varias entradas al día, recibir un aviso por cada cierre automático termina haciendo que ignores las alertas importantes. Lo más práctico es silenciar los avisos de bloqueo automático (**Auto-Lock**) y dejar activos únicamente los desbloqueos con códigos de invitados, los avisos de batería baja y las alertas de **puerta mal cerrada** o intento fallido de **PIN**."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar con un ejemplo real de tu puerta si te conviene TEEHO o eufy? Pregúntale gratis a nuestro Asesor de Cerraduras IA."
+      "text": "Consulta las tarjetas de Amazon integradas en esta página para revisar disponibilidad actual de cerraduras eufy con sensor de puerta y kits TEEHO con Gateway G2."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo aplico Cómo activar alertas instantáneas en iPhone y Android al abrir o quedar mal cerrada con iPhone, Android, Apple TV o Alexa si compro en Amazon EE. UU.?",
-      "a": "Comprueba primero que tu puerta cumpla el estándar americano (backset 60/70 mm, grosor 35–55 mm y orificio de 54 mm) o usa un modelo retrofit interior si tiene caja embutida o reglas de condominio."
+      "q": "¿Por qué las alertas de mi cerradura llegan con 5 o 10 minutos de retraso al celular?",
+      "a": "La causa más común en Android es la optimización de batería (Doze Mode) que duerme la app en segundo plano. En iPhone suele deberse a tener la app dentro del Resumen Programado o a una señal Wi-Fi 2.4 GHz débil en la entrada."
     },
     {
-      "q": "¿Puedo crear códigos temporales para huéspedes con cualquier cerradura digital?",
-      "a": "TEEHO TE001 y TE002 crean códigos de 1 uso directo en el teclado sin internet. Para crear códigos por fecha y hora exacta desde otra ciudad necesitas Wi-Fi integrado (eufy C210/C220) o un puente Gateway conectado."
+      "q": "¿Puedo hacer que Alexa avise por voz cuando mis hijos abren la puerta?",
+      "a": "Sí. En las rutinas de la app Alexa puedes elegir la cerradura como disparador cuando cambia a estado \"Desbloqueado\" y configurar que un altavoz Echo reproduzca un anuncio de voz en toda la casa."
     },
     {
-      "q": "¿Qué accesorio hace falta para abrir desde el celular fuera de casa?",
-      "a": "Ninguno en eufy C210/C220 o Schlage Encode (Wi-Fi integrado). En modelos Bluetooth (TEEHO App o SwitchBot) es obligatorio enchufar un puente Gateway G2 o Hub Mini a menos de 5 metros en red Wi-Fi 2.4 GHz."
-    }
-  ],
-  "sources": [
-    {
-      "label": "ANSI/BHMA Door Lock Measurement & Installation Reference",
-      "url": "https://buildershardware.com/"
+      "q": "¿Todas las cerraduras avisan si la puerta se quedó entreabierta sin echar el cerrojo?",
+      "a": "Las cerraduras con calibración de recorrido o sensor magnético (como eufy C210 y C220) detectan cuando el pestillo no logra entrar en el marco y envían una alerta de bloqueo fallido o puerta entreabierta a tu teléfono."
     }
   ],
   "related": [
-    "/control-desde-el-celular-wifi-y-puentes/",
-    "/control-desde-el-celular-wifi-y-puentes/como-funciona-matter-y-thread-en-cerraduras-modernas-para-ahorrar-bateria-sin-perder-alertas/",
-    "/control-desde-el-celular-wifi-y-puentes/que-pasa-si-se-corta-el-internet-o-la-luz-en-casa-para-ahorrar-bateria-sin-perder-alertas/",
-    "/control-desde-el-celular-wifi-y-puentes/notificaciones-en-tiempo-real-cuando-abren-la-puerta-para-ahorrar-bateria-sin-perder-alertas/"
+    "/control-desde-el-celular-wifi-y-puentes/integracion-con-alexa-google-home-y-rutinas-de-voz-en-redes-de-invitados-o-domotica-segura/",
+    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-chime-wifi-eufy-y-gateway-g2-generico-en-redes-de-invitados-o-domotica-segura/",
+    "/control-desde-el-celular-wifi-y-puentes/diferencia-entre-bluetooth-local-y-wifi-a-distancia-cuando-cambias-de-router-o-clave-wifi/",
+    "/control-desde-el-celular-wifi-y-puentes/como-afecta-el-wifi-integrado-al-consumo-de-pilas-cuando-cambias-de-router-o-clave-wifi/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/notificaciones-en-tiempo-real-cuando-abren-la-puerta-con-iphone-apple-tv-y-android.webp"
 }
